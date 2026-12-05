@@ -478,6 +478,12 @@ def build_beat(plan, i):
         if name in actors:
             actors[name].fly_start = float(h)
             fly_to(actors[name], 0.0, float(h), 0.0)
+    for name, z in (b.get("lift") or {}).items():      # "lift": {"milo": 3.05} = stands on something that high
+        if name in actors:
+            actors[name].layer(lambda actor, t, z=float(z): {"root.z": z})
+    for name, k in (b.get("scale") or {}).items():      # "scale": {"andy": 0.35} = starts the beat that size
+        if name in actors:
+            actors[name].scale_keys = [(0.0, float(k), 0.0)]
     at = lambda v: _at(b, v, T0)  # noqa: E731
     dur = S.duration
     busy, falls, walkers, reactions = set(), [], [], []
@@ -747,6 +753,11 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="whoosh", gain=0.5)
         elif verb == "land":
             fly_to(a, t, 0.0, d.get("dur", 0.45))
+        elif verb in ("shrink", "grow"):             # {"to": 0.35 (size, 1 = normal), "dur"}: whole body
+            if not getattr(a, "scale_keys", None):
+                a.scale_keys = [(0.0, 1.0, 0.0)]
+            a.scale_keys.append((t, float(d.get("to", 0.35 if verb == "shrink" else 1.0)), d.get("dur", 0.6)))
+            S.effect(t, "sfx", name="sparkle" if verb == "grow" else "whoosh", gain=0.5)
         elif verb == "hide":
             a.show(t, False)
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears

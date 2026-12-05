@@ -606,10 +606,38 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+
+def cake(k):
+    """Birthday cake on a plate, held flat like a tray (2026-12-05)."""
+    k.cyl(0.95, 0.08, (0, 0, 0.04), "#f8fafc", sides=28, bevel=0.02)                 # plate
+    k.cyl(0.75, 0.55, (0, 0, 0.36), "#f9a8d4", sides=28, bevel=0.06)                 # pink layer
+    k.cyl(0.78, 0.1, (0, 0, 0.66), "#fdf2f8", sides=28, bevel=0.04)                  # icing
+    for i, c in enumerate(("#ef4444", "#facc15", "#22c55e", "#3b82f6", "#a855f7")):
+        a = 2 * math.pi * i / 5
+        k.cyl(0.05, 0.4, (0.4 * math.cos(a), 0.4 * math.sin(a), 0.9), c, sides=8, bevel=0.0)       # candles
+        k.sphere(0.07, (0.4 * math.cos(a), 0.4 * math.sin(a), 1.16), "#fbbf24", scale=(1, 1, 1.6), emit=3.0)
+    for i in range(10):                                                                # sprinkles
+        a = 2 * math.pi * i / 10 + 0.3
+        k.box((0.1, 0.04, 0.04), (0.62 * math.cos(a), 0.62 * math.sin(a), 0.72),
+              ("#ef4444", "#22c55e", "#3b82f6")[i % 3], rot=(0, 0, i * 37), bevel=0.0)
+
+
+def balloons(k):
+    """A bunch of party balloons on strings, tied to a small weight (placed; 2026-12-05)."""
+    k.box((0.5, 0.5, 0.35), (0, 0, 0.18), "#6b7280", bevel=0.06)
+    cols = ("#ef4444", "#3b82f6", "#facc15", "#22c55e", "#a855f7", "#f472b6")
+    tops = ((-0.9, 0.1, 6.0), (0.0, -0.2, 6.6), (0.9, 0.2, 6.1), (-0.45, 0.4, 5.2), (0.5, -0.4, 5.3), (0.05, 0.5, 7.2))
+    for (x, y, z), c in zip(tops, cols):
+        L = math.sqrt(x * x + y * y + (z - 0.4) ** 2)
+        tilt = math.degrees(math.atan2(math.hypot(x, y), z - 0.4))
+        yaw = math.degrees(math.atan2(y, x))
+        k.cyl(0.025, L, (x / 2, y / 2, 0.4 + (z - 0.4) / 2), "#e5e7eb", rot=(0, tilt, yaw), sides=6, bevel=0.0)
+        k.sphere(0.55, (x, y, z + 0.55), c, scale=(1, 1, 1.2), rough=0.25)
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
-    "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
+    "cake balloons swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
 

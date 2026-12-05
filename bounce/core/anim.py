@@ -342,15 +342,38 @@ class Actor:
             y += dx * math.sin(yw) + dy * math.cos(yw)
         z = p["root.z"]
         g = max(0.0, min(1.0, p["root.ground"]))
+        sc = self.scale_at(t)
         if g > 0:
-            z = z - g * lowest_point(eul)
-        return dict(loc=(x, y, z), yaw=math.radians(p["root.yaw"]), eul=eul, pose=p)
+            z = z - g * sc * lowest_point(eul)
+        return dict(loc=(x, y, z), yaw=math.radians(p["root.yaw"]), eul=eul, pose=p, scale=sc)
+
+    def scale_at(self, t):
+        """Whole-body size (1 = normal) from self.scale_keys [(t, size, dur)] (plan_story shrink/grow)."""
+        keys = getattr(self, "scale_keys", None)
+        if not keys:
+            return 1.0
+        g = 1.0
+        for (t0, val, dur) in sorted(keys):
+            if t >= t0 + dur:
+                g = val
+            elif t > t0:
+                u = (t - t0) / dur
+                u = u * u * (3 - 2 * u)
+                g = g + (val - g) * u
+                break
+            else:
+                break
+        return g
 
     def bounds(self, t, hair=0.6):
         """World-space box of the posed body at t: dict(min=(x,y,z), max=(x,y,z), head=(x,y,z) head centre,
         top=z of the head top incl. a hair/hat allowance). For camera framing of sitting/lying/jumping bodies."""
         w = self.world(t)
         pts, head = body_points(w["eul"])
+        k = w.get("scale", 1.0)
+        if k != 1.0:
+            pts = [(px * k, py * k, pz * k) for px, py, pz in pts]
+            head = tuple(v * k for v in head)
         yw = w["yaw"]
         c, s_ = math.cos(yw), math.sin(yw)
         lx, ly, lz = w["loc"]
@@ -359,7 +382,7 @@ class Actor:
         hw = (lx + hx * c - hy * s_, ly + hx * s_ + hy * c, lz + hz)
         mn = tuple(min(q[i] for q in wp) for i in range(3))
         mx = tuple(max(q[i] for q in wp) for i in range(3))
-        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + 0.6 + hair))
+        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + (0.6 + hair) * k))
 
     def event(self, t, name, **data):
         """Record a key moment of a move (e.g. "land", "impact", "contact", "sit", "stop") so cameras and
@@ -654,6 +677,8 @@ class Scene:
                     loc=(x, y, z), yaw=w["yaw"],
                     joints={k: [round(x, 5) for x in v] for k, v in eul.items()},
                     face=a.face_at(t), vis=a.visible_at(t))
+                if getattr(a, "scale_keys", None):                    # whole-body size (plan_story shrink)
+                    fr["actors"][a.name]["scale"] = round(w.get("scale", 1.0), 4)
                 if getattr(a, "girth_keys", None):                    # belly size 0..1 (plan_story sink/girth)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.girth_keys):

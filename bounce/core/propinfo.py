@@ -43,6 +43,8 @@ PROPS = {
     "stairs":       dict(size=(5.0, 6.0, 3.0)),
     "remote_floor": dict(size=(0.4, 1.3, 0.18)),
     "tray":         dict(size=(1.8, 1.3, 0.55), hand=True),
+    "cake":         dict(size=(1.9, 1.9, 1.3), hand=True),               # birthday cake, held flat (2026-12-05)
+    "balloons":     dict(size=(2.6, 1.6, 8.4)),                          # party balloons on strings
     # cooties (2026-11-19)
     "marker":       dict(size=(0.5, 0.5, 2.7), hand=True),
     "pool_noodle":  dict(size=(0.64, 5.0, 0.64), hand=True, grip=(0.0, 0.0, -1.7)),
