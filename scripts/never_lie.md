@@ -1,0 +1,3 @@
+# Never LIE in This Town
+
+In this town, if you tell a lie, your nose honks like a clown horn. HONK! My dad told Grandma he loved her cookies. HONK! The Mayor said, "I never take naps." HONK! HONK! I'm Andy, and I never lie. Until today. My teacher asked, "Did you do your homework?" I said, "Yes." HONK! The whole class turned around. She said, "Then where is it?" I said, "My little brother ate it." HONK! Then Mia passed me a note. It said, "Do you like me?" I said, "No." HONK! The whole class went "Ooooh." Mia smiled at me. So I took a deep breath and said, "Okay. Yes, I do." And my nose stayed quiet.
