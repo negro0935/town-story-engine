@@ -1091,25 +1091,22 @@
    "set": "cafeteria",
    "place": {
     "andy": [
-     13.5,
+     21,
      5,
-     -90
+     0
     ]
    },
    "do": [
     {
      "who": "andy",
-     "do": "jump",
-     "at": 0.2,
-     "dx": 4.5,
-     "dy": 0,
-     "height": 4.5
-    },
-    {
-     "who": "andy",
      "do": "face",
      "at": 0,
      "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w3"
     }
    ],
    "life": [
@@ -1120,20 +1117,21 @@
     {
      "at": 0,
      "on": "andy",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
-     "az": -20,
-     "follow": true
+     "az": -15
     }
    ],
-   "lift": {}
+   "lift": {
+    "andy": 3.1
+   }
   },
   {
    "text": "\"Who wants the biggest prize in the world?\"",
    "set": "cafeteria",
    "place": {
     "andy": [
-     19,
+     21,
      5,
      0
     ]
@@ -1330,7 +1328,7 @@
    "set": "cafeteria",
    "place": {
     "andy": [
-     19,
+     21,
      5,
      0
     ]
@@ -1411,9 +1409,18 @@
       "prop:dish5",
       "prop:dish6",
       "prop:dish7",
-      "prop:dish8"
+      "prop:dish8",
+      "prop:dish9",
+      "prop:dish10",
+      "prop:dish11",
+      "prop:dish12",
+      "prop:dish13",
+      "prop:dish14",
+      "prop:dish15",
+      "prop:dish16",
+      "prop:dish17"
      ],
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 0
     }
@@ -1423,8 +1430,8 @@
      "prop": "plate_stack",
      "name": "dish0",
      "pos": [
-      -3.5,
-      -1.5,
+      -3.6,
+      1.6,
       0.06
      ]
     },
@@ -1432,26 +1439,26 @@
      "prop": "plate_stack",
      "name": "dish1",
      "pos": [
-      -2,
-      -2.2,
-      0.06
+      -3.6,
+      1.6,
+      0.76
      ]
     },
     {
      "prop": "plate_stack",
      "name": "dish2",
      "pos": [
-      -0.5,
-      -1.6,
-      0.06
+      -3.6,
+      1.6,
+      1.46
      ]
     },
     {
      "prop": "plate_stack",
      "name": "dish3",
      "pos": [
-      1,
-      -2.3,
+      -2.2,
+      2.4,
       0.06
      ]
     },
@@ -1459,26 +1466,26 @@
      "prop": "plate_stack",
      "name": "dish4",
      "pos": [
-      2.5,
-      -1.5,
-      0.06
+      -2.2,
+      2.4,
+      0.76
      ]
     },
     {
      "prop": "plate_stack",
      "name": "dish5",
      "pos": [
-      3.8,
       -2.2,
-      0.06
+      2.4,
+      1.46
      ]
     },
     {
      "prop": "plate_stack",
      "name": "dish6",
      "pos": [
-      -2.8,
-      -3.2,
+      2.2,
+      2.4,
       0.06
      ]
     },
@@ -1486,18 +1493,99 @@
      "prop": "plate_stack",
      "name": "dish7",
      "pos": [
-      0.2,
-      -3.4,
-      0.06
+      2.2,
+      2.4,
+      0.76
      ]
     },
     {
      "prop": "plate_stack",
      "name": "dish8",
      "pos": [
-      3,
-      -3.3,
+      2.2,
+      2.4,
+      1.46
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish9",
+     "pos": [
+      3.6,
+      1.6,
       0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish10",
+     "pos": [
+      3.6,
+      1.6,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish11",
+     "pos": [
+      3.6,
+      1.6,
+      1.46
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish12",
+     "pos": [
+      -4.6,
+      0,
+      0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish13",
+     "pos": [
+      -4.6,
+      0,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish14",
+     "pos": [
+      -4.6,
+      0,
+      1.46
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish15",
+     "pos": [
+      4.6,
+      0,
+      0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish16",
+     "pos": [
+      4.6,
+      0,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish17",
+     "pos": [
+      4.6,
+      0,
+      1.46
      ]
     }
    ]
@@ -1580,7 +1668,7 @@
      "on": [
       "jax",
       "prop:dish0",
-      "prop:dish2"
+      "prop:dish3"
      ],
      "size": "medium",
      "height": "chest",
@@ -1592,8 +1680,8 @@
      "prop": "plate_stack",
      "name": "dish0",
      "pos": [
-      -3.5,
-      -1.5,
+      -3.6,
+      1.6,
       0.06
      ]
     },
@@ -1601,36 +1689,45 @@
      "prop": "plate_stack",
      "name": "dish1",
      "pos": [
-      -2,
-      -2.2,
-      0.06
+      -3.6,
+      1.6,
+      0.76
      ]
     },
     {
      "prop": "plate_stack",
      "name": "dish2",
      "pos": [
-      -0.5,
-      -1.6,
+      -3.6,
+      1.6,
+      1.46
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish3",
+     "pos": [
+      -2.2,
+      2.4,
       0.06
      ]
     },
     {
      "prop": "plate_stack",
-     "name": "dish6",
+     "name": "dish4",
      "pos": [
-      -2.8,
-      -3.2,
-      0.06
+      -2.2,
+      2.4,
+      0.76
      ]
     },
     {
      "prop": "plate_stack",
-     "name": "dish7",
+     "name": "dish5",
      "pos": [
-      0.2,
-      -3.4,
-      0.06
+      -2.2,
+      2.4,
+      1.46
      ]
     }
    ]
