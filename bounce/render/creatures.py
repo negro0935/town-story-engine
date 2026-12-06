@@ -8,6 +8,8 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   queen       the Cootie Queen: crowned, angry face, purple-spotted, big wings; use scale 3.5-4.5
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
+  backpack    a hungry monster school backpack with a toothy mouth (homework video). "backpack:sleep" = calm,
+              eyes and mouth shut; "backpack:#hex" sets the colour. Scale 1 is kid-sized, 0.45 a normal backpack
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
 Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "style": "queen", "scale": 4, ...}].
@@ -16,7 +18,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -194,6 +196,31 @@ def gatekeeper(k, pose="down", red=False):
             piv.rotation_euler = (math.radians(6), math.radians(sx * 6), 0)
 
 
+def backpack(k, color="#2563eb", sleep=False):
+    """A school backpack that eats kids who skip homework (2026-12-06). Faces +y; ~4.2 tall at scale 1."""
+    dark = "#1e3a8a" if color == "#2563eb" else "#1f2937"
+    k.box((2.6, 1.6, 3.4), (0, 0, 2.15), color, bevel=0.45)                                # main bag
+    k.box((2.2, 0.5, 1.2), (0, 0.85, 1.25), dark, bevel=0.25)                              # front pocket
+    k.box((2.0, 0.08, 0.1), (0, 1.12, 1.75), "#facc15", bevel=0.02)                        # pocket zip
+    k.box((0.25, 0.25, 0.35), (0.7, 1.15, 1.6), "#facc15", bevel=0.05)                     # zip pull
+    k.box((1.0, 0.35, 0.3), (0, 0, 4.0), dark, bevel=0.12)                                 # top handle
+    for sx in (-1, 1):
+        k.box((0.35, 0.25, 3.0), (sx * 0.75, -0.85, 2.2), dark, bevel=0.08)                # shoulder straps
+        k.box((0.6, 0.7, 0.55), (sx * 0.7, 0.1, 0.27), dark, bevel=0.15)                   # stubby feet
+    if sleep:
+        for sx in (-1, 1):
+            k.box((0.55, 0.1, 0.1), (sx * 0.6, 0.82, 3.15), "#111111", bevel=0.03)          # shut eyes
+        k.box((1.0, 0.1, 0.1), (0, 0.82, 2.35), "#111111", bevel=0.03)                      # shut mouth
+        return
+    _eyes(k, 0.6, 0.78, 3.2, r=0.36, angry=True)
+    k.box((1.9, 0.2, 0.85), (0, 0.76, 2.35), "#3b0a0a", bevel=0.15)                         # open mouth
+    k.box((1.2, 0.12, 0.3), (0, 0.84, 2.05), "#f472b6", bevel=0.08)                         # tongue
+    for i in range(6):                                                                     # teeth
+        x = -0.75 + i * 0.3
+        k.box((0.18, 0.1, 0.26), (x, 0.88, 2.66), "#ffffff", bevel=0.02)
+        k.box((0.18, 0.1, 0.22), (x + 0.15, 0.88, 2.04), "#ffffff", bevel=0.02)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -209,6 +236,9 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         queen(k)
     elif style == "dog":
         dog(k)
+    elif style == "backpack":                        # "backpack", "backpack:sleep", "backpack:#16a34a"
+        opts = arg.split(":") if arg else []
+        backpack(k, color=next((o for o in opts if o.startswith("#")), "#2563eb"), sleep="sleep" in opts)
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
