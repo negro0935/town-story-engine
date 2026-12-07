@@ -362,12 +362,13 @@ def frame(S, subject, t, size="medium", height="chest", az=0.0, fov=None, side=0
     prepare(S)
     subs = subject if isinstance(subject, (list, tuple)) else [subject]
     group = len(subs) > 1 or size == "group"
-    pts, heads = [], []
+    pts, heads, ks = [], [], []
     for s in subs:
         p, h = points(s, t)
         pts += p
         if _is_actor(s):
             heads.append(h)
+            ks.append(min(1.0, s.scale_at(t)) if hasattr(s, "scale_at") else 1.0)
     if not heads:
         heads = [points(subs[0], t)[1]]
     if group:
@@ -408,7 +409,8 @@ def frame(S, subject, t, size="medium", height="chest", az=0.0, fov=None, side=0
     ev, eh, cu, cr = _extent(pts, caz, e)
     _, _, up = _basis((0, 0, 0), tuple(-x for x in _u(caz, e)))
     head_u = _dot(tgt, up)                              # target's position on the up axis
-    top_u = max(_dot((h[0], h[1], h[2] + 1.2), up) for h in heads)   # head top incl. hair (bounds: +0.6+0.6)
+    ks = ks or [1.0] * len(heads)
+    top_u = max(_dot((h[0], h[1], h[2] + 1.2 * k), up) for h, k in zip(heads, ks))   # head top incl. hair (x size)
     if face_y is not None:
         v_head = face_y
     elif group or (frac is not None and frac < 0.4):
