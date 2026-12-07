@@ -1758,22 +1758,22 @@
    "set": "cafeteria",
    "place": {
     "ben": [
-     -1.2,
+     -0.19999999999999996,
      1,
      -90
     ],
     "lily": [
-     -2.2,
+     -1.2000000000000002,
      1,
      -90
     ],
     "kai": [
-     -3.2,
+     -2.2,
      1,
      -90
     ],
     "mia": [
-     -4.2,
+     -3.2,
      1,
      -90
     ]
@@ -1847,13 +1847,10 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "prop:bag",
-      "ben"
-     ],
-     "size": "medium",
+     "on": "prop:bag",
+     "size": "wide",
      "height": 1.3,
-     "az": -20,
+     "az": 30,
      "world_az": true
     }
    ],
@@ -1910,12 +1907,11 @@
    "shots": [
     {
      "at": 0,
-     "on": "lily",
+     "on": "prop:bag",
      "size": "wide",
      "height": 1.3,
-     "az": -35,
-     "world_az": true,
-     "pose_at": "0.6"
+     "az": 30,
+     "world_az": true
     }
    ],
    "scale": {
