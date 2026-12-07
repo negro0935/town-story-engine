@@ -26,6 +26,7 @@ SFX = {
     'sad': lambda: np.concatenate([tone(392, 0.28, 0.01, (1, 0.5)), tone(311, 0.5, 0.01, (1, 0.5))]) * 0.6,
     'rise': lambda: np.sin(2 * np.pi * np.cumsum(300 + 900 * (t_(0.5) / 0.5) ** 2) / SR) * np.sin(np.pi * t_(0.5) / 0.5) * 0.6,   # floating up, growing
     'fall': lambda: np.sin(2 * np.pi * np.cumsum(1100 - 800 * (t_(0.5) / 0.5)) / SR) * np.sin(np.pi * t_(0.5) / 0.5) * 0.6,
+    'honk': lambda: (lambda t: np.sign(np.sin(2 * np.pi * np.cumsum(330 + 40 * np.exp(-t * 9) - 25 * t) / SR)) * 0.55 + np.sin(2 * np.pi * np.cumsum(660 - 50 * t) / SR) * 0.3)(t_(0.42)) * np.minimum(1, t_(0.42) / 0.01) * np.clip((0.42 - t_(0.42)) / 0.06, 0, 1) * 0.6,  # clown bulb horn
     'tick': lambda: tone(2400, 0.04, 0.001, (1,)) * 0.5,
 }
 def bed(d):  # 112 bpm, C major I-V-vi-IV, marimba plucks + soft bass + shaker. Deliberately simple and quiet.

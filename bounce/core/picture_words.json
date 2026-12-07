@@ -995,6 +995,26 @@
     "verb:run",
     "prop:finish_ribbon"
    ]
+  },
+  {
+   "words": [
+    "backpack",
+    "backpacks"
+   ],
+   "need": [
+    "creature:backpack"
+   ]
+  },
+  {
+   "words": [
+    "pixelated",
+    "pixels",
+    "pixel",
+    "blocky"
+   ],
+   "need": [
+    "creature:pixel"
+   ]
   }
  ]
 }
