@@ -1004,6 +1004,17 @@
    "need": [
     "creature:backpack"
    ]
+  },
+  {
+   "words": [
+    "pixelated",
+    "pixels",
+    "pixel",
+    "blocky"
+   ],
+   "need": [
+    "creature:pixel"
+   ]
   }
  ]
 }

@@ -10,6 +10,8 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
   backpack    a hungry monster school backpack with a toothy mouth (homework video). "backpack:sleep" = calm,
               eyes and mouth shut; "backpack:#hex" sets the colour. Scale 1 is kid-sized, 0.45 a normal backpack
+  pixel       a kid turned into a glitchy low-res video-game sprite of big cubes (cheat video).
+              "pixel:#shirt:#pants:#skin" sets the colours (default red shirt, dark jeans). Scale 1 is kid-sized
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
 Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "style": "queen", "scale": 4, ...}].
@@ -18,7 +20,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -221,6 +223,51 @@ def backpack(k, color="#2563eb", sleep=False):
         k.box((0.18, 0.1, 0.22), (x + 0.15, 0.88, 2.04), "#ffffff", bevel=0.02)
 
 
+def _shade(hexc, f):
+    h = hexc.lstrip("#")
+    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
+    return "#%02x%02x%02x" % tuple(max(0, min(255, int(c * f))) for c in (r, g, b))
+
+
+def pixel(k, shirt="#dc2626", pants="#1f2a44", skin="#f5c89a", seed=7):
+    """A kid made of 0.5-stud cubes, each a slightly different shade, with a few cubes floating off (2026-12-07).
+    Faces +y; ~5.5 tall at scale 1."""
+    import random
+    rnd = random.Random(seed)
+    v = 0.5
+    cells = []                                                   # (col, row, colour): col 0 = x 0..0.5
+    for r in range(4):                                           # legs
+        for c in (-2, -1, 0, 1):
+            cells.append((c, r, pants))
+    for r in range(4, 8):                                        # torso + arms
+        for c in (-2, -1, 0, 1):
+            cells.append((c, r, shirt))
+        for c in (-4, -3, 2, 3):
+            cells.append((c, r, skin if r == 4 else shirt))
+    for r in range(8, 11):                                       # head
+        for c in (-2, -1, 0, 1):
+            cells.append((c, r, skin))
+    for c, r, col in cells:
+        for d in (-1, 0):
+            if rnd.random() < 0.04 and r not in (8, 9, 10):
+                continue                                         # a missing cube here and there (glitch)
+            jy = rnd.choice((0, 0, 0, 0.08, -0.06))
+            k.box((v * 0.98, v * 0.98, v * 0.98), ((c + 0.5) * v, (d + 0.5) * v + jy, (r + 0.5) * v),
+                  _shade(col, rnd.choice((0.82, 0.92, 1.0, 1.1))), bevel=0.02)
+    fy = 0.5 + 0.03                                              # face on the front of the head
+    for x in (-0.5, 0.5):
+        k.box((0.4, 0.06, 0.45), (x, fy, 4.85), "#111111", bevel=0.01)     # square pixel eyes
+        k.box((0.14, 0.07, 0.14), (x + 0.08, fy + 0.01, 4.95), "#ffffff", bevel=0.0)
+    k.box((1.0, 0.06, 0.2), (0, fy, 4.25), "#111111", bevel=0.01)          # flat pixel mouth
+    for _ in range(7):                                           # loose cubes drifting off
+        x = rnd.choice((-1, 1)) * rnd.uniform(1.4, 2.6)
+        z = rnd.uniform(1.0, 5.8)
+        s_ = rnd.uniform(0.25, 0.42)
+        col = rnd.choice((shirt, shirt, skin, pants, "#22d3ee", "#a855f7"))
+        k.box((s_, s_, s_), (x, rnd.uniform(-0.4, 0.4), z), col, emit=0.25 if col in ("#22d3ee", "#a855f7") else 0.0,
+              bevel=0.02)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -239,6 +286,10 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "backpack":                        # "backpack", "backpack:sleep", "backpack:#16a34a"
         opts = arg.split(":") if arg else []
         backpack(k, color=next((o for o in opts if o.startswith("#")), "#2563eb"), sleep="sleep" in opts)
+    elif style == "pixel":                           # "pixel", "pixel:#shirt:#pants:#skin"
+        cols = [o for o in (arg.split(":") if arg else []) if o.startswith("#")]
+        dflt = ["#dc2626", "#1f2a44", "#f5c89a"]
+        pixel(k, *(cols + dflt[len(cols):])[:3])
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)

@@ -1,0 +1,2116 @@
+{
+ "cast": {
+  "andy": "red",
+  "jax": "jax",
+  "kai": "kai",
+  "lily": "lily",
+  "milo": "milo",
+  "zoe": "zoe",
+  "ivy": "ivy",
+  "teacher": "teacher",
+  "dex": "dex",
+  "theo": "theo"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you cheat in a game, you get pixelated.",
+   "set": "park",
+   "place": {
+    "dex": [
+     -8,
+     0.5,
+     -90
+    ],
+    "theo": [
+     -8,
+     -4.2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1.5,
+      0.5
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2.5,
+      -4.2
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "fall",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "dex",
+     "do": "turkey",
+     "at": "w11",
+     "id": "pd"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pd",
+     "at": "dex",
+     "style": "pixel:#b91c1c:#1a1a1a:#f5d6b8",
+     "scale": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w11",
+     0.7
+    ],
+    [
+     "pop",
+     "w11",
+     0.6
+    ],
+    [
+     "whoosh",
+     "w11",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Kai peeked during hide and seek.",
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "neutral",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": "w2",
+     "turn": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Zap!",
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": 0.12,
+     "id": "pk"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pk",
+     "at": "kai",
+     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a",
+     "scale": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.12,
+     0.7
+    ],
+    [
+     "pop",
+     0.12,
+     0.6
+    ],
+    [
+     "whoosh",
+     0.12,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Now he looks like an old video game.",
+   "set": "park",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pk",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a",
+     "scale": 1.0,
+     "pecks": [
+      "w2",
+      "w5"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.4
+    ],
+    [
+     "boing",
+     "w5",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Lily tripped someone in a race.",
+   "set": "school_front",
+   "place": {
+    "lily": [
+     -8,
+     0.5,
+     -90
+    ],
+    "milo": [
+     -8,
+     -4.2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2,
+      0.5
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1,
+      -4.2
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "fall",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Zap!",
+   "set": "school_front",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "turkey",
+     "at": 0.12,
+     "id": "pl"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": "lily",
+     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8",
+     "scale": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.12,
+     0.7
+    ],
+    [
+     "pop",
+     0.12,
+     0.6
+    ],
+    [
+     "whoosh",
+     0.12,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "She's been blocky ever since.",
+   "set": "school_front",
+   "place": {},
+   "do": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8",
+     "scale": 1.0,
+     "pecks": [
+      "w2",
+      "w4"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Cheaters can't hide here.",
+   "set": "park",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pk",
+     "at": [
+      -1.8,
+      0.5,
+      10
+     ],
+     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a",
+     "scale": 1.0,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "pl",
+     "at": [
+      1.8,
+      0.5,
+      -10
+     ],
+     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8",
+     "scale": 1.0,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I never cheat.",
+   "set": "school_hall",
+   "place": {
+    "andy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w3",
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Even when I really want to win.",
+   "set": "school_hall",
+   "place": {
+    "andy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Today was the big video game tournament.",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     -2,
+     0.5,
+     10
+    ],
+    "jax": [
+     2,
+     0.5,
+     -10
+    ],
+    "milo": [
+     -6.8,
+     1.5,
+     20
+    ],
+    "zoe": [
+     6.8,
+     1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "jax",
+      "prop:tv"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "The final round was me against Jax.",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     -2,
+     0.5,
+     15
+    ],
+    "jax": [
+     2,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Jax never loses.",
+   "set": "classroom",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Because Jax always cheats.",
+   "set": "classroom",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w3",
+     "turn": -25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He had a secret button on his controller.",
+   "set": "classroom",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     "w4",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Everybody knew it, but nobody could prove it.",
+   "set": "classroom",
+   "place": {
+    "milo": [
+     -4.2,
+     0.5,
+     10
+    ],
+    "zoe": [
+     0,
+     0.5,
+     0
+    ],
+    "ivy": [
+     4.2,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "sus"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "sus"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "zoe",
+      "ivy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I lost the first game.",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     -2,
+     0.5,
+     15
+    ],
+    "jax": [
+     2,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w1",
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sad",
+     "w1",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Jax laughed in my face.",
+   "set": "classroom",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      6
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I lost the second game.",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_head",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sad",
+     "w1",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Then Jax pressed the secret button again.",
+   "set": "classroom",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     "w2",
+     0.6
+    ],
+    [
+     "tick",
+     "w4",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Zap!",
+   "set": "classroom",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "controller",
+     "until": 0.12
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "turkey",
+     "at": 0.12,
+     "id": "pj"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pj",
+     "at": "jax",
+     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8",
+     "scale": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.12,
+     0.7
+    ],
+    [
+     "pop",
+     0.12,
+     0.6
+    ],
+    [
+     "whoosh",
+     0.12,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Jax turned into pixels in front of everyone.",
+   "set": "classroom",
+   "place": {
+    "milo": [
+     -4.4,
+     1.5,
+     20
+    ],
+    "zoe": [
+     4.4,
+     1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pj",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8",
+     "scale": 1.0,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "His controller fell right through his blocky hands.",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:controller"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    },
+    {
+     "prop": "controller",
+     "name": "controller",
+     "pos": [
+      1.6,
+      1.4,
+      0.1
+     ],
+     "yaw": 30
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pj",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8",
+     "scale": 1.0,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.5
+    ]
+   ],
+   "not_shown": {
+    "fell": "the controller lies on the floor at Jax's pixel feet",
+    "controller": "the controller lies on the floor next to pixel Jax",
+    "hands": "Jax is a pixel sprite; his controller is on the floor"
+   }
+  },
+  {
+   "text": "He was kicked out.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     -2.4,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      8,
+      0
+     ]
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pj",
+     "at": [
+      1.5,
+      0.5,
+      -90
+     ],
+     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8",
+     "scale": 1.0,
+     "walk": [
+      [
+       0.3,
+       9,
+       0.5
+      ]
+     ],
+     "speed": 3.5
+    }
+   ]
+  },
+  {
+   "text": "I won the tournament!",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.6
+    ],
+    [
+     "ding",
+     "w3",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Everyone cheered.",
+   "set": "classroom",
+   "place": {
+    "milo": [
+     -5.8,
+     0.5,
+     10
+    ],
+    "zoe": [
+     0,
+     0.5,
+     0
+    ],
+    "ivy": [
+     5.8,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0.08,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0.16,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "zoe",
+      "ivy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Even Kai and Lily cheered, with tiny little beeps.",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -4.5,
+      0.06
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pk",
+     "at": [
+      -1.8,
+      0.5,
+      10
+     ],
+     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a",
+     "scale": 1.0,
+     "pecks": [
+      "w3",
+      "w5"
+     ]
+    },
+    {
+     "id": "pl",
+     "at": [
+      1.8,
+      0.5,
+      -10
+     ],
+     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8",
+     "scale": 1.0,
+     "pecks": [
+      "w4",
+      "w6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w6",
+     0.35
+    ],
+    [
+     "ding",
+     "w7",
+     0.35
+    ],
+    [
+     "ding",
+     "w8",
+     0.35
+    ]
+   ]
+  },
+  {
+   "text": "That night, I played at home.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:nl"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "nl",
+     "pos": [
+      3,
+      -1.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I was stuck on one level.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sad",
+     "w3",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "I tried it fifty times.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "dizzy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I typed in a cheat code.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     "w3",
+     0.5
+    ],
+    [
+     "tick",
+     "w4",
+     0.5
+    ],
+    [
+     "tick",
+     "w5",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Just one tiny cheat.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Zap!",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "turkey",
+     "at": 0.12,
+     "id": "pa"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pa",
+     "at": "andy",
+     "style": "pixel:#c81e1e:#23304d:#f5d6b8",
+     "scale": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.12,
+     0.7
+    ],
+    [
+     "pop",
+     0.12,
+     0.6
+    ],
+    [
+     "whoosh",
+     0.12,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Now I'm pixelated too.",
+   "set": "bedroom",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pa",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "pixel:#c81e1e:#23304d:#f5d6b8",
+     "scale": 1.0,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Worth it.",
+   "set": "bedroom",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pa",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "pixel:#c81e1e:#23304d:#f5d6b8",
+     "scale": 1.0,
+     "pecks": [
+      "w0",
+      "w1"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.5
+    ]
+   ]
+  }
+ ]
+}
