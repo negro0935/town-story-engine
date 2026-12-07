@@ -22,3 +22,5 @@ Fix next time:
 
 Formula to repeat:
 everyday phrase -> visible change -> chain of victims -> Andy almost slips -> adult villain is using the rule -> Andy turns it on the villain -> the last line flips the rule.
+- Grade A- (script 17/22). To reach A+: put someone Andy loves in danger (e.g. cousin Milo in the lunch bag) and
+  plant a small loophole early that wins the ending; bring the villain in earlier.
