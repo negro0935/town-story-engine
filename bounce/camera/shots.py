@@ -222,7 +222,8 @@ def points(subject, t):
         # sunk below the floor: frame the visible part, but never tighter than a 3.2-stud span (a head alone
         # framed "close" would fill the lens with hair), so a buried kid keeps some floor around him
         z1 = max(z1, 0.1)
-        z0 = min(max(z0, 0.0), z1 - 3.2)
+        k = subject.scale_at(t) if hasattr(subject, "scale_at") else 1.0     # a shrunk kid may be framed tighter
+        z0 = min(max(z0, 0.0), z1 - 3.2 * min(1.0, k))
         pts = [(x, y, z) for x in (x0, x1) for y in (y0, y1) for z in (z0, z1)]
         hx, hy, _ = b["head"]
         pts.append((hx, hy, b["top"]))

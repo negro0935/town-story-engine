@@ -353,7 +353,7 @@ class Actor:
         if not keys:
             return 1.0
         g = 1.0
-        for (t0, val, dur) in sorted(keys):
+        for (t0, val, dur) in sorted(keys, key=lambda k_: k_[0]):   # by time only: same-time keys keep their order
             if t >= t0 + dur:
                 g = val
             elif t > t0:
