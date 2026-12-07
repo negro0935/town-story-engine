@@ -11,7 +11,7 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   backpack    a hungry monster school backpack with a toothy mouth (homework video). "backpack:sleep" = calm,
               eyes and mouth shut; "backpack:#hex" sets the colour. Scale 1 is kid-sized, 0.45 a normal backpack
   pixel       a kid turned into a glitchy low-res video-game sprite of big cubes (cheat video).
-              "pixel:#shirt:#pants:#skin" sets the colours (default red shirt, dark jeans). Scale 1 is kid-sized
+              "pixel:#shirt:#pants:#skin[:#hair]" sets the colours (default red shirt, dark jeans). Scale 1 is kid-sized
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
 Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "style": "queen", "scale": 4, ...}].
@@ -229,7 +229,7 @@ def _shade(hexc, f):
     return "#%02x%02x%02x" % tuple(max(0, min(255, int(c * f))) for c in (r, g, b))
 
 
-def pixel(k, shirt="#dc2626", pants="#1f2a44", skin="#f5c89a", seed=7):
+def pixel(k, shirt="#dc2626", pants="#1f2a44", skin="#f5c89a", hair=None, seed=7):
     """A kid made of 0.5-stud cubes, each a slightly different shade, with a few cubes floating off (2026-12-07).
     Faces +y; ~5.5 tall at scale 1."""
     import random
@@ -244,12 +244,15 @@ def pixel(k, shirt="#dc2626", pants="#1f2a44", skin="#f5c89a", seed=7):
             cells.append((c, r, shirt))
         for c in (-4, -3, 2, 3):
             cells.append((c, r, skin if r == 4 else shirt))
-    for r in range(8, 11):                                       # head
+    for r in range(8, 11):                                       # head (top row = hair when given)
         for c in (-2, -1, 0, 1):
-            cells.append((c, r, skin))
+            cells.append((c, r, hair if (hair and r == 10) else skin))
+    if hair:                                                     # a blocky hair / hat cap on top
+        for c in (-2, -1, 0, 1):
+            cells.append((c, 11, hair))
     for c, r, col in cells:
         for d in (-1, 0):
-            if rnd.random() < 0.04 and r not in (8, 9, 10):
+            if rnd.random() < 0.04 and r < 8:
                 continue                                         # a missing cube here and there (glitch)
             jy = rnd.choice((0, 0, 0, 0.08, -0.06))
             k.box((v * 0.98, v * 0.98, v * 0.98), ((c + 0.5) * v, (d + 0.5) * v + jy, (r + 0.5) * v),
@@ -289,7 +292,7 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "pixel":                           # "pixel", "pixel:#shirt:#pants:#skin"
         cols = [o for o in (arg.split(":") if arg else []) if o.startswith("#")]
         dflt = ["#dc2626", "#1f2a44", "#f5c89a"]
-        pixel(k, *(cols + dflt[len(cols):])[:3])
+        pixel(k, *(cols + dflt[len(cols):])[:3], hair=cols[3] if len(cols) > 3 else None)
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)

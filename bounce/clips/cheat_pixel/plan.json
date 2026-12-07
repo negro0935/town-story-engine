@@ -90,7 +90,7 @@
     {
      "id": "pd",
      "at": "dex",
-     "style": "pixel:#b91c1c:#1a1a1a:#f5d6b8",
+     "style": "pixel:#b91c1c:#1a1a1a:#f5d6b8:#22b8e6",
      "scale": 1.0
     }
    ],
@@ -199,7 +199,7 @@
     {
      "id": "pk",
      "at": "kai",
-     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a",
+     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a:#1a1410",
      "scale": 1.0
     }
    ],
@@ -251,7 +251,7 @@
       0.5,
       0
      ],
-     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a",
+     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a:#1a1410",
      "scale": 1.0,
      "pecks": [
       "w2",
@@ -375,7 +375,7 @@
     {
      "id": "pl",
      "at": "lily",
-     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8",
+     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8:#f2d28c",
      "scale": 1.0
     }
    ],
@@ -427,7 +427,7 @@
       0.5,
       0
      ],
-     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8",
+     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8:#f2d28c",
      "scale": 1.0,
      "pecks": [
       "w2",
@@ -466,7 +466,7 @@
       0.5,
       10
      ],
-     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a",
+     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a:#1a1410",
      "scale": 1.0,
      "pecks": [
       "w1"
@@ -479,7 +479,7 @@
       0.5,
       -10
      ],
-     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8",
+     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8:#f2d28c",
      "scale": 1.0,
      "pecks": [
       "w3"
@@ -564,22 +564,22 @@
    "set": "classroom",
    "place": {
     "andy": [
-     -2,
+     -3,
      0.5,
      10
     ],
     "jax": [
-     2,
+     3,
      0.5,
      -10
     ],
     "milo": [
-     -6.8,
+     -7.2,
      1.5,
      20
     ],
     "zoe": [
-     6.8,
+     7.2,
      1.5,
      -20
     ]
@@ -1266,7 +1266,7 @@
     {
      "id": "pj",
      "at": "jax",
-     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8",
+     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8:#e9c98a",
      "scale": 1.0
     }
    ],
@@ -1363,7 +1363,7 @@
       0.5,
       0
      ],
-     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8",
+     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8:#e9c98a",
      "scale": 1.0,
      "pecks": [
       "w3"
@@ -1383,9 +1383,11 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "prop:controller"
-     ],
+     "on": {
+      "x": 0.8,
+      "y": 0.8,
+      "yaw": 0
+     },
      "size": "medium",
      "height": "chest",
      "az": 0
@@ -1420,7 +1422,7 @@
       0.5,
       0
      ],
-     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8",
+     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8:#e9c98a",
      "scale": 1.0,
      "pecks": [
       "w2"
@@ -1501,7 +1503,7 @@
       0.5,
       -90
      ],
-     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8",
+     "style": "pixel:#1d4ed8:#1a1a1a:#f5d6b8:#e9c98a",
      "scale": 1.0,
      "walk": [
       [
@@ -1700,7 +1702,7 @@
       0.5,
       10
      ],
-     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a",
+     "style": "pixel:#d4a017:#2a3a5c:#7a4a2a:#1a1410",
      "scale": 1.0,
      "pecks": [
       "w3",
@@ -1714,7 +1716,7 @@
       0.5,
       -10
      ],
-     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8",
+     "style": "pixel:#9cc7ee:#f3d6e4:#f5d6b8:#f2d28c",
      "scale": 1.0,
      "pecks": [
       "w4",
@@ -1999,7 +2001,7 @@
     {
      "id": "pa",
      "at": "andy",
-     "style": "pixel:#c81e1e:#23304d:#f5d6b8",
+     "style": "pixel:#c81e1e:#23304d:#f5d6b8:#d42a2a",
      "scale": 1.0
     }
    ],
@@ -2051,7 +2053,7 @@
       0.5,
       0
      ],
-     "style": "pixel:#c81e1e:#23304d:#f5d6b8",
+     "style": "pixel:#c81e1e:#23304d:#f5d6b8:#d42a2a",
      "scale": 1.0,
      "pecks": [
       "w2"
@@ -2096,7 +2098,7 @@
       0.5,
       0
      ],
-     "style": "pixel:#c81e1e:#23304d:#f5d6b8",
+     "style": "pixel:#c81e1e:#23304d:#f5d6b8:#d42a2a",
      "scale": 1.0,
      "pecks": [
       "w0",
