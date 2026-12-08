@@ -55,7 +55,7 @@
      "at": "w5",
      "item": "candy",
      "n": 60,
-     "area": 3.0,
+     "area": 2.4,
      "dur": 1.6,
      "who": "jax",
      "fall": 0.5,
@@ -77,10 +77,10 @@
      "follow": true
     },
     {
-     "at": "w4",
+     "at": "w3",
      "on": "jax",
      "size": "medium",
-     "height": 3.5,
+     "height": "high",
      "az": 0
     }
    ],
@@ -396,15 +396,10 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "kai",
-      "jax",
-      "ben"
-     ],
-     "size": "group",
+     "on": "ben",
+     "size": "medium",
      "height": 3.0,
-     "az": 0,
-     "world_az": true
+     "az": 0
     }
    ],
    "text": "Lollipops bonked the whole playground."
@@ -1560,15 +1555,10 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "lily",
-      "andy",
-      "kai"
-     ],
-     "size": "group",
-     "height": 1.2,
-     "az": 0,
-     "world_az": true
+     "on": "andy",
+     "size": "medium",
+     "height": 1.6,
+     "az": 0
     }
    ],
    "text": "The candy piled up to our knees."
