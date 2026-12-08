@@ -630,7 +630,8 @@
    "need": [
     "face:cry",
     "face:sob",
-    "face:teary"
+    "face:teary",
+    "face:laughcry"
    ]
   },
   {
@@ -642,7 +643,8 @@
    "need": [
     "face:joy",
     "face:grin",
-    "face:happy"
+    "face:happy",
+    "face:laughcry"
    ]
   },
   {
@@ -1014,6 +1016,68 @@
    ],
    "need": [
     "creature:pixel"
+   ]
+  },
+  {
+   "words": [
+    "candy",
+    "candies",
+    "gumdrops",
+    "gumdrop",
+    "sweets"
+   ],
+   "need": [
+    "verb:rain",
+    "prop:candy_pile",
+    "prop:candy_scatter",
+    "prop:candy_bag",
+    "held:lollipop",
+    "prop:candy",
+    "prop:candy_mound"
+   ]
+  },
+  {
+   "words": [
+    "lollipops",
+    "lollipop"
+   ],
+   "need": [
+    "verb:rain",
+    "held:lollipop",
+    "prop:candy_pile",
+    "prop:candy_scatter",
+    "prop:candy_mound"
+   ]
+  },
+  {
+   "words": [
+    "broccoli"
+   ],
+   "need": [
+    "verb:rain",
+    "prop:broccoli_pile",
+    "prop:broccoli"
+   ]
+  },
+  {
+   "words": [
+    "crayon",
+    "crayons"
+   ],
+   "need": [
+    "held:crayon_broken",
+    "prop:crayon_broken"
+   ]
+  },
+  {
+   "words": [
+    "balloon",
+    "balloons"
+   ],
+   "need": [
+    "prop:balloons",
+    "held:balloons",
+    "prop:balloon"
    ]
   }
  ]

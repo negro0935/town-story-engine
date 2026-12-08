@@ -634,10 +634,104 @@ def balloons(k):
         k.cyl(0.025, L, (x / 2, y / 2, 0.4 + (z - 0.4) / 2), "#e5e7eb", rot=(0, tilt, yaw), sides=6, bevel=0.0)
         k.sphere(0.55, (x, y, z + 0.55), c, scale=(1, 1, 1.2), rough=0.25)
 
+
+# ------------------------------------------------------------------ candy rain (2026-12-08)
+_CANDY = ("#ef4444", "#f472b6", "#facc15", "#22c55e", "#3b82f6", "#a855f7", "#fb923c")
+
+
+def _candy_bits(k, rng, n, place):
+    """n small sweets at the points place(i) -> (x, y, z): wrapped candies, gumdrops and lollipop discs."""
+    for i in range(n):
+        x, y, z = place(i)
+        c = _CANDY[rng.randrange(len(_CANDY))]
+        kind = i % 3
+        if kind == 0:
+            k.sphere(0.3, (x, y, z), c, scale=(1.3, 0.85, 0.8), rough=0.2, emit=0.15)
+            for sx in (-1, 1):
+                k.cyl(0.2, 0.28, (x + sx * 0.48, y, z), c, rot=(0, sx * 90, 0), r2=0.04, sides=8, rough=0.2, emit=0.15)
+        elif kind == 1:
+            k.cyl(0.3, 0.36, (x, y, z), c, r2=0.15, sides=12, rough=0.15, emit=0.2)
+        else:
+            k.cyl(0.38, 0.14, (x, y, z + 0.05), c, rot=(rng.uniform(-40, 40), rng.uniform(-40, 40), 0), sides=16,
+                  rough=0.2, emit=0.15)
+            k.cyl(0.2, 0.16, (x, y, z + 0.05), "#ffffff", rot=(0, 0, 0), sides=12, rough=0.2, emit=0.2)
+
+
+def candy_pile(k):
+    """A dome of candy (base radius 2.4, 1.5 tall). Stand someone in the middle and it buries them to the knees;
+    "scale": 2.6 reaches a kid's chin."""
+    rng = random.Random(7)
+    k.sphere(2.4, (0, 0, 0), "#f9a8d4", scale=(1, 1, 0.6), rough=0.4)
+    def on_dome(i):
+        a = i * 2.39996
+        rr = 2.3 * math.sqrt((i + 0.5) / 70.0)
+        z = 1.44 * math.sqrt(max(0.0, 1 - (rr / 2.4) ** 2))
+        return rr * math.cos(a), rr * math.sin(a), z
+    _candy_bits(k, rng, 70, on_dome)
+
+
+def candy_mound(k):
+    """A steep candy mountain (radius 2.6, 4 tall): a kid standing in the middle shows only the head."""
+    rng = random.Random(8)
+    k.sphere(2.6, (0, 0, 0), "#f9a8d4", scale=(1, 1, 1.45), rough=0.4)
+    def on_dome(i):
+        a = i * 2.39996
+        rr = 2.45 * math.sqrt((i + 0.5) / 90.0)
+        z = 3.77 * math.sqrt(max(0.0, 1 - (rr / 2.6) ** 2))
+        return rr * math.cos(a), rr * math.sin(a), z
+    _candy_bits(k, rng, 90, on_dome)
+
+
+def candy_scatter(k):
+    """Candy spread on the floor around the stage (8 x 6 studs)."""
+    rng = random.Random(11)
+    _candy_bits(k, rng, 45, lambda i: (rng.uniform(-4, 4), rng.uniform(-3, 3), 0.22))
+
+
+def candy_bag(k):
+    """A big white sack stuffed with candy (placed, 2.8 tall)."""
+    rng = random.Random(5)
+    k.sphere(1.3, (0, 0, 1.2), "#f5f0e6", scale=(1, 0.9, 0.95), rough=0.9)
+    k.cyl(1.05, 0.5, (0, 0, 2.2), "#ece5d6", r2=1.2, sides=20, rough=0.9)
+    _candy_bits(k, rng, 16, lambda i: (rng.uniform(-0.8, 0.8), rng.uniform(-0.7, 0.7), 2.5 + rng.uniform(0, 0.25)))
+    k.box((1.0, 0.05, 0.55), (0, -1.15, 1.25), "#facc15", rough=0.5, bevel=0.0)       # yellow label
+    k.box((0.55, 0.06, 0.12), (0, -1.18, 1.25), "#b45309", rough=0.5, bevel=0.0)
+
+
+def broccoli_pile(k):
+    """A heap of broccoli (radius 2.2, about 1.8 tall)."""
+    rng = random.Random(9)
+    k.sphere(2.1, (0, 0, 0), "#3f8f3a", scale=(1, 1, 0.55), rough=0.9)
+    for i in range(34):
+        a = i * 2.39996
+        rr = 2.0 * math.sqrt((i + 0.5) / 34.0)
+        z = 1.15 * math.sqrt(max(0.0, 1 - (rr / 2.1) ** 2))
+        x, y = rr * math.cos(a), rr * math.sin(a)
+        k.cyl(0.14, 0.5, (x, y, z), "#86c06c", rot=(rng.uniform(-50, 50), rng.uniform(-50, 50), 0), sides=8, bevel=0.0)
+        for (dx, dy, dz, r) in ((0, 0, 0.35, 0.3), (0.22, 0.05, 0.25, 0.22), (-0.2, -0.05, 0.25, 0.22)):
+            k.sphere(r, (x + dx, y + dy, z + dz), "#2f7a2b", rough=0.9)
+
+
+def lollipop(k):
+    """A big swirl lollipop, held up by its stick."""
+    k.cyl(0.06, 1.0, (0, 0, 0.5), "#f8fafc", sides=8, bevel=0.0)
+    k.cyl(0.55, 0.18, (0, 0, 1.45), "#ef4444", rot=(90, 0, 0), sides=24, rough=0.2, emit=0.2)
+    k.torus(0.32, 0.07, (0, -0.1, 1.45), "#ffffff", rot=(90, 0, 0), seg=20, ring=8, rough=0.2)
+    k.cyl(0.12, 0.2, (0, 0, 1.45), "#f472b6", rot=(90, 0, 0), sides=12, rough=0.2, emit=0.2)
+
+
+def crayon_broken(k):
+    """A fat blue crayon snapped in two (held)."""
+    for sx, tip in ((-1, False), (1, True)):
+        k.cyl(0.16, 0.7, (sx * 0.42, 0, 0.2), "#2563eb", rot=(0, 90, sx * 12), sides=10, rough=0.5)
+        k.cyl(0.17, 0.3, (sx * 0.42, 0, 0.2), "#f8fafc", rot=(0, 90, sx * 12), sides=10, rough=0.6)
+        if tip:
+            k.cyl(0.16, 0.25, (0.88, 0.1, 0.2), "#2563eb", rot=(0, 90, 12), r2=0.03, sides=10, rough=0.5)
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
-    "cake balloons swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
+    "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
 

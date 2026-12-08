@@ -45,6 +45,14 @@ PROPS = {
     "tray":         dict(size=(1.8, 1.3, 0.55), hand=True),
     "cake":         dict(size=(1.9, 1.9, 1.3), hand=True),               # birthday cake, held flat (2026-12-05)
     "balloons":     dict(size=(2.6, 1.6, 8.4)),                          # party balloons on strings
+    # candy rain (2026-12-08)
+    "candy_pile":   dict(size=(4.8, 4.8, 1.6)),                          # dome; scale 2.6 buries a kid to the chin
+    "candy_mound":  dict(size=(5.2, 5.2, 4.0)),                          # steep; buries a kid to the chin
+    "candy_scatter": dict(size=(8.0, 6.0, 0.4)),
+    "candy_bag":    dict(size=(2.6, 2.4, 2.8)),
+    "broccoli_pile": dict(size=(4.4, 4.4, 1.9)),
+    "lollipop":     dict(size=(1.1, 0.2, 1.9), hand=True),
+    "crayon_broken": dict(size=(1.9, 0.4, 0.4), hand=True),
     # cooties (2026-11-19)
     "marker":       dict(size=(0.5, 0.5, 2.7), hand=True),
     "pool_noodle":  dict(size=(0.64, 5.0, 0.64), hand=True, grip=(0.0, 0.0, -1.7)),

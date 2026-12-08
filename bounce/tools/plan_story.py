@@ -493,6 +493,19 @@ def build_beat(plan, i):
         if verb == "sfx":
             S.effect(t, "sfx", name=d["name"], gain=d.get("gain", 0.8), dur=d.get("dur"))
             continue
+        if verb == "rain":                           # things pour from the sky: {"item": candy|broccoli, "n", "area",
+            if "pos" in d:                           #  "dur", "fall", "size", "height"} over "who" or "pos": [x, y]
+                cx, cy = d["pos"][0], d["pos"][1]
+            else:
+                ra = actors[d["who"]]
+                cx, cy = ra.value("root.x", t), ra.value("root.y", t)
+            fall, rdur = d.get("fall", 0.75), d.get("dur", 1.5)
+            S.effect(t, "rain", pos=(cx, cy, 0.0), item=d.get("item", "candy"), n=d.get("n", 30),
+                     area=d.get("area", 4.0), dur=rdur, fall=fall, size=d.get("size", 1.0),
+                     height=d.get("height", 14.0), until=dur + 0.5)
+            for j in range(max(2, int(rdur / 0.25))):  # a patter of landings
+                S.effect(t + fall + j * 0.25, "sfx", name="hit_soft_light" if j % 2 else "ui_drop", gain=0.35)
+            continue
         a = actors[d["who"]]
         busy.add(d["who"])
         if verb in ("walk", "run", "scurry", "carry"):

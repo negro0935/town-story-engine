@@ -26,7 +26,8 @@ import random
 import sys
 
 import bpy
-from mathutils import Vector
+import bmesh
+from mathutils import Euler, Matrix, Vector
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -1454,6 +1455,117 @@ def build_effects(data):
                     sc = rad * (1.0 + 0.45 * j / max(1, frames - 1))
                     ob.scale = (sc, sc, sc)
                     ob.keyframe_insert("scale", frame=f0 + j)
+
+
+        elif kind == "rain":
+            _rain(e, f0, fps, rng)
+
+
+# ------------------------------------------------------------------ raining items (candy / broccoli, 2026-12-08)
+
+_RAIN_MESHES = {}
+CANDY_COLS = ("#ef4444", "#f472b6", "#facc15", "#22c55e", "#3b82f6", "#a855f7", "#fb923c")
+
+
+def _rain_mesh(item, col):
+    """One mesh per (item, colour): parts with their own materials, about 1 stud across, centred on the origin."""
+    key = (item, col)
+    if key in _RAIN_MESHES:
+        return _RAIN_MESHES[key]
+    bm = bmesh.new()
+    mats = []
+
+    def part(fn, color, rough=0.3, emit=0.15):
+        if color not in mats:
+            mats.append(color)
+        idx = mats.index(color)
+        before = set(bm.faces)
+        fn()
+        for f_ in bm.faces:
+            if f_ not in before:
+                f_.material_index = idx
+                f_.smooth = True
+
+    def sph(r, loc, sc=(1, 1, 1), u=12, v=8):
+        g = bmesh.ops.create_uvsphere(bm, u_segments=u, v_segments=v, radius=r)
+        bmesh.ops.scale(bm, vec=sc, verts=g["verts"])
+        bmesh.ops.translate(bm, vec=loc, verts=g["verts"])
+
+    def cone(r1, r2, h, loc, rot_y=0.0, sides=10):
+        g = bmesh.ops.create_cone(bm, cap_ends=True, segments=sides, radius1=r1, radius2=r2, depth=h)
+        if rot_y:
+            bmesh.ops.rotate(bm, verts=g["verts"], cent=(0, 0, 0), matrix=Matrix.Rotation(rot_y, 3, "Y"))
+        bmesh.ops.translate(bm, vec=loc, verts=g["verts"])
+
+    if item == "candy":           # wrapped sweet: a fat oval with two twisted wrapper ends
+        part(lambda: sph(0.34, (0, 0, 0), (1.25, 0.85, 0.85)), col, 0.2, 0.25)
+        part(lambda: cone(0.05, 0.26, 0.34, (0.55, 0, 0), math.pi / 2, 8), col, 0.2, 0.25)
+        part(lambda: cone(0.05, 0.26, 0.34, (-0.55, 0, 0), -math.pi / 2, 8), col, 0.2, 0.25)
+        part(lambda: sph(0.12, (0.0, -0.27, 0.12), (1.6, 0.3, 0.6), 8, 6), "#ffffff", 0.2, 0.6)      # shine stripe
+    elif item == "lollipop":      # swirl disc on a white stick
+        part(lambda: cone(0.42, 0.42, 0.16, (0, 0, 0.3), math.pi / 2, 20), col, 0.25, 0.25)
+        part(lambda: cone(0.25, 0.25, 0.18, (0, 0, 0.3), math.pi / 2, 16), "#ffffff", 0.25, 0.3)
+        part(lambda: cone(0.12, 0.12, 0.2, (0, 0, 0.3), math.pi / 2, 12), col, 0.25, 0.25)
+        part(lambda: cone(0.05, 0.05, 0.75, (0, 0, -0.32), 0.0, 6), "#f8fafc", 0.4, 0.1)
+    elif item == "gumdrop":
+        part(lambda: cone(0.34, 0.16, 0.42, (0, 0, 0), 0.0, 14), col, 0.15, 0.3)
+        part(lambda: sph(0.16, (0, 0, 0.2), (1, 1, 0.6), 10, 6), col, 0.15, 0.3)
+    else:                          # broccoli: pale stalk + dark green florets
+        part(lambda: cone(0.16, 0.24, 0.7, (0, 0, -0.3), 0.0, 10), "#86c06c", 0.6, 0.05)
+        for (x, y, z, r) in ((0, 0, 0.25, 0.34), (0.3, 0.05, 0.12, 0.26), (-0.3, -0.05, 0.12, 0.26),
+                             (0.05, 0.3, 0.12, 0.25), (-0.05, -0.3, 0.14, 0.25)):
+            part(lambda x=x, y=y, z=z, r=r: sph(r, (x, y, z)), "#2f7a2b", 0.85, 0.0)
+    me = bpy.data.meshes.new("rain_" + item)
+    bm.to_mesh(me)
+    bm.free()
+    for c in mats:
+        me.materials.append(mat("rain_%s" % c.strip("#"), c, rough=0.3, emit=0.15))
+    _RAIN_MESHES[key] = me
+    return me
+
+
+def _rain(e, f0, fps, rng):
+    """Items pour from the sky over a disc: {"pos": (x, y, z_floor), "area": r, "n", "dur" (landings spread over it),
+    "item": candy|broccoli (candy mixes wrapped sweets, lollipops and gumdrops), "size", "height", "until" (seconds,
+    they lie there until then), "fall" (seconds in the air)}."""
+    item = e.get("item", "candy")
+    n, area = e.get("n", 30), e.get("area", 4.0)
+    dur, fall = e.get("dur", 1.5), e.get("fall", 0.75)
+    size, height = e.get("size", 1.0), e.get("height", 14.0)
+    cx, cy, cz = e["pos"]
+    f_end = int(round(e.get("until", e["t"] + dur + 3.0) * fps)) + 1
+    kinds = ("candy", "candy", "lollipop", "gumdrop") if item == "candy" else (item,)
+    for i in range(n):
+        it = kinds[i % len(kinds)]
+        col = CANDY_COLS[rng.randrange(len(CANDY_COLS))]
+        ob = _link(bpy.data.objects.new("rain_" + it, _rain_mesh(it, col)))
+        ob.visible_shadow = False
+        a, r = rng.uniform(0, 2 * math.pi), area * math.sqrt(rng.uniform(0.0, 1.0))
+        x, y = cx + r * math.cos(a), cy + r * math.sin(a)
+        sz = size * rng.uniform(0.8, 1.15) * (1.3 if it == "broccoli" else 1.0)
+        rest_z = cz + 0.22 * sz
+        land = f0 + int(round(rng.uniform(0, dur) * fps)) + int(round(fall * fps))
+        start = land - int(round(fall * fps))
+        z0 = rest_z + height * rng.uniform(0.8, 1.2)
+        r0 = Vector((rng.uniform(0, 6.3), rng.uniform(0, 6.3), rng.uniform(0, 6.3)))
+        spin = Vector((rng.uniform(-9, 9), rng.uniform(-9, 9), rng.uniform(-6, 6)))
+        rest = Euler((math.pi / 2 if it == "lollipop" else 0.0, 0.0, rng.uniform(0, 6.3)))
+        ob.scale = (sz, sz, sz)
+        _key_life(ob, start, max(land + 2, f_end))
+        nfall = max(1, land - start)
+        for f in range(start, land + 1):
+            u = (f - start) / nfall
+            ob.location = (x, y, z0 + (rest_z - z0) * u * u)              # accelerating fall
+            rr = r0 + spin * (f - start) / fps
+            ob.rotation_euler = (rr.x, rr.y, rr.z)
+            ob.keyframe_insert("location", frame=f)
+            ob.keyframe_insert("rotation_euler", frame=f)
+        for j, hz in enumerate((0.35, 0.12, 0.0)):                              # little bounce, then lie flat
+            f = land + 1 + j * 2
+            ob.location = (x, y, rest_z + hz * sz)
+            ob.rotation_euler = rest
+            ob.keyframe_insert("location", frame=f)
+            ob.keyframe_insert("rotation_euler", frame=f)
 
 
 def update_effects(frame, data, fr):

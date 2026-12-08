@@ -1,0 +1,3253 @@
+{
+ "cast": {
+  "andy": "red",
+  "mia": "mia",
+  "ben": "ben",
+  "jax": "jax",
+  "dex": "dex",
+  "grandma": "grandma",
+  "mayor": "mayor",
+  "mom": "mom",
+  "lily": "lily",
+  "kai": "kai",
+  "zoe": "zoe",
+  "ivy": "ivy"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "fall",
+     "at": "w2",
+     "face": "pain"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w3",
+     "face": "sob"
+    },
+    {
+     "do": "rain",
+     "at": "w5",
+     "item": "candy",
+     "n": 45,
+     "area": 3.0,
+     "dur": 1.6,
+     "who": "jax",
+     "fall": 0.6
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "wide",
+     "height": 2.5,
+     "az": 0
+    }
+   ],
+   "text": "In this town, when you cry, it rains candy."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "candy",
+     "n": 30,
+     "area": 2.5,
+     "dur": 1.5,
+     "who": "dex",
+     "fall": 0.5
+    }
+   ],
+   "props": [
+    {
+     "prop": "candy_mound",
+     "name": "candy",
+     "pos": [
+      0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "medium",
+     "height": 3.5,
+     "az": 0,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "text": "Cry too long, and the candy buries you."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "crayon_broken"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "cry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "My little sister Mia cried over a broken crayon."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "sob"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "candy",
+     "n": 50,
+     "area": 4.5,
+     "dur": 1.0,
+     "who": "mia",
+     "fall": 0.45
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ],
+   "text": "Gumdrops everywhere."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "ben": [
+     -5,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "fall",
+     "at": "w1",
+     "face": "pain"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w5",
+     "face": "cry"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "text": "Ben scraped his knee and cried."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "lily": [
+     -5.6,
+     1.6,
+     20
+    ],
+    "kai": [
+     -1.9,
+     0.6,
+     8
+    ],
+    "jax": [
+     1.9,
+     0.6,
+     -8
+    ],
+    "zoe": [
+     5.6,
+     1.6,
+     -20
+    ],
+    "ben": [
+     0,
+     -2.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w0",
+     "pose": "hands_on_head",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_head",
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w0",
+     "pose": "hands_on_head",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "candy",
+     "n": 70,
+     "area": 6.5,
+     "dur": 1.2,
+     "pos": [
+      0,
+      0.5
+     ],
+     "fall": 0.45,
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "kai",
+      "jax",
+      "zoe"
+     ],
+     "size": "group",
+     "height": 2.6,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Lollipops bonked the whole playground."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w3",
+     "pose": "point",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "text": "Grandma says there's one secret."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w2",
+     "face": "laughcry"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_face",
+     "face": "laughcry"
+    },
+    {
+     "do": "rain",
+     "at": "w7",
+     "item": "broccoli",
+     "n": 22,
+     "area": 3.0,
+     "dur": 1.0,
+     "who": "grandma",
+     "fall": 0.5
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w9",
+     "pose": "shrug",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "grandma",
+     "size": "wide",
+     "height": 2.8,
+     "az": 0
+    }
+   ],
+   "text": "If you laugh so hard you cry, it rains broccoli instead."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hips",
+     "face": "smug"
+    }
+   ],
+   "not_shown": {
+    "cry": "the line says Andy never cries: he is laughing"
+   },
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "I'm Andy, and I never cry."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "I laugh at everything."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 1.2,
+     "az": 0
+    }
+   ],
+   "text": "Even stubbed toes."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ],
+    "lily": [
+     -4.8,
+     0.0,
+     20
+    ],
+    "kai": [
+     4.8,
+     0.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug",
+     "face": "sad"
+    },
+    {
+     "who": "lily",
+     "do": "eat",
+     "at": 0,
+     "item": "lollipop",
+     "until": "w8"
+    },
+    {
+     "who": "kai",
+     "do": "eat",
+     "at": "0.3",
+     "item": "lollipop",
+     "until": "w8"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "andy",
+      "kai"
+     ],
+     "size": "group",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "So I've never had one piece of candy."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w4",
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w4",
+     "pose": "point",
+     "face": "evil"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "text": "Then the mayor had an idea."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0.8,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w4",
+     "pose": "arms_crossed",
+     "face": "evil"
+    }
+   ],
+   "props": [
+    {
+     "prop": "candy_bag",
+     "name": "candy",
+     "pos": [
+      -2.2,
+      0.8,
+      0
+     ],
+     "yaw": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "prop:candy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "He wanted all the candy for himself."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "lily": [
+     -7.0,
+     1.6,
+     20
+    ],
+    "kai": [
+     -2.4,
+     0.6,
+     8
+    ],
+    "jax": [
+     2.4,
+     0.6,
+     -8
+    ],
+    "zoe": [
+     7.0,
+     1.6,
+     -20
+    ],
+    "mayor": [
+     -10.0,
+     3.0,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w3",
+     "pose": "point",
+     "face": "evil"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "lily",
+      "kai",
+      "jax",
+      "zoe"
+     ],
+     "size": "group",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "So he canceled recess."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "lily": [
+     -7.0,
+     1.6,
+     20
+    ],
+    "kai": [
+     -2.4,
+     0.6,
+     8
+    ],
+    "jax": [
+     2.4,
+     0.6,
+     -8
+    ],
+    "zoe": [
+     7.0,
+     1.6,
+     -20
+    ],
+    "dex": [
+     -4.7,
+     -2.6,
+     12
+    ],
+    "ivy": [
+     4.7,
+     -2.6,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "dex",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "ivy",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "kai",
+      "jax",
+      "zoe"
+     ],
+     "size": "group",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Every kid cried."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "lily": [
+     -7.0,
+     1.6,
+     20
+    ],
+    "kai": [
+     -2.4,
+     0.6,
+     8
+    ],
+    "jax": [
+     2.4,
+     0.6,
+     -8
+    ],
+    "zoe": [
+     7.0,
+     1.6,
+     -20
+    ],
+    "dex": [
+     -4.7,
+     -2.6,
+     12
+    ],
+    "ivy": [
+     4.7,
+     -2.6,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "candy",
+     "n": 90,
+     "area": 6.5,
+     "dur": 1.2,
+     "pos": [
+      0,
+      0
+     ],
+     "fall": 0.4,
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "kai",
+      "jax",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": 3.0,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Candy poured down."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0.8,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w2",
+     "pose": "scrub",
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "candy_scatter",
+     "name": "candy",
+     "pos": [
+      0,
+      0.5,
+      0
+     ]
+    },
+    {
+     "prop": "candy_bag",
+     "name": "bag",
+     "pos": [
+      -2.4,
+      1.2,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "prop:bag"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "The mayor scooped it into his bag."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "mayor": [
+     1.6,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      -2.0,
+      -0.5,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "prop:tv"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Then he banned cartoons."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "lily": [
+     -7.0,
+     1.6,
+     20
+    ],
+    "kai": [
+     -2.4,
+     0.6,
+     8
+    ],
+    "jax": [
+     2.4,
+     0.6,
+     -8
+    ],
+    "zoe": [
+     7.0,
+     1.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "sob"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "sob"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    }
+   ],
+   "text": "More crying."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "lily": [
+     -7.0,
+     1.6,
+     20
+    ],
+    "kai": [
+     -2.4,
+     0.6,
+     8
+    ],
+    "jax": [
+     2.4,
+     0.6,
+     -8
+    ],
+    "zoe": [
+     7.0,
+     1.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "candy",
+     "n": 60,
+     "area": 5.0,
+     "dur": 0.9,
+     "pos": [
+      0,
+      0.5
+     ],
+     "fall": 0.35,
+     "size": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "candy_scatter",
+     "name": "candy",
+     "pos": [
+      0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "kai",
+      "jax",
+      "zoe"
+     ],
+     "size": "group",
+     "height": 3.0,
+     "az": -25,
+     "world_az": true
+    }
+   ],
+   "text": "More candy."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "andy": [
+     0,
+     0.8,
+     0
+    ],
+    "lily": [
+     -4.0,
+     0.0,
+     15
+    ],
+    "kai": [
+     4.0,
+     0.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_head",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "candy_pile",
+     "name": "candy",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 0.85
+    },
+    {
+     "prop": "candy_pile",
+     "name": "candy",
+     "pos": [
+      -4.0,
+      0.0,
+      0
+     ],
+     "scale": 0.85
+    },
+    {
+     "prop": "candy_pile",
+     "name": "candy",
+     "pos": [
+      4.0,
+      0.0,
+      0
+     ],
+     "scale": 0.85
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "andy",
+      "kai"
+     ],
+     "size": "group",
+     "height": 1.2,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "The candy piled up to our knees."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mia": [
+     -1.9,
+     0.5,
+     20
+    ],
+    "mayor": [
+     2.4,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -1.6,
+      0.0
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloon",
+     "pos": [
+      -3.4,
+      -0.4,
+      0
+     ]
+    }
+   ],
+   "not_shown": {
+    "popped": "pop sound + sparkle on the balloon; Mia's shock"
+   },
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.9
+    ],
+    [
+     "punch_light",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "mayor",
+      "prop:balloon"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Then the mayor popped Mia's balloon."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "sob"
+    },
+    {
+     "do": "rain",
+     "at": "w1",
+     "item": "candy",
+     "n": 40,
+     "area": 3.0,
+     "dur": 1.6,
+     "who": "mia",
+     "fall": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Mia cried so hard she couldn't stop."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "candy",
+     "n": 30,
+     "area": 2.6,
+     "dur": 1.2,
+     "who": "mia",
+     "fall": 0.45
+    }
+   ],
+   "props": [
+    {
+     "prop": "candy_mound",
+     "name": "candy",
+     "pos": [
+      0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": 3.6,
+     "az": 0,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "text": "The candy came up to her chin."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ],
+    "mom": [
+     4.0,
+     0.9,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "scrub",
+     "face": "worried"
+    }
+   ],
+   "props": [
+    {
+     "prop": "candy_mound",
+     "name": "candy",
+     "pos": [
+      0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "mom"
+     ],
+     "size": "medium",
+     "height": 3.2,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Mom tried to dig her out."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ],
+    "mom": [
+     4.0,
+     0.9,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": 0
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "candy",
+     "n": 60,
+     "area": 4.0,
+     "dur": 1.2,
+     "pos": [
+      0.8,
+      0.5
+     ],
+     "fall": 0.4
+    }
+   ],
+   "props": [
+    {
+     "prop": "candy_mound",
+     "name": "candy",
+     "pos": [
+      0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "mom"
+     ],
+     "size": "wide",
+     "height": 3.5,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "The candy kept coming."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     -1.6,
+     0.5,
+     90
+    ],
+    "andy": [
+     1.8,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "turn",
+     "at": 0,
+     "yaw": -50
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w2",
+     "face": "evil"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "The mayor turned to me."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      2.0,
+      4.0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "text": "\"Your turn, Andy.\""
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     -1.9,
+     0.5,
+     40
+    ],
+    "andy": [
+     1.9,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "pain"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w3",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "andy"
+     ],
+     "size": "medium",
+     "height": 1.2,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "He stomped on my toe."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "I laughed."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     -1.9,
+     0.5,
+     40
+    ],
+    "andy": [
+     1.9,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      1.9,
+      0.5
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "He said my hat was ugly."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 1.2,
+     "az": 0
+    }
+   ],
+   "text": "I laughed even harder."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w3",
+     "face": "furious"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w3",
+     "pose": "flex_r",
+     "face": "furious"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.5
+    }
+   ],
+   "text": "He got so mad his face turned red."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "That's when I remembered Grandma's secret."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     -1.9,
+     0.5,
+     40
+    ],
+    "andy": [
+     1.9,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "point",
+     "face": "grin"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "I told the mayor my best joke."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "text": "He snorted."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    }
+   ],
+   "text": "He giggled."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w3",
+     "face": "laughcry"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "laughcry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "text": "He laughed so hard he cried."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "laughcry"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "broccoli",
+     "n": 25,
+     "area": 2.5,
+     "dur": 0.6,
+     "who": "mayor",
+     "fall": 0.35
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "0.5",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": 3.0,
+     "az": 0
+    }
+   ],
+   "text": "Broccoli!"
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ],
+    "andy": [
+     4.5,
+     2.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "broccoli",
+     "n": 70,
+     "area": 5.0,
+     "dur": 0.9,
+     "pos": [
+      0,
+      0.5
+     ],
+     "fall": 0.35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "andy"
+     ],
+     "size": "wide",
+     "height": 3.0,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Tons of it!"
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     1.8,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "broccoli",
+     "n": 30,
+     "area": 1.6,
+     "dur": 1.0,
+     "pos": [
+      -1.6,
+      1.0
+     ],
+     "fall": 0.35
+    }
+   ],
+   "props": [
+    {
+     "prop": "candy_bag",
+     "name": "bag",
+     "pos": [
+      -1.6,
+      1.0,
+      0
+     ],
+     "yaw": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:bag",
+      "mayor"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Right on top of his candy bag."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "broccoli",
+     "n": 3,
+     "area": 0.3,
+     "dur": 0.05,
+     "who": "mayor",
+     "fall": 0.25,
+     "height": 6
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "0.3",
+     "face": "dizzy"
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": "0.3"
+    }
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     0.3,
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Bonk!"
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "broccoli",
+     "n": 3,
+     "area": 0.3,
+     "dur": 0.05,
+     "who": "mayor",
+     "fall": 0.25,
+     "height": 6
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "0.3",
+     "face": "pain"
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": "0.3"
+    }
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     0.3,
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 35
+    }
+   ],
+   "text": "Bonk!"
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "broccoli",
+     "n": 3,
+     "area": 0.3,
+     "dur": 0.05,
+     "who": "mayor",
+     "fall": 0.25,
+     "height": 6
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "0.3",
+     "face": "dizzy"
+    },
+    {
+     "who": "mayor",
+     "do": "hop",
+     "at": "0.3"
+    }
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     0.3,
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": -35
+    }
+   ],
+   "text": "Bonk!"
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ],
+    "andy": [
+     3.6,
+     1.6,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": 0,
+     "turn": 20
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "candy_mound",
+     "name": "candy",
+     "pos": [
+      0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "andy"
+     ],
+     "size": "medium",
+     "height": 3.2,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "The candy stopped."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mia": [
+     -1.2,
+     0.5,
+     30,
+     3.0
+    ],
+    "andy": [
+     2.4,
+     0.8,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "pop",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": "w4",
+     "to": "andy",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "candy_pile",
+     "name": "candy",
+     "pos": [
+      -1.2,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "andy"
+     ],
+     "size": "medium",
+     "height": 3.4,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Mia popped right out and hugged me."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mia": [
+     -1.9,
+     0.5,
+     35
+    ],
+    "andy": [
+     1.9,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "lollipop",
+     "until": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": "w4",
+     "item": "lollipop"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "gave": "Mia holds the lollipop out, then it is in Andy's hand"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Then she gave me my very first piece of candy."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "laughcry"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "laughcry"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "broccoli",
+     "n": 20,
+     "area": 2.5,
+     "dur": 1.6,
+     "who": "mayor",
+     "fall": 0.5
+    }
+   ],
+   "props": [
+    {
+     "prop": "broccoli_pile",
+     "name": "broccoli",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": 3.0,
+     "az": 0
+    }
+   ],
+   "text": "Now the mayor can't stop laughing."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "lily": [
+     -7.0,
+     0.6,
+     15
+    ],
+    "mia": [
+     -2.4,
+     0.9,
+     5
+    ],
+    "andy": [
+     2.4,
+     0.9,
+     -5
+    ],
+    "kai": [
+     7.0,
+     0.6,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "do": "rain",
+     "at": 0,
+     "item": "broccoli",
+     "n": 80,
+     "area": 7.5,
+     "dur": 2.5,
+     "pos": [
+      0,
+      0.5
+     ],
+     "fall": 0.5
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "broccoli_pile",
+     "name": "broccoli",
+     "pos": [
+      0,
+      -3.5,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "mia",
+      "andy",
+      "kai"
+     ],
+     "size": "wide",
+     "height": 3.0,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "And in this town, it never stops raining broccoli."
+  }
+ ],
+ "belly": false
+}
