@@ -671,13 +671,13 @@ def candy_pile(k):
 
 
 def candy_mound(k):
-    """A steep candy mountain (radius 2.6, 4 tall): a kid standing in the middle shows only the head."""
+    """A steep candy mountain (radius 2.6, 3.1 tall): a kid standing in the middle shows only the head."""
     rng = random.Random(8)
-    k.sphere(2.6, (0, 0, 0), "#f9a8d4", scale=(1, 1, 1.45), rough=0.4)
+    k.sphere(2.6, (0, 0, 0), "#f9a8d4", scale=(1, 1, 1.1), rough=0.4)
     def on_dome(i):
         a = i * 2.39996
         rr = 2.45 * math.sqrt((i + 0.5) / 90.0)
-        z = 3.77 * math.sqrt(max(0.0, 1 - (rr / 2.6) ** 2))
+        z = 2.86 * math.sqrt(max(0.0, 1 - (rr / 2.6) ** 2))
         return rr * math.cos(a), rr * math.sin(a), z
     _candy_bits(k, rng, 90, on_dome)
 

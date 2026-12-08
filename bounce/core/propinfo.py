@@ -47,7 +47,7 @@ PROPS = {
     "balloons":     dict(size=(2.6, 1.6, 8.4)),                          # party balloons on strings
     # candy rain (2026-12-08)
     "candy_pile":   dict(size=(4.8, 4.8, 1.6)),                          # dome; scale 2.6 buries a kid to the chin
-    "candy_mound":  dict(size=(5.2, 5.2, 4.0)),                          # steep; buries a kid to the chin
+    "candy_mound":  dict(size=(5.2, 5.2, 3.2)),                          # steep; buries a kid to the chin
     "candy_scatter": dict(size=(8.0, 6.0, 0.4)),
     "candy_bag":    dict(size=(2.6, 2.4, 2.8)),
     "broccoli_pile": dict(size=(4.4, 4.4, 1.9)),
