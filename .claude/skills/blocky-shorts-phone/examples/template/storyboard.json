@@ -1,0 +1,24 @@
+{
+  "title": "One wish (10 s template)",
+  "set": "street",
+  "mood": "day",
+  "end_pad": 1.32,
+  "cast": {
+    "max": {"look": "teen", "at": "left", "face": "cam"}
+  },
+  "shots": [
+    {"w": 0, "frame": "full", "on": "max", "angle": 28, "height": "eye",
+     "do": [{"w": 0, "who": "max", "act": "walk", "to": "center"},
+            {"w": 3, "who": "max", "look": "cam", "expr": "smile"}]},
+    {"w": 4, "frame": "medium", "on": "max", "angle": -22,
+     "do": [{"w": 5, "who": "max", "act": "pop", "expr": "grin"}]},
+    {"w": 7, "frame": "medium", "on": "max", "angle": 15,
+     "do": [{"w": 7, "who": "max", "act": "think", "expr": "sly"}]},
+    {"w": 9, "frame": "full", "on": "max", "angle": -30, "height": "low",
+     "do": [{"w": 10, "who": "max", "act": "cheer", "expr": "joy"}]},
+    {"w": 12, "frame": "wide", "on": "max", "angle": 20, "height": "high", "mood": "night",
+     "do": [{"w": 12, "who": "max", "expr": "worried", "look": [0, 6, -20]}]},
+    {"w": 15, "frame": "close", "on": "max", "angle": -14, "mood": "night",
+     "do": [{"w": 16, "who": "max", "act": "recoil", "expr": "shock"}]}
+  ]
+}

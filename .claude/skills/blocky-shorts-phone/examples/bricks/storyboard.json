@@ -1,0 +1,506 @@
+{
+ "title": "The Brick Backpack",
+ "set": "street",
+ "mood": "day",
+ "end_pad": 0.65,
+ "cast": {
+  "max": {
+   "look": "teen",
+   "at": "left",
+   "face": "cam",
+   "over": {
+    "acc": [
+     "backpack"
+    ],
+    "backpack": "#3a5fa8",
+    "bricks": 0
+   }
+  },
+  "dad": {
+   "look": "dad",
+   "at": "right",
+   "face": "max",
+   "hold": "book"
+  },
+  "clerk": {
+   "look": "clerk",
+   "at": "right",
+   "face": "max"
+  },
+  "mia": {
+   "look": "girl",
+   "at": "right",
+   "face": "max"
+  }
+ },
+ "shots": [
+  {
+   "w": 0,
+   "frame": "full",
+   "on": "max",
+   "angle": 30,
+   "cast": [
+    "max"
+   ],
+   "do": [
+    {
+     "w": 0,
+     "who": "max",
+     "act": "walk",
+     "to": "center"
+    },
+    {
+     "w": 3,
+     "who": "max",
+     "look": "cam",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "w": 4,
+   "frame": "medium",
+   "on": "max",
+   "angle": 145,
+   "height": "high",
+   "lock": true,
+   "do": [
+    {
+     "w": 6,
+     "who": "max",
+     "wear": {
+      "bricks": 1
+     },
+     "expr": "o"
+    },
+    {
+     "w": 8,
+     "who": "max",
+     "act": "shrug",
+     "expr": "worried"
+    }
+   ]
+  },
+  {
+   "w": 11,
+   "frame": "two",
+   "on": [
+    "max",
+    "dad"
+   ],
+   "angle": 20,
+   "set": "room",
+   "cast": [
+    "max",
+    "dad"
+   ],
+   "do": [
+    {
+     "w": 11,
+     "who": "max",
+     "act": "teleport",
+     "to": [
+      -0.7,
+      0.4
+     ],
+     "face": "dad"
+    },
+    {
+     "w": 11,
+     "who": "dad",
+     "act": "teleport",
+     "to": [
+      0.7,
+      0.2
+     ],
+     "face": "max",
+     "expr": "neutral"
+    },
+    {
+     "w": 12,
+     "who": "max",
+     "act": "shrug",
+     "expr": "sly",
+     "say": [
+      12,
+      16
+     ]
+    },
+    {
+     "w": 14,
+     "who": "dad",
+     "act": "nod",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "w": 17,
+   "frame": "medium",
+   "on": "max",
+   "angle": 140,
+   "height": "high",
+   "lock": true,
+   "do": [
+    {
+     "w": 17,
+     "who": "max",
+     "act": "pop",
+     "expr": "worried"
+    }
+   ]
+  },
+  {
+   "w": 19,
+   "frame": "two",
+   "on": [
+    "max",
+    "clerk"
+   ],
+   "angle": 25,
+   "set": "shop",
+   "cast": [
+    "max",
+    "clerk"
+   ],
+   "do": [
+    {
+     "w": 19,
+     "who": "max",
+     "act": "teleport",
+     "to": [
+      2.9,
+      0.5
+     ],
+     "face": "clerk",
+     "hold": "money"
+    },
+    {
+     "w": 19,
+     "who": "clerk",
+     "act": "teleport",
+     "to": [
+      1.8,
+      -0.7
+     ],
+     "face": "max",
+     "expr": "neutral"
+    },
+    {
+     "w": 20,
+     "who": "max",
+     "say": [
+      20,
+      26
+     ],
+     "expr": "sly"
+    },
+    {
+     "w": 24,
+     "who": "clerk",
+     "act": "shrug",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "w": 27,
+   "frame": "full",
+   "on": "max",
+   "angle": 140,
+   "height": "high",
+   "lock": true,
+   "do": [
+    {
+     "w": 27,
+     "who": "max",
+     "wear": {
+      "bricks": 3
+     },
+     "act": "stagger",
+     "expr": "worried",
+     "hold": null
+    }
+   ]
+  },
+  {
+   "w": 29,
+   "frame": "full",
+   "on": "max",
+   "angle": 40,
+   "height": "high",
+   "set": "room",
+   "mood": "night",
+   "cast": [
+    "max"
+   ],
+   "do": [
+    {
+     "w": 29,
+     "who": "max",
+     "act": "teleport",
+     "to": [
+      -1.6,
+      -0.5
+     ],
+     "face": 40,
+     "expr": "sad"
+    },
+    {
+     "w": 29,
+     "who": "max",
+     "act": "stagger",
+     "dur": 1.6
+    },
+    {
+     "w": 33,
+     "who": "max",
+     "act": "sit",
+     "h": 0.62,
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "w": 35,
+   "frame": "two",
+   "on": [
+    "clerk",
+    "mia",
+    "max"
+   ],
+   "angle": 0,
+   "set": "street",
+   "mood": "day",
+   "cast": [
+    "max",
+    "clerk",
+    "mia"
+   ],
+   "do": [
+    {
+     "w": 35,
+     "who": "clerk",
+     "act": "teleport",
+     "to": [
+      -0.6,
+      0.2
+     ],
+     "face": "mia",
+     "expr": "angry"
+    },
+    {
+     "w": 35,
+     "who": "mia",
+     "act": "teleport",
+     "to": [
+      0.8,
+      0.5
+     ],
+     "face": 25,
+     "expr": "worried"
+    },
+    {
+     "w": 35,
+     "who": "max",
+     "act": "teleport",
+     "to": [
+      -2.0,
+      1.0
+     ],
+     "face": "mia",
+     "expr": "worried"
+    },
+    {
+     "w": 36,
+     "who": "clerk",
+     "act": "point_fwd",
+     "side": "R",
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "w": 38,
+   "frame": "close",
+   "on": "mia",
+   "angle": -10,
+   "lock": true,
+   "do": [
+    {
+     "w": 38,
+     "who": "mia",
+     "act": "recoil",
+     "expr": "shock",
+     "look": "clerk"
+    }
+   ]
+  },
+  {
+   "w": 40,
+   "frame": "medium",
+   "on": "max",
+   "angle": 18,
+   "lock": true,
+   "do": [
+    {
+     "w": 40,
+     "who": "max",
+     "look": "mia",
+     "expr": "worried"
+    }
+   ]
+  },
+  {
+   "w": 43,
+   "frame": "close",
+   "on": "max",
+   "angle": 12,
+   "lock": true,
+   "do": [
+    {
+     "w": 43,
+     "who": "max",
+     "look": "cam",
+     "expr": "sad"
+    },
+    {
+     "w": 45,
+     "who": "max",
+     "expr": "angry",
+     "act": "nod"
+    }
+   ]
+  },
+  {
+   "w": 47,
+   "frame": "two",
+   "on": [
+    "clerk",
+    "max"
+   ],
+   "angle": 18,
+   "mood": "golden",
+   "do": [
+    {
+     "w": 47,
+     "who": "max",
+     "act": "teleport",
+     "to": [
+      -1.6,
+      0.8
+     ],
+     "face": "clerk"
+    },
+    {
+     "w": 48,
+     "who": "max",
+     "act": "confess",
+     "expr": "neutral",
+     "say": [
+      48,
+      50
+     ],
+     "hands": false
+    },
+    {
+     "w": 48,
+     "who": "clerk",
+     "look": "max",
+     "expr": "o"
+    },
+    {
+     "w": 48,
+     "who": "mia",
+     "look": "max",
+     "expr": "o"
+    }
+   ],
+   "lock": true
+  },
+  {
+   "w": 51,
+   "frame": "full",
+   "on": "max",
+   "angle": 80,
+   "height": "eye",
+   "lock": true,
+   "do": [
+    {
+     "w": 51,
+     "who": "max",
+     "act": "walk",
+     "to": [
+      -1.2,
+      2.6
+     ],
+     "face": "cam"
+    },
+    {
+     "w": 52,
+     "who": "max",
+     "act": "drop",
+     "n": 3,
+     "expr": "o"
+    },
+    {
+     "w": 55,
+     "who": "max",
+     "act": "pop",
+     "expr": "grin"
+    }
+   ],
+   "world_angle": true
+  },
+  {
+   "w": 58,
+   "frame": "two",
+   "on": [
+    "max",
+    "mia"
+   ],
+   "angle": 10,
+   "cast": [
+    "max",
+    "mia"
+   ],
+   "do": [
+    {
+     "w": 58,
+     "who": "max",
+     "act": "teleport",
+     "to": [
+      -0.6,
+      0.7
+     ],
+     "face": "cam",
+     "expr": "joy"
+    },
+    {
+     "w": 58,
+     "who": "mia",
+     "act": "teleport",
+     "to": [
+      0.6,
+      0.6
+     ],
+     "face": -30,
+     "expr": "joy"
+    },
+    {
+     "w": 59,
+     "who": "max",
+     "act": "cheer",
+     "look": "mia"
+    },
+    {
+     "w": 60,
+     "who": "mia",
+     "act": "cheer",
+     "jump": false,
+     "look": "max"
+    }
+   ]
+  }
+ ]
+}
