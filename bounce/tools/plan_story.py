@@ -689,6 +689,10 @@ def build_beat(plan, i):
         elif verb == "ride":                         # {"to": [x, y], "until": "w9"}: pedal a bike there
             U.ride(S, a, t, at(d["until"]) if "until" in d else dur, d["to"][0], d["to"][1])
             walkers.append((t, a))
+        elif verb == "skate":                        # {"to": [x, y], "until": "w9"}: skateboard there
+            U.skate(S, a, t, at(d["until"]) if "until" in d else dur, d["to"][0], d["to"][1])
+            S.effect(t, "sfx", name="whoosh", gain=0.4)
+            walkers.append((t, a))
         elif verb == "give":                         # {"to": "mia", "item": "cookie"}
             U.give(a, actors[d["to"]], t, d.get("item", "cookie"),
                    hold_to=at(d["until"]) if "until" in d else dur)
@@ -771,6 +775,35 @@ def build_beat(plan, i):
                 a.scale_keys = [(0.0, 1.0, 0.0)]
             a.scale_keys.append((t, float(d.get("to", 0.35 if verb == "shrink" else 1.0)), d.get("dur", 0.6)))
             S.effect(t, "sfx", name="sparkle" if verb == "grow" else "whoosh", gain=0.5)
+        elif verb == "burp":                         # {"size": "small" | "normal" | "big"}: chest out, head back, BURP
+            size = d.get("size", "normal")
+            big = size == "big"
+            A.pose(a, t - 0.15, {"head.nod": -22 if big else -14, "rarm.swing": -18, "larm.swing": -18,
+                                 "rarm.raise": 22 if big else 12, "larm.raise": 22 if big else 12},
+                   face=d.get("face", "shock" if big else "talk"))
+            hx, hy = a.value("root.x", t), a.value("root.y", t)
+            S.effect(t, "sfx", name={"small": "burp_small", "big": "burp_big"}.get(size, "burp"),
+                     gain=1.0 if big else 0.8)
+            if size != "small":
+                yw = math.radians(a.value("root.yaw", t))
+                S.effect(t + 0.05, "dust", pos=(hx - math.sin(yw) * 0.9, hy + math.cos(yw) * 0.9, 3.9),
+                         n=9 if big else 5, spread=3.2 if big else 1.6, size=0.7 if big else 0.45)
+            if big:
+                S.effect(t + 0.05, "impact", pos=(hx, hy, 4.2), radius=2.6, n=10, frames=4)
+            reactions.append((t, a))
+        elif verb == "swap":                         # {"with": "teacher", "dur"}: souls trade bodies in a flash
+            b2 = actors[d["with"]]
+            pa = (a.value("root.x", t), a.value("root.y", t), d.get("ha", 4.4))
+            pb = (b2.value("root.x", t), b2.value("root.y", t), d.get("hb", 5.0))
+            S.effect(t, "flash", color="#fff7d6", half=2.0, peak=0.7, frames=6)
+            S.effect(t, "orbs", a=pa, b=pb, dur=d.get("dur", 0.6), cols=d.get("cols", ["#38bdf8", "#f472b6"]))
+            S.effect(t, "sfx", name="whoosh", gain=0.7)
+            S.effect(t + 0.1, "sfx", name="sparkle", gain=0.6)
+            for (p_, who) in ((pa, a), (pb, b2)):
+                S.effect(t + 0.65, "sparkle", pos=p_, n=4, area=1.0)
+                A.pose(who, t + 0.7, {"rarm.swing": 160, "larm.swing": 160, "rarm.raise": 25, "larm.raise": 25},
+                       face="shock")
+                reactions.append((t + 0.7, who))
         elif verb == "hide":
             a.show(t, False)
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears
@@ -798,15 +831,16 @@ def build_beat(plan, i):
             U.alive_layer(a, 0.0, dur)               # busy characters never freeze between actions
     # held reaction poses relax back to rest after ~1.6 s unless something else moves the arms first
     UPPER = ("pose", "point", "wave", "shock", "selfie", "photo", "hold", "eat", "give", "sit", "lie", "sleep",
-             "ride", "loop", "fall", "drop", "fall_back")
+             "ride", "loop", "fall", "drop", "fall_back", "burp", "swap", "skate")
     evs = [(at(d.get("at", 0.0)), d) for d in b.get("do", []) if d.get("do") in UPPER and "who" in d]
     for t_, d in evs:
-        if d["do"] != "pose" or d.get("keep"):
+        if d["do"] not in ("pose", "burp", "swap") or d.get("keep"):
             continue
-        nxt = min([u for u, e in evs if e["who"] == d["who"] and u > t_ + 0.01] + [dur])
-        tr = t_ + d.get("hold", 1.6)
-        if tr < nxt - 0.3 and tr < dur - 0.4:
-            A.pose(actors[d["who"]], tr, "neutral")
+        for who in [d["who"]] + ([d["with"]] if d["do"] == "swap" else []):
+            nxt = min([u for u, e in evs if who in (e["who"], e.get("with")) and u > t_ + 0.01] + [dur])
+            tr = t_ + d.get("hold", {"burp": 0.9, "swap": 2.2}.get(d["do"], 1.6))
+            if tr < nxt - 0.3 and tr < dur - 0.4:
+                A.pose(actors[who], tr, "neutral")
     add_turkeys(S, b, at, actors)
     add_followers(S, b, at, actors, cast, i)
     for (na, nb, c0, c1) in b.get("contacts", []):  # intended touching: [["kai", "red", "w8", "w12"]] (holding hands)

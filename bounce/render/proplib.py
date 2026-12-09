@@ -728,12 +728,55 @@ def crayon_broken(k):
         if tip:
             k.cyl(0.16, 0.25, (0.88, 0.1, 0.2), "#2563eb", rot=(0, 90, 12), r2=0.03, sides=10, rough=0.5)
 
+# ------------------------------------------------------------------ burp swap (2026-12-09)
+
+def pudding(k):
+    """A pudding cup with a spoon (held)."""
+    k.cyl(0.34, 0.6, (0, 0, 0.3), "#f8fafc", r2=0.4, sides=20)
+    k.cyl(0.36, 0.08, (0, 0, 0.58), "#7c4a24", bevel=0.0)                        # chocolate
+    k.box((0.07, 0.07, 0.8), (0.12, 0.05, 0.75), "#d1d5db", rot=(0, 18, 0), bevel=0.02)
+
+
+def pudding_cups(k):
+    """Six empty pudding cups, scraped clean, tipped over in a heap (on a table)."""
+    rng = random.Random(6)
+    for i in range(6):
+        a = i * 1.05
+        x, y = math.cos(a) * 0.75 * (i % 3 + 1) / 2, math.sin(a) * 0.6 * (i % 3 + 1) / 2
+        tip = 90 if i % 2 else 0
+        z = 0.34 if not tip else 0.36
+        k.cyl(0.34, 0.6, (x, y, z), "#f8fafc", r2=0.4, sides=18, rot=(tip, 0, rng.uniform(0, 360)))
+        k.cyl(0.3, 0.05, (x, y, 0.66 if not tip else 0.36), "#7c4a24", rot=(tip, 0, 0), bevel=0.0)
+    k.box((0.07, 0.9, 0.07), (0.4, -0.5, 0.06), "#d1d5db", rot=(0, 0, 35), bevel=0.02)
+
+
+def homework_stack(k):
+    """A teetering tower of papers and notebooks, taller than a kid."""
+    rng = random.Random(4)
+    z = 0.0
+    cols = ("#f8fafc", "#f1f5f9", "#2563eb", "#f8fafc", "#ef4444", "#f8fafc", "#22c55e", "#facc15")
+    for i in range(22):
+        h = 0.26 if i % 3 else 0.2
+        c = cols[i % len(cols)]
+        k.box((1.5, 1.9, h), (rng.uniform(-.12, .12) + 0.04 * math.sin(i * 0.6), rng.uniform(-.1, .1), z + h / 2), c,
+              rot=(0, 0, rng.uniform(-10, 10)), bevel=0.02)
+        z += h
+
+
+def school_bell(k):
+    """A round red school bell on a wall bracket (place it high on a wall: pos z ~ 8)."""
+    k.box((1.0, 0.25, 1.0), (0, -0.12, 0), "#9ca3af", bevel=0.05)               # wall plate
+    k.cyl(0.85, 0.5, (0, 0.35, 0), "#dc2626", rot=(90, 0, 0), r2=0.7, sides=32, rough=0.25)
+    k.sphere(0.18, (0, 0.65, 0), "#e5e7eb")                                       # clapper
+    k.cyl(0.08, 0.3, (0, 0.6, -0.2), "#374151", rot=(90, 0, 0))
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
 
 
 def build(name, parent=None):

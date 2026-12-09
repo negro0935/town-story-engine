@@ -53,6 +53,11 @@ PROPS = {
     "broccoli_pile": dict(size=(4.4, 4.4, 1.9)),
     "lollipop":     dict(size=(1.1, 0.2, 1.9), hand=True),
     "crayon_broken": dict(size=(1.9, 0.4, 0.4), hand=True),
+    # burp swap (2026-12-09)
+    "pudding":      dict(size=(0.8, 0.8, 1.1), hand=True),
+    "pudding_cups": dict(size=(2.2, 2.0, 0.75)),
+    "homework_stack": dict(size=(1.8, 2.1, 5.3)),
+    "school_bell":  dict(size=(1.8, 1.0, 1.8)),
     # cooties (2026-11-19)
     "marker":       dict(size=(0.5, 0.5, 2.7), hand=True),
     "pool_noodle":  dict(size=(0.64, 5.0, 0.64), hand=True, grip=(0.0, 0.0, -1.7)),

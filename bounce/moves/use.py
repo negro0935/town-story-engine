@@ -107,6 +107,34 @@ def ride(scene, a, t0, t1, x1, y1, bike_color=None):
     return t1
 
 
+def skate(scene, a, t0, t1, x1, y1):
+    """Ride a skateboard from the actor's spot to (x1, y1) between t0 and t1 (2026-12-09): a push-off hop onto the
+    board, then a low surfer crouch with the arms out wide and a little sway; the board prop follows underneath."""
+    x0, y0 = a.value("root.x", t0), a.value("root.y", t0)
+    yaw = math.degrees(math.atan2(-(x1 - x0), (y1 - y0)))
+    a.move(t0, 0.18, {"root.yaw": yaw, "root.ground": 0.0, "root.z": 0.42, "torso.pitch": 0.0,
+                      "larm.swing": 15.0, "rarm.swing": 15.0, "larm.raise": 75.0, "rarm.raise": 75.0,
+                      "lleg.swing": 14.0, "rleg.swing": -14.0}, ease="smooth")
+    a.move(t0 + 0.18, t1 - t0 - 0.18, {"root.x": x1, "root.y": y1}, ease="linear")
+
+    @a.layer
+    def _sway(actor, t):
+        if t < t0 + 0.18 or t > t1:
+            return {}
+        ph = 2 * math.pi * (t - t0) / 1.1
+        return {"torso.roll": 7 * math.sin(ph), "larm.raise": 75 + 10 * math.sin(ph),
+                "rarm.raise": 75 - 10 * math.sin(ph)}
+    keys = []
+    n = 12
+    for i in range(n + 1):
+        tt = t0 + (t1 - t0) * i / n
+        u = max(0.0, (tt - t0 - 0.18) / max(1e-6, t1 - t0 - 0.18))
+        keys.append((tt, x0 + (x1 - x0) * u, y0 + (y1 - y0) * u, yaw, 0.0))
+    scene.props.append(dict(kind="lib", prop="skateboard", name="skateboard", pos=(x0, y0, 0.0), yaw=yaw,
+                            size=(0.9, 2.8, 0.45), path=keys))
+    return t1
+
+
 def give(giver, taker, t, item, hold_from=None, hold_to=None):
     """Hand-over at t: the giver's arm reaches out holding `item`, it jumps to the taker's reaching hand, both arms
     come back down 0.6 s later. Uses the hand-prop system (actor.held)."""

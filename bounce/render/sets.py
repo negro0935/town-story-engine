@@ -1459,6 +1459,52 @@ def build_effects(data):
 
         elif kind == "rain":
             _rain(e, f0, fps, rng)
+        elif kind == "orbs":
+            _orbs(e, f0, fps, rng, spark)
+
+
+# ------------------------------------------------------------------ body swap: two glowing souls trade places (2026-12-09)
+
+def _orbs(e, f0, fps, rng, spark):
+    """{"a": (x,y,z), "b": (x,y,z), "dur": 0.6, "cols": [a colour, b colour], "size": 0.5}: a glowing ball leaves
+    each head, they arc past each other (one high, one low) and sink into the other head, shedding star sparks."""
+    a, b = Vector(e["a"]), Vector(e["b"])
+    n = max(4, int(round(e.get("dur", 0.6) * fps)))
+    cols = e.get("cols", ["#38bdf8", "#f472b6"])
+    size = e.get("size", 0.8)
+    star = _star_mesh("swapstar")
+    star.materials.append(spark)
+    for k, (p0, p1, col, lift) in enumerate(((a, b, cols[0], 2.6), (b, a, cols[1], 1.0))):
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=20, ring_count=12, radius=1)
+        ob = bpy.context.object
+        bpy.ops.object.shade_smooth()
+        ob.data.materials.append(emit_mat("soul%d" % k, col, 6.0))
+        ob.visible_shadow = False
+        hold = int(0.12 * fps)
+        _key_life(ob, f0, f0 + hold + n + 2)
+        for j in range(hold + n + 3):
+            if j < hold:                                     # swell out of the head
+                pos, s_ = p0, size * (0.3 + 0.7 * j / hold)
+            else:
+                u = min(1.0, (j - hold) / n)
+                v = u * u * (3 - 2 * u)
+                pos = p0.lerp(p1, v) + Vector((0, 0, lift * math.sin(math.pi * v)))
+                s_ = size * (1.0 + 0.25 * math.sin(math.pi * v)) * (1.0 if u < 1 else 0.4)
+            ob.location = pos
+            ob.scale = (s_, s_, s_)
+            ob.keyframe_insert("location", frame=f0 + j)
+            ob.keyframe_insert("scale", frame=f0 + j)
+            if j >= hold and j % 2 == 0:                     # trail of sparks
+                st = _link(bpy.data.objects.new("swapspark", star))
+                st.visible_shadow = False
+                _billboard(st)
+                st.location = pos + Vector((rng.uniform(-.3, .3), rng.uniform(-.3, .3), rng.uniform(-.3, .3)))
+                sz = size * rng.uniform(0.6, 1.0)
+                seq = [1.0, 0.8, 0.55, 0.3]
+                _key_life(st, f0 + j, f0 + j + len(seq) - 1)
+                for q, sc in enumerate(seq):
+                    st.scale = (sz * sc,) * 3
+                    st.keyframe_insert("scale", frame=f0 + j + q)
 
 
 # ------------------------------------------------------------------ raining items (candy / broccoli, 2026-12-08)

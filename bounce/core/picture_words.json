@@ -51,7 +51,8 @@
    ],
    "need": [
     "held:skateboard",
-    "prop:skateboard"
+    "prop:skateboard",
+    "verb:skate"
    ]
   },
   {
@@ -72,7 +73,8 @@
    ],
    "need": [
     "prop:homework",
-    "held:homework"
+    "held:homework",
+    "prop:homework_stack"
    ]
   },
   {
@@ -442,7 +444,8 @@
    ],
    "need": [
     "prop:slide",
-    "verb:slide_down"
+    "verb:slide_down",
+    "prop:slide"
    ]
   },
   {
@@ -1078,6 +1081,63 @@
     "prop:balloons",
     "held:balloons",
     "prop:balloon"
+   ]
+  },
+  {
+   "words": [
+    "burp",
+    "burped",
+    "burps",
+    "burping"
+   ],
+   "need": [
+    "verb:burp"
+   ]
+  },
+  {
+   "words": [
+    "swap",
+    "swapped",
+    "swaps"
+   ],
+   "need": [
+    "verb:swap"
+   ]
+  },
+  {
+   "words": [
+    "flash"
+   ],
+   "need": [
+    "verb:swap",
+    "verb:photo",
+    "verb:selfie"
+   ]
+  },
+  {
+   "words": [
+    "pudding",
+    "puddings"
+   ],
+   "need": [
+    "held:pudding",
+    "prop:pudding_cups"
+   ]
+  },
+  {
+   "words": [
+    "bell"
+   ],
+   "need": [
+    "prop:school_bell"
+   ]
+  },
+  {
+   "words": [
+    "math"
+   ],
+   "need": [
+    "set:classroom"
    ]
   }
  ]
