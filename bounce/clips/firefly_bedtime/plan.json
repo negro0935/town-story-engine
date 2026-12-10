@@ -49,12 +49,9 @@
    "signs": [
     {
      "text": "9:00 PM",
-     "pos": [
-      0,
-      -3,
-      6.5
-     ],
-     "color": "#ef4444"
+     "over": "lily",
+     "color": "#ef4444",
+     "show": "w4"
     }
    ],
    "turkeys": [
@@ -95,10 +92,21 @@
     {
      "at": 0,
      "on": "lily",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": -35,
      "follow": true
+    },
+    {
+     "at": "w10",
+     "on": {
+      "x": 4.5,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 3.0,
+     "az": -20
     }
    ]
   },
@@ -1714,7 +1722,8 @@
       1.5,
       0.0
      ],
-     "yaw": 25
+     "yaw": 25,
+     "scale": 2.4
     }
    ],
    "fx": [
@@ -1773,7 +1782,8 @@
       1.5,
       0.0
      ],
-     "yaw": 25
+     "yaw": 25,
+     "scale": 2.4
     }
    ],
    "turkeys": [
@@ -1909,6 +1919,7 @@
       0.0
      ],
      "yaw": 25,
+     "scale": 2.4,
      "hide": "w4"
     }
    ],
@@ -2344,24 +2355,31 @@
   {
    "text": "Now Mom is my night-light.",
    "set": "bedroom",
-   "look": "room_dark",
+   "look": "hall_night",
    "life": [
     0,
     0
    ],
    "place": {
     "andy": [
-     -8.6,
-     -3.6,
-     0
+     1.6,
+     1.5,
+     -15
     ]
    },
    "do": [
     {
      "who": "andy",
-     "do": "sleep",
+     "do": "face",
      "at": 0,
-     "on": "bed"
+     "face": "love"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "face": "love"
     }
    ],
    "props": [
@@ -2369,8 +2387,8 @@
      "prop": "night_light",
      "name": "night-lights",
      "pos": [
-      -4.6,
-      3.6,
+      3.4,
+      1.6,
       0
      ]
     }
@@ -2380,22 +2398,29 @@
      "id": "m41",
      "style": "firefly:hair:#6b3f1f",
      "at": [
-      -5.0,
-      -2.0,
-      120
+      -1.4,
+      1.5,
+      30
      ],
-     "scale": 0.55,
-     "z": 4.2,
+     "scale": 0.75,
+     "z": 3.2,
      "hover": 0.25
     }
    ],
    "shots": [
     {
      "at": 0,
-     "on": "andy",
+     "on": [
+      "andy",
+      {
+       "x": -1.4,
+       "y": 1.5,
+       "yaw": 0
+      }
+     ],
      "size": "medium",
-     "height": 7.0,
-     "az": 35
+     "height": 3.0,
+     "az": 0
     }
    ]
   }

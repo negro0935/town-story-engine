@@ -789,6 +789,26 @@
     0,
     0
    ],
+   "place": {
+    "andy": [
+     -1.6,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
    "props": [
     {
      "prop": "lamp_broken",
@@ -803,8 +823,8 @@
      "prop": "soccer_ball",
      "name": "soccer",
      "pos": [
-      -0.4,
-      1.6,
+      0.6,
+      2.2,
       0
      ]
     }
@@ -831,9 +851,12 @@
    "shots": [
     {
      "at": 0,
-     "on": "prop:lamp",
-     "size": "wide",
-     "height": 3.0,
+     "on": [
+      "andy",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
      "az": 0
     }
    ]
