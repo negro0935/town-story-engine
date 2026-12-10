@@ -8,7 +8,7 @@
    "set": "dino_plain",
    "place": {
     "jax": [
-     -17,
+     -16,
      4,
      -90
     ]
@@ -18,7 +18,7 @@
      "who": "jax",
      "do": "run",
      "to": [
-      -3,
+      -4,
       4
      ],
      "at": 0
@@ -44,18 +44,18 @@
      "id": "raptor",
      "style": "turkey",
      "at": [
-      -7,
-      1,
+      -12,
+      0.5,
       -90
      ],
      "walk": [
       [
        0,
        10,
-       1
+       0.5
       ]
      ],
-     "speed": 9.5
+     "speed": 13
     }
    ],
    "signs": [
@@ -78,7 +78,7 @@
       6.5
      ],
      "show": "w7",
-     "size": 0.7
+     "size": 0.55
     }
    ],
    "sfx": [
@@ -101,9 +101,9 @@
     {
      "at": 0,
      "on": "jax",
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
-     "az": 40,
+     "az": 45,
      "follow": true
     },
     {
