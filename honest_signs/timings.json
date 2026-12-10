@@ -1,0 +1,342 @@
+[
+ {
+  "word": "In",
+  "start": 0.05,
+  "end": 0.345
+ },
+ {
+  "word": "this",
+  "start": 0.378,
+  "end": 0.702
+ },
+ {
+  "word": "world,",
+  "start": 0.738,
+  "end": 1.075
+ },
+ {
+  "word": "everyone",
+  "start": 1.263,
+  "end": 1.938
+ },
+ {
+  "word": "holds",
+  "start": 2.013,
+  "end": 2.35
+ },
+ {
+  "word": "a",
+  "start": 2.388,
+  "end": 2.669
+ },
+ {
+  "word": "sign",
+  "start": 2.7,
+  "end": 3.024
+ },
+ {
+  "word": "that",
+  "start": 3.06,
+  "end": 3.383
+ },
+ {
+  "word": "shows",
+  "start": 3.419,
+  "end": 3.756
+ },
+ {
+  "word": "how",
+  "start": 3.794,
+  "end": 4.103
+ },
+ {
+  "word": "they",
+  "start": 4.138,
+  "end": 4.447
+ },
+ {
+  "word": "feel.",
+  "start": 4.482,
+  "end": 4.791
+ },
+ {
+  "word": "Mine",
+  "start": 5.175,
+  "end": 5.485
+ },
+ {
+  "word": "always",
+  "start": 5.519,
+  "end": 6.018
+ },
+ {
+  "word": "says",
+  "start": 6.074,
+  "end": 6.383
+ },
+ {
+  "word": "fine.",
+  "start": 6.418,
+  "end": 6.727
+ },
+ {
+  "word": "Grandpa",
+  "start": 7.111,
+  "end": 7.639
+ },
+ {
+  "word": "Joe",
+  "start": 7.697,
+  "end": 7.993
+ },
+ {
+  "word": "sits",
+  "start": 8.025,
+  "end": 8.349
+ },
+ {
+  "word": "here",
+  "start": 8.385,
+  "end": 8.694
+ },
+ {
+  "word": "every",
+  "start": 8.729,
+  "end": 9.39
+ },
+ {
+  "word": "day.",
+  "start": 9.463,
+  "end": 9.758
+ },
+ {
+  "word": "His",
+  "start": 10.141,
+  "end": 10.451
+ },
+ {
+  "word": "sign",
+  "start": 10.485,
+  "end": 10.808
+ },
+ {
+  "word": "says",
+  "start": 10.844,
+  "end": 11.154
+ },
+ {
+  "word": "lonely.",
+  "start": 11.188,
+  "end": 11.863
+ },
+ {
+  "word": "Everyone",
+  "start": 12.288,
+  "end": 12.963
+ },
+ {
+  "word": "walks",
+  "start": 13.038,
+  "end": 13.376
+ },
+ {
+  "word": "past.",
+  "start": 13.413,
+  "end": 13.737
+ },
+ {
+  "word": "Even",
+  "start": 14.123,
+  "end": 14.608
+ },
+ {
+  "word": "my",
+  "start": 14.662,
+  "end": 14.957
+ },
+ {
+  "word": "best",
+  "start": 14.99,
+  "end": 15.313
+ },
+ {
+  "word": "friend.",
+  "start": 15.349,
+  "end": 15.687
+ },
+ {
+  "word": "So",
+  "start": 16.074,
+  "end": 16.37
+ },
+ {
+  "word": "I",
+  "start": 16.402,
+  "end": 16.684
+ },
+ {
+  "word": "sit",
+  "start": 16.715,
+  "end": 17.024
+ },
+ {
+  "word": "down",
+  "start": 17.059,
+  "end": 17.382
+ },
+ {
+  "word": "next",
+  "start": 17.418,
+  "end": 17.742
+ },
+ {
+  "word": "to",
+  "start": 17.777,
+  "end": 18.073
+ },
+ {
+  "word": "him.",
+  "start": 18.106,
+  "end": 18.415
+ },
+ {
+  "word": "He",
+  "start": 18.799,
+  "end": 19.095
+ },
+ {
+  "word": "tells",
+  "start": 19.128,
+  "end": 19.465
+ },
+ {
+  "word": "me",
+  "start": 19.503,
+  "end": 19.798
+ },
+ {
+  "word": "stories.",
+  "start": 19.831,
+  "end": 20.344
+ },
+ {
+  "word": "Then",
+  "start": 20.751,
+  "end": 21.074
+ },
+ {
+  "word": "he",
+  "start": 21.11,
+  "end": 21.406
+ },
+ {
+  "word": "points",
+  "start": 21.439,
+  "end": 21.776
+ },
+ {
+  "word": "at",
+  "start": 21.814,
+  "end": 22.109
+ },
+ {
+  "word": "my",
+  "start": 22.142,
+  "end": 22.437
+ },
+ {
+  "word": "sign.",
+  "start": 22.47,
+  "end": 22.793
+ },
+ {
+  "word": "It",
+  "start": 23.179,
+  "end": 23.475
+ },
+ {
+  "word": "says",
+  "start": 23.507,
+  "end": 23.817
+ },
+ {
+  "word": "me",
+  "start": 23.851,
+  "end": 24.147
+ },
+ {
+  "word": "too.",
+  "start": 24.179,
+  "end": 24.475
+ },
+ {
+  "word": "I",
+  "start": 24.857,
+  "end": 25.139
+ },
+ {
+  "word": "didn't",
+  "start": 25.17,
+  "end": 25.508
+ },
+ {
+  "word": "even",
+  "start": 25.545,
+  "end": 26.03
+ },
+ {
+  "word": "know.",
+  "start": 26.084,
+  "end": 26.408
+ },
+ {
+  "word": "We",
+  "start": 26.794,
+  "end": 27.089
+ },
+ {
+  "word": "sat",
+  "start": 27.122,
+  "end": 27.431
+ },
+ {
+  "word": "until",
+  "start": 27.465,
+  "end": 27.965
+ },
+ {
+  "word": "sunset.",
+  "start": 28.02,
+  "end": 28.533
+ },
+ {
+  "word": "Now",
+  "start": 28.941,
+  "end": 29.25
+ },
+ {
+  "word": "our",
+  "start": 29.284,
+  "end": 29.58
+ },
+ {
+  "word": "signs",
+  "start": 29.612,
+  "end": 29.95
+ },
+ {
+  "word": "match.",
+  "start": 29.987,
+  "end": 30.325
+ },
+ {
+  "word": "Best",
+  "start": 30.712,
+  "end": 31.036
+ },
+ {
+  "word": "day.",
+  "start": 31.072,
+  "end": 31.367
+ }
+]

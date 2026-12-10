@@ -1,0 +1,514 @@
+{
+ "title": "Honest Signs",
+ "set": "street",
+ "mood": "day",
+ "end_pad": 0.63,
+ "props": [
+  {
+   "prop": "bench",
+   "at": [
+    0,
+    -0.7
+   ],
+   "yaw": 0
+  }
+ ],
+ "cast": {
+  "sam": {
+   "look": "kid",
+   "at": [
+    -1.6,
+    1.2
+   ],
+   "face": "cam",
+   "hold": "sign:FINE",
+   "over": {
+    "shirt": "#e0503c"
+   }
+  },
+  "joe": {
+   "look": "grandpa",
+   "at": [
+    -0.45,
+    -0.5
+   ],
+   "face": "cam",
+   "hold": "sign:LONELY"
+  },
+  "mom": {
+   "look": "mom",
+   "at": [
+    1.8,
+    -1.2
+   ],
+   "face": 90,
+   "hold": "sign:BUSY"
+  },
+  "dad": {
+   "look": "dad",
+   "at": [
+    -3.6,
+    1.3
+   ],
+   "face": 90,
+   "hold": "sign:LATE"
+  },
+  "leo": {
+   "look": "friend",
+   "at": [
+    -3.6,
+    1.3
+   ],
+   "face": 90,
+   "hold": "sign:BORED"
+  }
+ },
+ "shots": [
+  {
+   "w": 0,
+   "frame": "full",
+   "on": "sam",
+   "angle": 0,
+   "cast": [
+    "sam",
+    "mom"
+   ],
+   "do": [
+    {
+     "w": 0,
+     "who": "sam",
+     "act": "walk",
+     "to": [
+      -0.9,
+      1.0
+     ],
+     "expr": "smile"
+    },
+    {
+     "w": 0,
+     "who": "mom",
+     "act": "walk",
+     "to": [
+      3.6,
+      -1.2
+     ]
+    },
+    {
+     "w": 3,
+     "who": "sam",
+     "look": "cam",
+     "act": "wave",
+     "side": "L"
+    }
+   ],
+   "dist": 1.15
+  },
+  {
+   "w": 12,
+   "frame": "medium",
+   "on": "sam",
+   "angle": 0,
+   "lock": true,
+   "do": [
+    {
+     "w": 12,
+     "who": "sam",
+     "act": "teleport",
+     "to": [
+      -0.9,
+      1.0
+     ],
+     "face": "cam",
+     "expr": "smile",
+     "look": "cam"
+    },
+    {
+     "w": 14,
+     "who": "sam",
+     "act": "shrug",
+     "expr": "grin"
+    }
+   ],
+   "dist": 1.2
+  },
+  {
+   "w": 16,
+   "frame": "full",
+   "on": "joe",
+   "angle": 15,
+   "cast": [
+    "joe"
+   ],
+   "do": [
+    {
+     "w": 16,
+     "who": "joe",
+     "act": "sit",
+     "h": 0.5,
+     "expr": "neutral",
+     "look": "cam"
+    }
+   ],
+   "dist": 1.2
+  },
+  {
+   "w": 22,
+   "frame": "medium",
+   "on": "joe",
+   "angle": 0,
+   "height": "high",
+   "lock": true,
+   "do": [
+    {
+     "w": 22,
+     "who": "joe",
+     "expr": "sad",
+     "look": [
+      2,
+      1.6,
+      2
+     ]
+    }
+   ],
+   "dist": 1.25
+  },
+  {
+   "w": 26,
+   "frame": "two",
+   "on": [
+    "joe",
+    "mom"
+   ],
+   "angle": 0,
+   "world_angle": true,
+   "cast": [
+    "joe",
+    "mom",
+    "dad"
+   ],
+   "lock": true,
+   "do": [
+    {
+     "w": 26,
+     "who": "mom",
+     "act": "teleport",
+     "to": [
+      -1.6,
+      -2.4
+     ],
+     "face": 90
+    },
+    {
+     "w": 26,
+     "who": "mom",
+     "act": "walk",
+     "to": [
+      2.0,
+      -2.4
+     ]
+    },
+    {
+     "w": 26,
+     "who": "dad",
+     "act": "teleport",
+     "to": [
+      -3.4,
+      -2.9
+     ],
+     "face": 90
+    },
+    {
+     "w": 26,
+     "who": "dad",
+     "act": "walk",
+     "to": [
+      0.6,
+      -2.9
+     ]
+    },
+    {
+     "w": 27,
+     "who": "joe",
+     "look": "mom",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "w": 29,
+   "frame": "two",
+   "on": [
+    "joe",
+    "leo"
+   ],
+   "angle": 0,
+   "cast": [
+    "joe",
+    "leo"
+   ],
+   "lock": true,
+   "do": [
+    {
+     "w": 29,
+     "who": "leo",
+     "act": "teleport",
+     "to": [
+      -2.6,
+      -2.5
+     ],
+     "face": 90
+    },
+    {
+     "w": 29,
+     "who": "leo",
+     "act": "walk",
+     "to": [
+      2.6,
+      -2.5
+     ]
+    },
+    {
+     "w": 30,
+     "who": "joe",
+     "look": "leo",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "w": 33,
+   "frame": "two",
+   "on": [
+    "joe",
+    "sam"
+   ],
+   "angle": 10,
+   "cast": [
+    "joe",
+    "sam"
+   ],
+   "do": [
+    {
+     "w": 33,
+     "who": "sam",
+     "act": "teleport",
+     "to": [
+      2.4,
+      0.8
+     ],
+     "face": "joe",
+     "expr": "smile"
+    },
+    {
+     "w": 33,
+     "who": "sam",
+     "act": "walk",
+     "to": [
+      0.45,
+      -0.5
+     ]
+    },
+    {
+     "w": 37,
+     "who": "sam",
+     "act": "sit",
+     "h": 0.5,
+     "face": "cam"
+    },
+    {
+     "w": 34,
+     "who": "joe",
+     "look": "sam",
+     "expr": "o"
+    }
+   ]
+  },
+  {
+   "w": 40,
+   "frame": "two",
+   "on": [
+    "joe",
+    "sam"
+   ],
+   "angle": -15,
+   "lock": true,
+   "do": [
+    {
+     "w": 40,
+     "who": "joe",
+     "say": [
+      40,
+      43
+     ],
+     "expr": "joy",
+     "look": "sam"
+    },
+    {
+     "w": 40,
+     "who": "sam",
+     "look": "joe",
+     "expr": "joy"
+    }
+   ],
+   "dist": 1.15
+  },
+  {
+   "w": 44,
+   "frame": "two",
+   "on": [
+    "joe",
+    "sam"
+   ],
+   "angle": -20,
+   "do": [
+    {
+     "w": 44,
+     "who": "joe",
+     "expr": "o",
+     "look": "sam"
+    },
+    {
+     "w": 46,
+     "who": "joe",
+     "act": "point",
+     "side": "R"
+    }
+   ],
+   "dist": 1.15
+  },
+  {
+   "w": 50,
+   "frame": "full",
+   "on": "sam",
+   "angle": 15,
+   "dist": 1.1,
+   "lock": true,
+   "do": [
+    {
+     "w": 50,
+     "who": "sam",
+     "act": "teleport",
+     "to": [
+      1.3,
+      0.7
+     ],
+     "face": "cam",
+     "hold": "sign:ME TOO",
+     "expr": "shock",
+     "look": "cam"
+    },
+    {
+     "w": 51,
+     "who": "sam",
+     "act": "recoil"
+    }
+   ]
+  },
+  {
+   "w": 54,
+   "frame": "medium",
+   "on": "sam",
+   "angle": 20,
+   "lock": true,
+   "do": [
+    {
+     "w": 54,
+     "who": "sam",
+     "expr": "sad",
+     "look": "joe"
+    }
+   ],
+   "dist": 1.5
+  },
+  {
+   "w": 58,
+   "frame": "wide",
+   "on": [
+    "joe",
+    "sam"
+   ],
+   "angle": 0,
+   "mood": "golden",
+   "do": [
+    {
+     "w": 58,
+     "who": "sam",
+     "act": "teleport",
+     "to": [
+      0.45,
+      -0.5
+     ],
+     "face": "cam"
+    },
+    {
+     "w": 58,
+     "who": "sam",
+     "act": "sit",
+     "h": 0.5
+    },
+    {
+     "w": 58,
+     "who": "joe",
+     "look": "sam",
+     "expr": "love"
+    },
+    {
+     "w": 58,
+     "who": "sam",
+     "look": "joe",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "w": 62,
+   "frame": "two",
+   "on": [
+    "joe",
+    "sam"
+   ],
+   "angle": 0,
+   "lock": true,
+   "do": [
+    {
+     "w": 64,
+     "who": "joe",
+     "hold": "sign:BEST DAY",
+     "expr": "joy",
+     "look": "cam"
+    },
+    {
+     "w": 64,
+     "who": "sam",
+     "hold": "sign:BEST DAY",
+     "expr": "joy",
+     "look": "cam"
+    }
+   ],
+   "dist": 1.35
+  },
+  {
+   "w": 66,
+   "frame": "two",
+   "on": [
+    "joe",
+    "sam"
+   ],
+   "angle": 0,
+   "lock": true,
+   "do": [
+    {
+     "w": 66,
+     "who": "sam",
+     "act": "cheer"
+    },
+    {
+     "w": 66,
+     "who": "joe",
+     "act": "clap"
+    }
+   ],
+   "dist": 1.35
+  }
+ ]
+}
