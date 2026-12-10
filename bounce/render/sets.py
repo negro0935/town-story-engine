@@ -75,6 +75,8 @@ LOOKS["hall_night"] = dict(    # same rooms after hours: lights off, moonlight t
     dof=((16.0, 1.5), (10.0, 5.0), (5.5, 8.0)),
     sun=dict(energy=0.0, elev=40.0, az=40.0, color="#9fb4ff", angle=4.0, shadow=False),
     ambient=dict(color="#5a6cc0", strength=0.9), lights=0.4, night=True)
+LOOKS["night_soft"] = dict(LOOKS["night"], ambient=dict(color="#7b84d6", strength=0.62),
+                           sun=dict(LOOKS["night"]["sun"], az=-20.0), night=True)   # night with faces lit (moon in front)
 LOOKS["room_dark"] = dict(LOOKS["hall_night"], exposure=-0.45, lights=0.08, bloom=0.8, bloom_threshold=0.8,
                           ambient=dict(color="#4c5cb8", strength=0.75))   # a house with the power out
 LOOKS["room"] = dict(          # bedroom: warm lamp + window daylight

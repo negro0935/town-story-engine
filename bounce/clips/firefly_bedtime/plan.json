@@ -5,42 +5,43 @@
   "kai": "kai",
   "fogg": "fogg",
   "lily": "lily",
-  "ben": "ben"
+  "ben": "ben",
+  "zoe": "zoe"
  },
  "beats": [
   {
    "text": "In this town, stay up past bedtime, and you become a firefly.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
    ],
    "place": {
-    "lily": [
+    "zoe": [
+     -5,
      -9,
-     0.5,
-     -90
+     -30
     ]
    },
    "do": [
     {
-     "who": "lily",
+     "who": "zoe",
      "do": "run",
      "at": 0,
      "to": [
-      6,
-      0.5
+      0,
+      1.0
      ]
     },
     {
-     "who": "lily",
+     "who": "zoe",
      "do": "face",
      "at": 0,
      "face": "terror"
     },
     {
-     "who": "lily",
+     "who": "zoe",
      "do": "turkey",
      "at": "w10",
      "id": "h0"
@@ -49,7 +50,7 @@
    "signs": [
     {
      "text": "9:00 PM",
-     "over": "lily",
+     "over": "zoe",
      "color": "#ef4444",
      "show": "w4"
     }
@@ -57,13 +58,13 @@
    "turkeys": [
     {
      "id": "h0",
-     "style": "firefly:hair:#f3d9a4",
-     "at": "lily",
+     "style": "firefly:hair:#f472b6",
+     "at": "zoe",
      "scale": 0.6,
      "z": 2.6,
      "hover": 0.3,
      "show": "w10",
-     "trail": "lily",
+     "trail": "zoe",
      "z_keys": [
       [
        "w10",
@@ -91,17 +92,17 @@
    "shots": [
     {
      "at": 0,
-     "on": "lily",
+     "on": "zoe",
      "size": "medium",
      "height": "chest",
-     "az": -35,
+     "az": 0,
      "follow": true
     },
     {
      "at": "w10",
      "on": {
-      "x": 4.5,
-      "y": 0.5,
+      "x": 0,
+      "y": 1.0,
       "yaw": 0
      },
      "size": "medium",
@@ -228,7 +229,7 @@
   {
    "text": "Now he glows on the porch every night.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -264,7 +265,7 @@
   {
    "text": "Mr. Fogg read the mail too late.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -331,7 +332,7 @@
   {
    "text": "Poof!",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -393,7 +394,7 @@
   {
    "text": "Now he delivers letters by the glow of his tail.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -1657,7 +1658,7 @@
   {
    "text": "Then I flew out to the driveway.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -1708,7 +1709,7 @@
   {
    "text": "Something sparkled in the grass.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -1768,7 +1769,7 @@
   {
    "text": "Mom's car keys!",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -1832,7 +1833,7 @@
   {
    "text": "I lit up the whole yard.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -1897,7 +1898,7 @@
   {
    "text": "Mom ran outside and grabbed them.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -2001,7 +2002,7 @@
   {
    "text": "Then she looked right at me.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -2068,7 +2069,7 @@
   {
    "text": "\"Thank you, little bug.\"",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -2121,7 +2122,7 @@
   {
    "text": "Poof!",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -2187,7 +2188,7 @@
   {
    "text": "I was back.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -2221,7 +2222,7 @@
   {
    "text": "Mom hugged me so long, she missed her own bedtime.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
@@ -2293,7 +2294,7 @@
   {
    "text": "Poof.",
    "set": "driveway",
-   "look": "night",
+   "look": "night_soft",
    "life": [
     0,
     0
