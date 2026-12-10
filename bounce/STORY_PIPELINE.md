@@ -367,6 +367,23 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Cast**: `gary` (long grey beard) and `pizza_guy` (red cap, beard).
 - **Test**: `python bounce/run.py bounce/scenes/gktest.py ...` renders the Gatekeeper.
 
+### Dino kit: dinosaurs, a banana, parked buses (dino facts, 2026-12-10)
+
+Built for the first facts video ("Dinosaurs Are WEIRD"); reusable for any dinosaur story or facts video.
+- **Creatures** (`render/creatures.py`, through `"turkeys"` like every creature; face +y at yaw 0):
+  - `trex`: green, big head with teeth, cartoon eyes on top, tiny arms. About 6.6 tall at scale 1: use 1.6-2.2
+    next to a kid. `trex:open` has the jaw wide open (the bite). `pecks` make it lunge forward (a chomp).
+  - `stego`: teal Stegosaurus with orange back plates and tail spikes, a tiny head. About 4.6 tall: scale 2.
+  - `longneck`: blue long-neck sauropod, about 10 tall and 15.5 long at scale 1. Scale 7 = three school buses
+    long (73 studs tall): frame it with a `frames` box and a `wide` shot, never a spot shot.
+  - Velociraptors are turkey-sized: use the turkey (it is the hook of the dino video).
+- **Prop** `banana` (hand, ~1 stud): `{"do": "hold", "item": "banana"}`.
+- **Parked buses:** a beat's `"buses": [[x, y, yaw], ...]` places school buses (38 x 8.6 studs, front toward +x).
+- **Signs:** a sign is about 0.68 x size studs wide per letter. Over a kid in a medium shot keep it under ~6 studs
+  (size 0.55-0.7 for 10-16 letters); big signs only in wide shots of big things.
+- **Checks:** `picture_words.json` knows rex/t-rex, stegosaurus, velociraptor, dinosaur(s), banana.
+- **Test:** `python bounce/run.py bounce/scenes/dinotest.py --fps 24 --sheet-only` (each dino next to a kid).
+
 ## 4. Render
 
 ```

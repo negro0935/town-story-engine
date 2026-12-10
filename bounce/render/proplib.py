@@ -151,6 +151,15 @@ def cookie(k):
         k.box((0.06, 0.06, 0.04), (rng.uniform(-0.15, 0.15), rng.uniform(-0.15, 0.15), 0.13), "#3b2314", bevel=0.01)
 
 
+def banana(k):
+    """A curved yellow banana (~1 stud long, along y) with a brown stem and tip (dino facts: "a tooth as long as a
+    banana")."""
+    for (y, z, pitch) in ((-0.38, 0.16, -28), (-0.13, 0.05, -10), (0.13, 0.05, 10), (0.38, 0.16, 28)):
+        k.box((0.2, 0.3, 0.18), (0, y, z), "#facc15", rot=(pitch, 0, 0), bevel=0.07)
+    k.box((0.08, 0.14, 0.08), (0, 0.57, 0.27), "#6b4f1d", rot=(40, 0, 0), bevel=0.02)     # stem
+    k.box((0.07, 0.07, 0.07), (0, -0.55, 0.25), "#3f2a14", bevel=0.02)                    # tip
+
+
 def pizza_slice(k):
     me = bmesh.new()
     v = [me.verts.new(p) for p in ((-0.5, 0.7, 0), (0.5, 0.7, 0), (0, -0.7, 0))]
@@ -607,7 +616,7 @@ def finish_ribbon(k):
 
 
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
-    "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
+    "controller mug knife soda toothbrush ticket remote remote_floor cookie banana pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "

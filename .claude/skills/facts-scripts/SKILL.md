@@ -39,8 +39,8 @@ exists. The main kinds:
 - 20+ faces (shock, joy, dizzy, scream...), poses, pointing, waving, falling, flying, growing wider, crowds that
   appear or copy an action, sitting, sleeping, eating, riding a bike
 - props: phone, controller, pizza, cookie, mug, toothbrush, homework, bike, skateboard, lamp, TV + console...
-- animals that exist: turkey, pigeon, bugs, beetles, fireflies. **Sharks, dogs, cats, space, the ocean, volcanoes
-  do not exist yet.** For those topics, either show people acting it out ("if you were as strong as an ant, you
+- animals that exist: turkey, pigeon, dog, bugs, beetles, fireflies, and dinosaurs (T. rex, Stegosaurus, a
+  long-neck; see "Dino kit" in STORY_PIPELINE). **Sharks, cats, space, the ocean, volcanoes do not exist yet.** For those topics, either show people acting it out ("if you were as strong as an ant, you
   could lift a car" -> a kid lifting the bus), or flag it "to build" (Claude can add sets, props and creatures).
 
 **Best trick: put a person in the fact.** "Your heart beats 100,000 times a day" -> a kid with a "100,000" sign

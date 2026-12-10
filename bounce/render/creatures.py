@@ -8,6 +8,9 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   queen       the Cootie Queen: crowned, angry face, purple-spotted, big wings; use scale 3.5-4.5
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
+  trex        a green T. rex: big head, teeth, tiny arms ("trex:open" = jaw wide open); ~6.6 tall, scale 2-3
+  stego       a Stegosaurus: orange back plates, tail spikes, tiny head; ~4.6 tall, scale 2-3
+  longneck    a long-neck sauropod (Argentinosaurus): ~10 tall, ~14 long at scale 1; scale 2-4 for "huge"
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
 Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "style": "queen", "scale": 4, ...}].
@@ -16,7 +19,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "trex", "stego", "longneck")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -194,6 +197,95 @@ def gatekeeper(k, pose="down", red=False):
             piv.rotation_euler = (math.radians(6), math.radians(sx * 6), 0)
 
 
+# ------------------------------------------------------------------ dinosaurs (dino facts video, 2026-12-10)
+# Chunky Roblox-style dinos built like the other creatures: face +y, base at z = 0, cartoon eyes on top of the head
+# (so they read from the front camera). Sizes in the STYLES list above.
+
+def _dino_eyes(k, x0, y, z, r=0.36):
+    """Cartoon eyes sitting on top of a head, looking forward (+y), with a little brow ridge."""
+    _eyes(k, x0, y, z, r=r)
+
+
+def trex(k, open_jaw=False):
+    g, belly, dark, tooth = "#3fa34d", "#c9e7a1", "#2b7a37", "#fffbea"
+    for sx in (-1, 1):                                                                    # legs
+        k.box((1.0, 1.4, 1.9), (sx * 0.95, -0.4, 3.0), g, rot=(15, 0, 0), bevel=0.25)       # thigh
+        k.box((0.7, 0.75, 2.0), (sx * 0.95, -0.55, 1.1), g, bevel=0.18)                    # shin
+        k.box((0.95, 1.5, 0.45), (sx * 0.95, -0.15, 0.23), dark, bevel=0.12)               # foot
+        for dx in (-0.3, 0.0, 0.3):
+            k.box((0.18, 0.3, 0.2), (sx * 0.95 + dx, 0.65, 0.12), tooth, bevel=0.05)        # toe claws
+    k.box((2.5, 4.0, 2.5), (0, 0.0, 3.8), g, rot=(12, 0, 0), bevel=0.45)                    # body
+    k.box((1.9, 2.6, 1.6), (0, 0.6, 3.35), belly, rot=(12, 0, 0), bevel=0.35)               # belly
+    for (y, z) in ((-0.6, 5.1), (0.4, 5.3), (-1.6, 4.85)):
+        k.box((0.9, 0.6, 0.12), (0, y, z), dark, rot=(12, 0, 0), bevel=0.05)                # back stripes
+    k.box((1.8, 2.4, 1.7), (0, -2.9, 3.45), g, rot=(-6, 0, 0), bevel=0.35)                  # tail
+    k.box((1.25, 2.4, 1.15), (0, -5.0, 3.05), g, rot=(-8, 0, 0), bevel=0.28)
+    k.box((0.7, 2.1, 0.65), (0, -6.9, 2.7), g, rot=(-10, 0, 0), bevel=0.18)
+    k.box((1.7, 1.4, 1.8), (0, 2.0, 5.0), g, rot=(20, 0, 0), bevel=0.35)                    # neck
+    k.box((2.1, 3.0, 1.55), (0, 3.3, 6.0), g, bevel=0.4)                                    # head (upper jaw)
+    k.box((1.6, 0.9, 0.25), (0, 2.6, 6.85), dark, bevel=0.08)                               # brow
+    for sx in (-1, 1):
+        k.sphere(0.12, (sx * 0.35, 4.75, 6.5), "#1f2937", rough=0.3)                        # nostrils
+    jaw_rot = (-28, 0, 0) if open_jaw else (-4, 0, 0)
+    jaw = k.box((1.8, 2.6, 0.6), (0, 3.25, 4.9 if not open_jaw else 4.6), belly, rot=jaw_rot, bevel=0.2)
+    k.box((1.75, 2.2, 0.3), (0, 3.55, 5.25), "#b91c1c", bevel=0.1) if open_jaw else None   # inside of the mouth
+    for i, y in enumerate((2.5, 3.1, 3.7, 4.3)):                                            # upper teeth
+        for sx in (-1, 1):
+            k.cyl(0.14, 0.42, (sx * 0.78, y, 5.08), tooth, r2=0.02, rot=(180, 0, 0), sides=6, bevel=0.0)
+    k.cyl(0.14, 0.42, (0, 4.6, 5.08), tooth, r2=0.02, rot=(180, 0, 0), sides=6, bevel=0.0)
+    _dino_eyes(k, 0.55, 2.45, 7.0, r=0.4)
+    for sx in (-1, 1):                                                                      # the tiny arms
+        k.box((0.32, 0.85, 0.32), (sx * 1.05, 1.95, 3.8), g, rot=(-35, 0, 0), bevel=0.1)
+        k.box((0.28, 0.5, 0.28), (sx * 1.05, 2.35, 3.35), g, rot=(30, 0, 0), bevel=0.08)
+        for dx in (-0.08, 0.08):
+            k.box((0.08, 0.22, 0.08), (sx * 1.05 + dx, 2.55, 3.12), tooth, bevel=0.02)       # two fingers
+    if open_jaw:
+        _ = jaw
+
+
+def stego(k):
+    body, belly, plate, dark, spike = "#5aa58f", "#cfe8c8", "#f97316", "#3d7a68", "#fff4d6"
+    for sx in (-1, 1):                                                                      # legs (back ones longer)
+        k.box((0.95, 1.0, 2.0), (sx * 0.95, -1.3, 1.0), body, bevel=0.2)
+        k.box((0.8, 0.85, 1.5), (sx * 0.9, 1.4, 0.75), body, bevel=0.18)
+        k.box((1.05, 1.2, 0.35), (sx * 0.95, -1.15, 0.18), dark, bevel=0.1)
+        k.box((0.9, 1.05, 0.35), (sx * 0.9, 1.55, 0.18), dark, bevel=0.1)
+    k.sphere(1.0, (0, -0.4, 2.55), body, scale=(1.25, 2.4, 1.15), rough=0.45)                # round body
+    k.sphere(1.0, (0, 0.2, 2.1), belly, scale=(1.0, 1.8, 0.7), rough=0.45)                   # belly
+    for i, (y, sz) in enumerate(((1.7, 0.7), (1.0, 1.0), (0.2, 1.25), (-0.7, 1.4), (-1.6, 1.3), (-2.5, 1.05),
+                                 (-3.3, 0.8))):
+        sx = -1 if i % 2 else 1
+        top = 2.55 + 1.15 * math.sqrt(max(0.0, 1 - ((y + 0.4) / 2.6) ** 2))
+        k.box((0.16, sz, sz), (sx * 0.22, y, top + sz * 0.35), plate, rot=(45, 0, 0), bevel=0.05)   # back plates
+    k.box((1.3, 2.2, 1.0), (0, -3.6, 2.4), body, rot=(-8, 0, 0), bevel=0.25)                 # tail
+    k.box((0.8, 2.2, 0.7), (0, -5.5, 2.15), body, rot=(-6, 0, 0), bevel=0.18)
+    for (y, sx) in ((-6.0, -1), (-6.0, 1), (-6.6, -1), (-6.6, 1)):                           # tail spikes
+        k.cyl(0.16, 1.1, (sx * 0.55, y, 2.6), spike, r2=0.02, rot=(0, sx * 55, 0), sides=6, bevel=0.0)
+    k.box((0.9, 1.4, 0.9), (0, 2.3, 1.85), body, rot=(-18, 0, 0), bevel=0.25)                # neck
+    k.box(( 1.1, 1.4, 0.95), (0, 3.2, 1.55), body, bevel=0.3)                                # small head
+    k.box((0.9, 0.08, 0.1), (0, 3.92, 1.3), "#1f2937", bevel=0.02)                          # smile
+    _dino_eyes(k, 0.3, 3.1, 2.1, r=0.27)
+
+
+def longneck(k):
+    body, belly, dark = "#6f9fd8", "#d3e3f6", "#4a76ad"
+    for sx in (-1, 1):                                                                      # pillar legs
+        for y in (1.7, -1.9):
+            k.box((1.3, 1.3, 3.4), (sx * 1.25, y, 1.7), body, bevel=0.3)
+            k.box((1.45, 1.45, 0.35), (sx * 1.25, y + 0.05, 0.18), dark, bevel=0.1)
+    k.sphere(1.0, (0, -0.1, 4.2), body, scale=(1.75, 3.0, 1.5), rough=0.45)                  # big body
+    k.sphere(1.0, (0, 0.2, 3.55), belly, scale=(1.4, 2.4, 0.9), rough=0.45)                  # belly
+    for (y, z) in ((0.6, 5.65), (-0.6, 5.7), (-1.8, 5.5)):
+        k.sphere(0.35, (0, y, z), dark, scale=(1.6, 1.0, 0.4), rough=0.4)                   # back spots
+    for i, (y, z, w) in enumerate(((2.9, 5.2, 1.3), (3.6, 6.3, 1.15), (4.2, 7.4, 1.0), (4.7, 8.5, 0.9))):
+        k.box((w, 1.3, 1.5), (0, y, z), body, rot=(-35, 0, 0), bevel=0.3)                   # long neck
+    k.box((1.2, 1.8, 0.95), (0, 5.4, 9.4), body, bevel=0.3)                                  # head
+    k.box((0.9, 0.08, 0.1), (0, 6.32, 9.15), "#1f2937", bevel=0.02)                         # smile
+    _dino_eyes(k, 0.35, 5.0, 10.0, r=0.3)
+    for (y, z, w, h) in ((-3.4, 4.0, 1.7, 1.4), (-5.2, 3.4, 1.2, 1.0), (-6.9, 2.8, 0.8, 0.7), (-8.3, 2.3, 0.45, 0.4)):
+        k.box((w, 2.0, h), (0, y, z), body, rot=(-12, 0, 0), bevel=0.2)                     # long tail
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -212,6 +304,12 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
+    elif style == "trex":                            # "trex" or "trex:open" (jaw wide open, mid-chomp)
+        trex(k, open_jaw=(arg == "open"))
+    elif style == "stego":
+        stego(k)
+    elif style == "longneck":
+        longneck(k)
     else:
         raise ValueError("unknown creature style %r" % style_spec)
     k.root.location = loc

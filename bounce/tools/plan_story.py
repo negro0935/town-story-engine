@@ -20,6 +20,7 @@ plan.json
      "shots": [{"at": "w0", "on": "leo", "size": "medium", "height": "chest", "az": 45, "follow": true}],  optional
      "life": [4, 2],            extras: walkers, idle groups (default from the set; [0, 0] = nobody)
      "bus": "w2",               a school bus passes behind (school_front)
+     "buses": [[x, y, yaw]],    parked school buses (38 studs long, front toward +x at yaw 0)
      "sfx": [["sparkle", "w5", 0.5]],
      "look": "hall_night"}      optional look override
   ]
@@ -845,6 +846,8 @@ def build_beat(plan, i):
             crowd.groups(S, 0.0, dur, n=life[1], seed=61 + i, avoid=avoid)
     if b.get("bus") is not None:
         bus_pass(S, at(b["bus"]), direction=b.get("bus_dir", 1))
+    for bx_ in b.get("buses", []):                   # parked school buses: [[x, y, yaw], ...] (38 x 8.6 studs each)
+        S.props.append(dict(kind="bus", pos=(bx_[0], bx_[1], 0.06), yaw=bx_[2] if len(bx_) > 2 else 0.0))
     for name, tt, g in b.get("sfx", []):
         S.effect(at(tt), "sfx", name=name, gain=g)
     # shots

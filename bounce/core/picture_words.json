@@ -995,6 +995,62 @@
     "verb:run",
     "prop:finish_ribbon"
    ]
+  },
+  {
+   "words": [
+    "rex",
+    "t-rex",
+    "tyrannosaurus"
+   ],
+   "need": [
+    "creature:trex"
+   ]
+  },
+  {
+   "words": [
+    "stegosaurus",
+    "stegosauruses"
+   ],
+   "need": [
+    "creature:stego"
+   ]
+  },
+  {
+   "words": [
+    "velociraptor",
+    "velociraptors",
+    "raptor",
+    "raptors"
+   ],
+   "need": [
+    "creature:turkey",
+    "creature:trex"
+   ]
+  },
+  {
+   "words": [
+    "dinosaur",
+    "dinosaurs",
+    "dino",
+    "dinos"
+   ],
+   "need": [
+    "creature:trex",
+    "creature:stego",
+    "creature:longneck",
+    "creature:pigeon",
+    "creature:turkey"
+   ]
+  },
+  {
+   "words": [
+    "banana",
+    "bananas"
+   ],
+   "need": [
+    "held:banana",
+    "prop:banana"
+   ]
   }
  ]
 }
