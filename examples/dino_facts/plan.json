@@ -1,0 +1,1484 @@
+{
+ "cast": {
+  "jax": "jax"
+ },
+ "beats": [
+  {
+   "text": "A real velociraptor was the size of a turkey, and it had feathers.",
+   "set": "dino_plain",
+   "place": {
+    "jax": [
+     -17,
+     4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -3,
+      4
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      9,
+      1
+     ],
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "raptor",
+     "style": "turkey",
+     "at": [
+      -7,
+      1,
+      -90
+     ],
+     "walk": [
+      [
+       0,
+       10,
+       1
+      ]
+     ],
+     "speed": 9.5
+    }
+   ],
+   "signs": [
+    {
+     "text": "VELOCIRAPTOR",
+     "pos": [
+      -2,
+      0,
+      7.5
+     ],
+     "show": "w2",
+     "hide": "w6",
+     "size": 0.8
+    },
+    {
+     "text": "TURKEY SIZE",
+     "pos": [
+      9,
+      1,
+      6.5
+     ],
+     "show": "w7",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.4
+    ],
+    [
+     "sparkle",
+     "w7",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": {
+      "x": 10,
+      "y": 1
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Stay till the end, because you saw a dinosaur today.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      0,
+      12
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pg",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      3.5,
+      3,
+      -40
+     ],
+     "walk": [
+      [
+       "w5",
+       2.2,
+       4
+      ]
+     ],
+     "pecks": [
+      "w3",
+      "w9"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": {
+      "x": 2.2,
+      "y": 4
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    }
+   ]
+  },
+  {
+   "text": "Fact one. T. rex lived closer to you than to Stegosaurus.",
+   "set": "dino_plain",
+   "place": {
+    "jax": [
+     -1,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      24,
+      -10
+     ],
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "rex",
+     "style": "trex",
+     "scale": 2.0,
+     "at": [
+      -16,
+      -8,
+      30
+     ],
+     "walk": [
+      [
+       0,
+       -9,
+       -8
+      ]
+     ],
+     "speed": 5
+    },
+    {
+     "id": "steg",
+     "style": "stego",
+     "scale": 2.0,
+     "at": [
+      24,
+      -10,
+      -35
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FACT 1",
+     "over": "jax",
+     "show": 0,
+     "hide": "w2",
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "rex",
+     "pos": [
+      -9,
+      -8,
+      0
+     ],
+     "size": [
+      22,
+      18,
+      15
+     ]
+    },
+    {
+     "name": "steg",
+     "pos": [
+      24,
+      -10,
+      0
+     ],
+     "size": [
+      20,
+      16,
+      10
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "prop:rex",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "prop:steg",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Stegosaurus was gone about eighty million years before T. rex showed up.",
+   "set": "dino_plain",
+   "place": {
+    "jax": [
+     -2,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scared",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "steg",
+     "style": "stego",
+     "scale": 2.0,
+     "at": [
+      6,
+      -8,
+      -40
+     ],
+     "walk": [
+      [
+       "w1",
+       45,
+       -8
+      ]
+     ],
+     "speed": 14
+    },
+    {
+     "id": "rex",
+     "style": "trex",
+     "scale": 2.0,
+     "at": [
+      -36,
+      -8,
+      -90
+     ],
+     "show": "w8",
+     "walk": [
+      [
+       "w7",
+       -10,
+       -8
+      ]
+     ],
+     "speed": 20
+    }
+   ],
+   "signs": [
+    {
+     "text": "80 MILLION YEARS",
+     "over": "jax",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "steg",
+     "pos": [
+      6,
+      -8,
+      0
+     ],
+     "size": [
+      20,
+      16,
+      10
+     ]
+    },
+    {
+     "name": "rex",
+     "pos": [
+      -10,
+      -8,
+      0
+     ],
+     "size": [
+      22,
+      18,
+      15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:steg",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "prop:rex",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Fact two. The longest dinosaur was as long as three school buses.",
+   "set": "dino_plain",
+   "place": {
+    "jax": [
+     0,
+     -16,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": 40,
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "neck",
+     "style": "longneck",
+     "scale": 7.0,
+     "at": [
+      6,
+      -60,
+      -90
+     ],
+     "walk": [
+      [
+       0,
+       12,
+       -60
+      ]
+     ],
+     "speed": 3
+    }
+   ],
+   "buses": [
+    [
+     -38,
+     -32,
+     0
+    ],
+    [
+     0,
+     -32,
+     0
+    ],
+    [
+     38,
+     -32,
+     0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "FACT 2",
+     "over": "jax",
+     "show": 0,
+     "hide": "w3",
+     "color": "#facc15"
+    },
+    {
+     "text": "3 SCHOOL BUSES",
+     "pos": [
+      0,
+      -32,
+      16
+     ],
+     "show": "w9",
+     "size": 3.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "herd",
+     "pos": [
+      0,
+      -48,
+      0
+     ],
+     "size": [
+      50,
+      40,
+      74
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:herd",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "text": "It weighed more than ten elephants.",
+   "set": "dino_plain",
+   "place": {
+    "jax": [
+     0,
+     -14,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "fall",
+     "at": "w2",
+     "face": "dizzy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "neck",
+     "style": "longneck",
+     "scale": 7.0,
+     "at": [
+      12,
+      -60,
+      -90
+     ],
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "buses": [
+    [
+     -38,
+     -32,
+     0
+    ],
+    [
+     0,
+     -32,
+     0
+    ],
+    [
+     38,
+     -32,
+     0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "70 TONS",
+     "over": "jax",
+     "show": "w1",
+     "hide": "w4",
+     "size": 0.8,
+     "color": "#facc15"
+    },
+    {
+     "text": "10+ ELEPHANTS",
+     "over": "jax",
+     "show": "w4",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "herd",
+     "pos": [
+      0,
+      -48,
+      0
+     ],
+     "size": [
+      50,
+      40,
+      74
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:herd",
+     "size": "medium",
+     "height": "ground",
+     "az": -10
+    },
+    {
+     "at": "w2",
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "kick": "w2"
+    }
+   ]
+  },
+  {
+   "text": "Fact three. A T. rex tooth was as long as a banana.",
+   "set": "dino_plain",
+   "place": {
+    "jax": [
+     5,
+     3,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "banana",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "rex",
+     "style": "trex:open",
+     "scale": 2.0,
+     "at": [
+      -6,
+      -6,
+      35
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FACT 3",
+     "over": "jax",
+     "show": 0,
+     "hide": "w3",
+     "color": "#facc15"
+    },
+    {
+     "text": "12-INCH TEETH",
+     "pos": [
+      -6,
+      -6,
+      18
+     ],
+     "show": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "rex",
+     "pos": [
+      -6,
+      -6,
+      0
+     ],
+     "size": [
+      20,
+      18,
+      15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:rex",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 40
+    }
+   ]
+  },
+  {
+   "text": "And its bite pushed as hard as two cars stacked on top of you.",
+   "set": "dino_plain",
+   "place": {
+    "jax": [
+     5,
+     3,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scared",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "at": "w10",
+     "face": "dizzy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "rex",
+     "style": "trex:open",
+     "scale": 2.0,
+     "at": [
+      -6,
+      -6,
+      35
+     ],
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "8,000 POUNDS",
+     "show": "w3",
+     "hide": "w7",
+     "color": "#facc15",
+     "size": 0.6,
+     "over": "jax"
+    },
+    {
+     "text": "= 2 CARS",
+     "show": "w7",
+     "size": 0.6,
+     "over": "jax"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.6
+    ],
+    [
+     "thud",
+     "w10",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "rex",
+     "pos": [
+      -6,
+      -6,
+      0
+     ],
+     "size": [
+      20,
+      18,
+      15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:rex",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "kick": "w2"
+    },
+    {
+     "at": "w7",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Fact four. Its arms were so tiny, it could not reach its own mouth.",
+   "set": "dino_plain",
+   "place": {
+    "jax": [
+     7,
+     5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "laugh",
+     "at": "w6"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "rex",
+     "style": "trex",
+     "scale": 2.0,
+     "at": [
+      -3,
+      -4,
+      20
+     ],
+     "pecks": [
+      "w10",
+      "w12"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FACT 4",
+     "over": "jax",
+     "show": 0,
+     "hide": "w3",
+     "color": "#facc15"
+    },
+    {
+     "text": "TINY ARMS",
+     "pos": [
+      2,
+      -1,
+      9
+     ],
+     "show": "w5",
+     "size": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "arms",
+     "pos": [
+      -2,
+      -2,
+      3
+     ],
+     "size": [
+      12,
+      6,
+      12
+     ]
+    },
+    {
+     "name": "rex",
+     "pos": [
+      -3,
+      -4,
+      0
+     ],
+     "size": [
+      20,
+      18,
+      15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "prop:arms",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "prop:rex",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Imagine eating pizza like that.",
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": "w1",
+     "until": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "confused",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Fact five. Dinosaurs never all died out.",
+   "set": "dino_plain",
+   "place": {
+    "jax": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "rex",
+     "style": "trex",
+     "scale": 2.0,
+     "at": [
+      -20,
+      -8,
+      -90
+     ],
+     "walk": [
+      [
+       0,
+       -7,
+       -8
+      ]
+     ],
+     "speed": 16
+    },
+    {
+     "id": "steg",
+     "style": "stego",
+     "scale": 2.0,
+     "at": [
+      21,
+      -8,
+      90
+     ],
+     "walk": [
+      [
+       0,
+       8,
+       -8
+      ]
+     ],
+     "speed": 16
+    }
+   ],
+   "signs": [
+    {
+     "text": "FACT 5",
+     "over": "jax",
+     "show": 0,
+     "hide": "w2",
+     "color": "#f472b6",
+     "size": 1.3
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "dinos",
+     "pos": [
+      0,
+      -8,
+      0
+     ],
+     "size": [
+      26,
+      18,
+      15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "prop:dinos",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Birds are dinosaurs.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p0",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      -3,
+      6,
+      30
+     ],
+     "show": 0,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "p1",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      3,
+      6.5,
+      -30
+     ],
+     "show": 0,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "p2",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      -1.5,
+      8,
+      10
+     ],
+     "show": 0,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "p3",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      2,
+      8.5,
+      -10
+     ],
+     "show": 0,
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "BIRDS = DINOS",
+     "over": "jax",
+     "show": 0,
+     "color": "#f472b6",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So that pigeon outside your window? It's a tiny dinosaur.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     -3,
+     2,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      3,
+      6
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pg",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      7,
+      8,
+      60
+     ],
+     "walk": [
+      [
+       0,
+       3,
+       6
+      ]
+     ],
+     "pecks": [
+      "w6",
+      "w9"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "TINY DINOSAUR",
+     "pos": [
+      3,
+      6,
+      4.5
+     ],
+     "show": "w7",
+     "color": "#f472b6",
+     "size": 0.6
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": 3,
+      "y": 6
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "You saw a dinosaur today.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     2,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      0,
+      14
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "rex",
+     "style": "trex",
+     "scale": 1.6,
+     "at": [
+      -20,
+      -4,
+      -90
+     ],
+     "walk": [
+      [
+       0,
+       -6,
+       -4
+      ]
+     ],
+     "speed": 16
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "both",
+     "pos": [
+      -2,
+      -1,
+      0
+     ],
+     "size": [
+      16,
+      14,
+      11
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "prop:both",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}

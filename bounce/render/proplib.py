@@ -152,12 +152,12 @@ def cookie(k):
 
 
 def banana(k):
-    """A curved yellow banana (~1 stud long, along y) with a brown stem and tip (dino facts: "a tooth as long as a
-    banana")."""
-    for (y, z, pitch) in ((-0.38, 0.16, -28), (-0.13, 0.05, -10), (0.13, 0.05, 10), (0.38, 0.16, 28)):
-        k.box((0.2, 0.3, 0.18), (0, y, z), "#facc15", rot=(pitch, 0, 0), bevel=0.07)
-    k.box((0.08, 0.14, 0.08), (0, 0.57, 0.27), "#6b4f1d", rot=(40, 0, 0), bevel=0.02)     # stem
-    k.box((0.07, 0.07, 0.07), (0, -0.55, 0.25), "#3f2a14", bevel=0.02)                    # tip
+    """A curved yellow banana (~1.5 studs long, along y) with a brown stem and tip (dino facts: "a tooth as long as
+    a banana"); a little big for a Roblox hand so it reads on camera."""
+    for (y, z, pitch) in ((-0.57, 0.24, -28), (-0.2, 0.08, -10), (0.2, 0.08, 10), (0.57, 0.24, 28)):
+        k.box((0.3, 0.45, 0.27), (0, y, z), "#facc15", rot=(pitch, 0, 0), bevel=0.1)
+    k.box((0.12, 0.21, 0.12), (0, 0.85, 0.4), "#6b4f1d", rot=(40, 0, 0), bevel=0.03)     # stem
+    k.box((0.1, 0.1, 0.1), (0, -0.82, 0.37), "#3f2a14", bevel=0.03)                     # tip
 
 
 def pizza_slice(k):

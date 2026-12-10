@@ -1,7 +1,7 @@
 """dino_plain: a wide open prehistoric plain on the Roblox baseplate (saved set, dino facts 2026-12-10; metadata in
 dino_plain.json).
 
-Made for giant creatures: nothing stands within 110 studs of the origin, so a camera can back off 100+ studs to
+Made for giant creatures: nothing stands within 230 studs of the origin, so a camera can back off 100+ studs to
 frame a long-neck three school buses long. Far away: big voxel pines, fern clumps, stepped brown hills and a
 cartoon volcano behind the action (-y) with a glowing top and a puff of smoke. Kid-safe, no lava on the ground.
 """
@@ -24,7 +24,7 @@ def build(rng, lk):
     rock, rock2 = mat("rock", "#9a7b5c", 0.9), mat("rock2", "#7d634a", 0.9)
     glow, smoke = emit_mat("volcano_glow", "#ff8a1f", 3.0), mat("smoke", "#d9d9de", 0.9)
     # the volcano: far behind the action, a little screen-right, so wides from +y have it on the horizon
-    vx, vy = 60.0, -330.0
+    vx, vy = 80.0, -560.0
     for k in range(7):
         f = 1.0 - k / 8.0
         B.box((vx, vy, 9.0 * k + 4.5), (150 * f, 120 * f, 9.0), rock if k % 2 else rock2)
@@ -34,13 +34,13 @@ def build(rng, lk):
     # stepped hills around the horizon
     for i in range(16):
         a = rng.uniform(0, 2 * math.pi)
-        r = rng.uniform(260, 420)
+        r = rng.uniform(480, 640)
         _hill(B, math.cos(a) * r, math.sin(a) * r, rng.uniform(60, 120), rng.uniform(20, 45),
               rock if i % 2 else rock2)
-    # big pines and ferns in a ring 115-240 studs out
-    for i in range(110):
+    # big pines and ferns in a ring 240-420 studs out
+    for i in range(160):
         a = rng.uniform(0, 2 * math.pi)
-        r = rng.uniform(115, 240)
+        r = rng.uniform(240, 420)
         x, y = math.cos(a) * r, math.sin(a) * r
         if rng.random() < 0.7:
             S.voxel_pine(B, x, y, rng.uniform(2.6, 4.6), leaf if i % 3 else leaf2, trunk, rot=rng.uniform(-0.3, 0.3))
