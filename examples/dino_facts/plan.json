@@ -199,7 +199,7 @@
    ]
   },
   {
-   "text": "Fact one. T. rex lived closer to you than to Stegosaurus.",
+   "text": "Fact one. T-rex lived closer to you than to Stegosaurus.",
    "set": "dino_plain",
    "place": {
     "jax": [
@@ -219,7 +219,7 @@
      "who": "jax",
      "do": "face",
      "face": "shock",
-     "at": "w5"
+     "at": "w4"
     },
     {
      "who": "jax",
@@ -228,7 +228,7 @@
       24,
       -10
      ],
-     "at": "w9"
+     "at": "w8"
     }
    ],
    "turkeys": [
@@ -273,7 +273,7 @@
    "sfx": [
     [
      "thud",
-     "w3",
+     "w2",
      0.4
     ]
    ],
@@ -325,7 +325,7 @@
      "az": 0
     },
     {
-     "at": "w9",
+     "at": "w8",
      "on": "prop:steg",
      "size": "wide",
      "height": "chest",
@@ -334,7 +334,7 @@
    ]
   },
   {
-   "text": "Stegosaurus was gone about eighty million years before T. rex showed up.",
+   "text": "Stegosaurus was gone about eighty million years before T-rex showed up.",
    "set": "dino_plain",
    "place": {
     "jax": [
@@ -354,7 +354,7 @@
      "who": "jax",
      "do": "face",
      "face": "scared",
-     "at": "w9"
+     "at": "w8"
     }
    ],
    "turkeys": [
@@ -408,7 +408,7 @@
    "sfx": [
     [
      "thud",
-     "w9",
+     "w8",
      0.5
     ]
    ],
@@ -460,7 +460,7 @@
      "az": 0
     },
     {
-     "at": "w9",
+     "at": "w8",
      "on": "prop:rex",
      "size": "wide",
      "height": "chest",
@@ -708,7 +708,7 @@
    ]
   },
   {
-   "text": "Fact three. A T. rex tooth was as long as a banana.",
+   "text": "Fact three. A T-rex tooth was as long as a banana.",
    "set": "dino_plain",
    "place": {
     "jax": [
@@ -728,13 +728,13 @@
      "who": "jax",
      "do": "hold",
      "item": "banana",
-     "at": "w6"
+     "at": "w5"
     },
     {
      "who": "jax",
      "do": "face",
      "face": "shock",
-     "at": "w9"
+     "at": "w8"
     }
    ],
    "turkeys": [
@@ -764,7 +764,7 @@
       -6,
       18
      ],
-     "show": "w5"
+     "show": "w4"
     }
    ],
    "life": [
@@ -802,7 +802,7 @@
      "az": 0
     },
     {
-     "at": "w8",
+     "at": "w7",
      "on": "jax",
      "size": "medium",
      "height": "chest",
