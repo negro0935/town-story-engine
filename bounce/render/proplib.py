@@ -771,12 +771,29 @@ def school_bell(k):
     k.cyl(0.08, 0.3, (0, 0.6, -0.2), "#374151", rot=(90, 0, 0))
 
 
+def car_keys(k):
+    """Mom's car keys lying in the grass: a ring, two shiny keys and a red fob (scale 1 = big enough to read)."""
+    k.torus(0.32, 0.05, (0, 0, 0.06), "#d1d5db", rough=0.15)
+    k.box((0.16, 0.75, 0.05), (0.32, -0.55, 0.05), "#fbbf24", rot=(0, 0, 20), rough=0.15, emit=0.25, bevel=0.02)
+    k.box((0.28, 0.28, 0.06), (0.47, -0.05, 0.05), "#fbbf24", rough=0.15, emit=0.25, bevel=0.03)
+    k.box((0.16, 0.7, 0.05), (-0.35, -0.5, 0.05), "#e5e7eb", rot=(0, 0, -25), rough=0.15, emit=0.2, bevel=0.02)
+    k.box((0.45, 0.7, 0.2), (-0.05, 0.55, 0.1), "#dc2626", rough=0.3, bevel=0.08)
+    k.cyl(0.09, 0.04, (-0.05, 0.62, 0.21), "#f8fafc")
+
+
+def alarm_clock(k):
+    """A digital alarm clock (on a table or nightstand); the time goes on a sign above it."""
+    k.box((1.2, 0.55, 0.7), (0, 0, 0.35), "#1f2937", bevel=0.12)
+    k.box((0.95, 0.04, 0.42), (0, 0.28, 0.38), "#ef4444", emit=1.6, bevel=0.0)
+    k.box((0.2, 0.2, 0.08), (0, 0, 0.74), "#9ca3af", bevel=0.03)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock").split()}
 
 
 def build(name, parent=None):

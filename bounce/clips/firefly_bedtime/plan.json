@@ -1,0 +1,2403 @@
+{
+ "cast": {
+  "andy": "red",
+  "mom": "mom",
+  "kai": "kai",
+  "fogg": "fogg",
+  "lily": "lily",
+  "ben": "ben"
+ },
+ "beats": [
+  {
+   "text": "In this town, stay up past bedtime, and you become a firefly.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "run",
+     "at": 0,
+     "to": [
+      6,
+      0.5
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "lily",
+     "do": "turkey",
+     "at": "w10",
+     "id": "h0"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9:00 PM",
+     "pos": [
+      0,
+      -3,
+      6.5
+     ],
+     "color": "#ef4444"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "h0",
+     "style": "firefly:hair:#f3d9a4",
+     "at": "lily",
+     "scale": 0.6,
+     "z": 2.6,
+     "hover": 0.3,
+     "show": "w10",
+     "trail": "lily",
+     "z_keys": [
+      [
+       "w10",
+       0.5
+      ],
+      [
+       "w10+0.5",
+       3.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w10",
+     0.7
+    ],
+    [
+     "boing",
+     "w10",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Kai played games one minute past nine.",
+   "set": "bedroom",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9:01",
+     "over": "kai",
+     "color": "#ef4444",
+     "show": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof!",
+   "set": "bedroom",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "k2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "k2",
+     "style": "firefly:hair:#1c1917",
+     "at": "kai",
+     "scale": 0.6,
+     "z": 1.6,
+     "hover": 0.3,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now he glows on the porch every night.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "k3",
+     "style": "firefly:hair:#1c1917",
+     "at": [
+      0,
+      1.0,
+      20
+     ],
+     "scale": 0.7,
+     "z": 2.2,
+     "hover": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mr. Fogg read the mail too late.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    }
+   ],
+   "props": [
+    {
+     "prop": "mailbag",
+     "name": "mail",
+     "pos": [
+      1.6,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "9:05",
+     "over": "fogg",
+     "color": "#ef4444",
+     "show": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "prop:mail"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof!",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "fogg",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "f5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "f5",
+     "style": "firefly:cap:#1e3a8a",
+     "at": "fogg",
+     "scale": 0.6,
+     "z": 1.6,
+     "hover": 0.3,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now he delivers letters by the glow of his tail.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "f6",
+     "style": "firefly:cap:#1e3a8a",
+     "at": [
+      -7,
+      1.0,
+      -90
+     ],
+     "scale": 0.7,
+     "z": 2.6,
+     "hover": 0.3,
+     "walk": [
+      [
+       0,
+       4,
+       1.0
+      ]
+     ],
+     "speed": 3.5
+    }
+   ],
+   "props": [
+    {
+     "prop": "mailbag",
+     "name": "letters",
+     "pos": [
+      3.2,
+      2.4,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      {
+       "x": -1.5,
+       "y": 1.0,
+       "yaw": 0
+      },
+      "prop:letters"
+     ],
+     "size": "medium",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Fireflies only turn back if someone says thank you before sunrise.",
+   "set": "baseplate",
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -2.6,
+     0.5,
+     35
+    ],
+    "ben": [
+     1.8,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "wave",
+     "at": "w6"
+    },
+    {
+     "who": "ben",
+     "do": "unturkey",
+     "at": "w8",
+     "id": "b7"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w8",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "b7",
+     "style": "firefly:hair:#a16207",
+     "at": [
+      1.8,
+      0.5,
+      -35
+     ],
+     "scale": 0.6,
+     "z": 2.4,
+     "hover": 0.3,
+     "hide": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "THANK YOU!",
+     "pos": [
+      -2.6,
+      0.5,
+      6.8
+     ],
+     "color": "#facc15",
+     "show": "w6",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      {
+       "x": 1.8,
+       "y": 0.5,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "If not, you glow forever.",
+   "set": "baseplate_night",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "g0",
+     "style": "firefly",
+     "at": [
+      -4,
+      0,
+      30
+     ],
+     "scale": 0.5,
+     "z": 2.0,
+     "hover": 0.3
+    },
+    {
+     "id": "g1",
+     "style": "firefly",
+     "at": [
+      0,
+      -2,
+      0
+     ],
+     "scale": 0.5,
+     "z": 3.4,
+     "hover": 0.3
+    },
+    {
+     "id": "g2",
+     "style": "firefly",
+     "at": [
+      4,
+      0.5,
+      -30
+     ],
+     "scale": 0.5,
+     "z": 2.4,
+     "hover": 0.3
+    },
+    {
+     "id": "g3",
+     "style": "firefly",
+     "at": [
+      -2,
+      -5,
+      10
+     ],
+     "scale": 0.5,
+     "z": 4.2,
+     "hover": 0.3
+    },
+    {
+     "id": "g4",
+     "style": "firefly",
+     "at": [
+      3,
+      -6,
+      -20
+     ],
+     "scale": 0.5,
+     "z": 1.8,
+     "hover": 0.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "pos": [
+      0,
+      -2,
+      7.0
+     ],
+     "color": "#fde047"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I hate bedtime.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0.1
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w3",
+     "pose": "arms_crossed",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom says lights out at nine.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      8
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9:00",
+     "over": "mom",
+     "color": "#ef4444",
+     "show": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every single night.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.2,
+     0.5,
+     30
+    ],
+    "mom": [
+     2.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "facepalm",
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -8,
+      0
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Tonight, Mom lost her car keys.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "KEYS?",
+     "over": "mom",
+     "color": "#facc15",
+     "show": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "keys": "the line says the keys are missing"
+   }
+  },
+  {
+   "text": "She needed them for work at sunrise.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "We searched the whole house.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -4.0,
+     -3.0,
+     -25
+    ],
+    "andy": [
+     4.0,
+     -3.0,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2.2,
+      1.5
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.2,
+      1.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "turn",
+     "at": "w4",
+     "yaw": 30
+    },
+    {
+     "who": "andy",
+     "do": "turn",
+     "at": "w4",
+     "yaw": -30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Nothing.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -2.2,
+     0.5,
+     30
+    ],
+    "andy": [
+     2.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "sad"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then the power went out.",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -2.2,
+     0.5,
+     30
+    ],
+    "andy": [
+     2.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": 0.05
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The whole town went dark.",
+   "set": "school_front",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom started to cry.",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w2",
+     "pose": "facepalm",
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The clock said eight fifty nine.",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "alarm_clock",
+     "name": "clock",
+     "pos": [
+      1.5,
+      -4.2,
+      3.05
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "8:59",
+     "pos": [
+      1.5,
+      -4.2,
+      4.9
+     ],
+     "color": "#ef4444",
+     "size": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:clock",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I looked at the clock.",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.0,
+     -1.0,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "alarm_clock",
+     "name": "clock",
+     "pos": [
+      1.5,
+      -4.2,
+      3.05
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": "w2",
+     "turn": -25
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:clock"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then at Mom.",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     2.2,
+     0.5,
+     -30
+    ],
+    "mom": [
+     -2.2,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "And I stayed up on purpose.",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hips",
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9:00",
+     "over": "andy",
+     "color": "#ef4444",
+     "show": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof!",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "a23"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a23",
+     "style": "firefly:beanie:#dc2626",
+     "at": "andy",
+     "scale": 0.6,
+     "z": 1.6,
+     "hover": 0.3,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I was a firefly.",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a24",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      0,
+      1.5,
+      15
+     ],
+     "scale": 0.9,
+     "z": 2.0,
+     "hover": 0.35
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": 2.8,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I glowed brighter than the moon.",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a25",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      0,
+      1.5,
+      -15
+     ],
+     "scale": 0.8,
+     "z": 2.2,
+     "hover": 0.3,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "w2",
+       1.4
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w2",
+     [
+      0,
+      0.5,
+      3.5
+     ],
+     6
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I zoomed under the table.",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a26",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      -8,
+      -1.0,
+      -90
+     ],
+     "scale": 0.5,
+     "z": 2.2,
+     "hover": 0.3,
+     "walk": [
+      [
+       0,
+       -1.0,
+       -5.0
+      ]
+     ],
+     "speed": 7,
+     "z_keys": [
+      [
+       0,
+       2.2
+      ],
+      [
+       "w3",
+       1.1
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -2,
+      "y": -3.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 1.6,
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "No keys.",
+   "set": "dining_room",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a27",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      0,
+      -5.5,
+      0
+     ],
+     "scale": 0.5,
+     "z": 1.0,
+     "hover": 0.15
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -5.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 1.2,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "keys": "the line says the keys are missing"
+   }
+  },
+  {
+   "text": "I zoomed under my bed.",
+   "set": "bedroom",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a28",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      0,
+      2.0,
+      90
+     ],
+     "scale": 0.45,
+     "z": 2.2,
+     "hover": 0.3,
+     "walk": [
+      [
+       0,
+       -6.0,
+       -2.0
+      ]
+     ],
+     "speed": 7,
+     "z_keys": [
+      [
+       0,
+       2.2
+      ],
+      [
+       "w3",
+       0.6
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -4,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 1.6,
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "No keys.",
+   "set": "bedroom",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a29",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      -5.2,
+      2.0,
+      0
+     ],
+     "scale": 0.45,
+     "z": 0.6,
+     "hover": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -5.2,
+      "y": 2.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 1.0,
+     "az": 20
+    }
+   ],
+   "not_shown": {
+    "keys": "the line says the keys are missing"
+   }
+  },
+  {
+   "text": "Then I flew out to the driveway.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a30",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      -9,
+      0.5,
+      -90
+     ],
+     "scale": 0.6,
+     "z": 3.0,
+     "hover": 0.3,
+     "walk": [
+      [
+       0,
+       4,
+       0.5
+      ]
+     ],
+     "speed": 7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -2,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 2.6,
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "Something sparkled in the grass.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "car_keys",
+     "name": "keys",
+     "pos": [
+      0.6,
+      1.5,
+      0.0
+     ],
+     "yaw": 25
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.2,
+     [
+      0.6,
+      1.5,
+      0.4
+     ],
+     4
+    ],
+    [
+     "sparkle",
+     "w2",
+     [
+      0.6,
+      1.5,
+      0.4
+     ],
+     5
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:keys",
+     "size": "close",
+     "height": 1.2,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom's car keys!",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "car_keys",
+     "name": "keys",
+     "pos": [
+      0.6,
+      1.5,
+      0.0
+     ],
+     "yaw": 25
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a32",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      -0.6,
+      1.0,
+      30
+     ],
+     "scale": 0.6,
+     "z": 2.2,
+     "hover": 0.3
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     [
+      0.6,
+      1.5,
+      0.4
+     ],
+     5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:keys",
+      {
+       "x": -0.6,
+       "y": 1.0,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": 1.8,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I lit up the whole yard.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a33",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 0.6,
+     "z": 4.0,
+     "hover": 0.3,
+     "scale_keys": [
+      [
+       0,
+       1.0
+      ],
+      [
+       "w2",
+       1.6
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w2",
+     [
+      0,
+      0.5,
+      5.0
+     ],
+     8
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom ran outside and grabbed them.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "car_keys",
+     "name": "keys",
+     "pos": [
+      0.6,
+      1.5,
+      0.0
+     ],
+     "yaw": 25,
+     "hide": "w4"
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -0.6,
+      1.0
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": "w4",
+     "item": "car_keys"
+    },
+    {
+     "who": "mom",
+     "do": "turn",
+     "at": "w4-0.15",
+     "yaw": 15
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a34",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      2.2,
+      0.5,
+      -30
+     ],
+     "scale": 0.6,
+     "z": 3.0,
+     "hover": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mom",
+      {
+       "x": 2.2,
+       "y": 0.5,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then she looked right at me.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -1.4,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "car_keys"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w2",
+     "nod": -15
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a35",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      2.0,
+      0.5,
+      -40
+     ],
+     "scale": 0.6,
+     "z": 3.6,
+     "hover": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      {
+       "x": 2.0,
+       "y": 0.5,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Thank you, little bug.\"",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -1.4,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "car_keys"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a36",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      2.0,
+      0.5,
+      -40
+     ],
+     "scale": 0.6,
+     "z": 3.6,
+     "hover": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Poof!",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     1.8,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "unturkey",
+     "at": 0.05,
+     "id": "a37"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a37",
+     "style": "firefly:beanie:#dc2626",
+     "at": [
+      1.8,
+      0.5,
+      -30
+     ],
+     "scale": 0.6,
+     "z": 1.5,
+     "hover": 0.3,
+     "hide": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I was back.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom hugged me so long, she missed her own bedtime.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -1.6,
+     0.5,
+     60
+    ],
+    "andy": [
+     1.6,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hug",
+     "at": 0.05,
+     "to": "andy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9:01",
+     "pos": [
+      0,
+      0.5,
+      6.4
+     ],
+     "color": "#ef4444",
+     "show": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "driveway",
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "m40"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m40",
+     "style": "firefly:hair:#6b3f1f",
+     "at": "mom",
+     "scale": 0.6,
+     "z": 1.6,
+     "hover": 0.3,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now Mom is my night-light.",
+   "set": "bedroom",
+   "look": "room_dark",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -8.6,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "night-lights",
+     "pos": [
+      -4.6,
+      3.6,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m41",
+     "style": "firefly:hair:#6b3f1f",
+     "at": [
+      -5.0,
+      -2.0,
+      120
+     ],
+     "scale": 0.55,
+     "z": 4.2,
+     "hover": 0.25
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 7.0,
+     "az": 35
+    }
+   ]
+  }
+ ]
+}

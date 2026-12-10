@@ -3,7 +3,7 @@
 Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size the same way turkeys do):
   beetle      a kid turned into a beetle: green shell, big cartoon eyes      ("beetle:#ef4444" adds a cap in that colour)
   ladybug     red shell with black dots                                       ("ladybug:sash" adds the mayor's sash)
-  firefly     dark body, glowing yellow tail, flapping wings (fly it with "z")
+  firefly     dark body, glowing yellow tail, flapping wings (fly it with "z"); "firefly:beanie|cap|hair:#hex" adds a hat
   cootie      the small cootie bug that spreads it (green, big eyes); scale 0.3-0.5 for swarms
   queen       the Cootie Queen: crowned, angry face, purple-spotted, big wings; use scale 3.5-4.5
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
@@ -86,11 +86,28 @@ def ladybug(k, sash=False):
         k.box((0.35, 0.12, 2.6), (0, 0.5, 1.75), "#facc15", rot=(55, 0, 90), bevel=0.04)
 
 
-def firefly(k):
+def firefly(k, hat=None, color=None):
+    """hat: None (red head shield), "beanie" (a cap in `color` with two bear ears), "cap" (peaked cap in `color`),
+    "hair" (a mop of hair in `color` hanging down the sides)."""
     k.box((1.3, 1.4, 1.1), (0, 0.4, 1.5), "#3f2a1d", bevel=0.3)                             # thorax
     k.box((1.15, 1.8, 1.0), (0, -1.1, 1.35), "#fde047", emit=3.0, bevel=0.35)               # glowing tail
     k.box((1.1, 1.0, 1.0), (0, 1.5, 1.6), "#1f2937", bevel=0.3)                             # head
-    k.box((1.25, 0.5, 0.25), (0, 1.3, 2.15), "#ef4444", bevel=0.08)                         # red head shield
+    c = color or "#dc2626"
+    if hat == "beanie":
+        k.box((1.3, 1.15, 0.55), (0, 1.45, 2.2), c, bevel=0.2)
+        for sx in (-1, 1):
+            k.sphere(0.24, (sx * 0.45, 1.35, 2.55), c, scale=(1, 0.6, 1))
+            k.sphere(0.13, (sx * 0.45, 1.48, 2.55), "#fca5a5", scale=(1, 0.4, 1))
+    elif hat == "cap":
+        k.box((1.25, 1.1, 0.45), (0, 1.45, 2.2), c, bevel=0.15)
+        k.box((1.15, 0.7, 0.1), (0, 2.1, 2.02), "#111827", bevel=0.03)
+        k.box((0.35, 0.06, 0.25), (0, 2.02, 2.25), "#facc15", bevel=0.02)
+    elif hat == "hair":
+        k.box((1.35, 1.2, 0.45), (0, 1.4, 2.2), c, bevel=0.2)
+        for sx in (-1, 1):
+            k.box((0.3, 0.9, 1.0), (sx * 0.65, 1.25, 1.75), c, bevel=0.12)
+    else:
+        k.box((1.25, 0.5, 0.25), (0, 1.3, 2.15), "#ef4444", bevel=0.08)                     # red head shield
     _eyes(k, 0.32, 2.0, 1.65, r=0.26)
     _antennae(k, 0.25, 1.6, 2.0, "#111111", "#111111", length=1.0)
     _legs(k, "#111111", half_w=0.6, ys=(0.7, 0.2, -0.3), z=0.85, thick=0.16, reach=0.6)
@@ -278,8 +295,10 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         beetle(k, cap=arg or None)
     elif style == "ladybug":
         ladybug(k, sash=(arg == "sash"))
-    elif style == "firefly":
-        firefly(k)
+    elif style == "firefly":                       # "firefly", "firefly:beanie:#dc2626", "firefly:cap:#1e3a8a", "firefly:hair:#6b3f1f"
+        opts = arg.split(":") if arg else []
+        firefly(k, hat=next((o for o in opts if o in ("beanie", "cap", "hair")), None),
+                color=next((o for o in opts if o.startswith("#")), None))
     elif style == "cootie":
         cootie(k)
     elif style == "queen":

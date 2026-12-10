@@ -58,6 +58,8 @@ PROPS = {
     "pudding_cups": dict(size=(2.2, 2.0, 0.75)),
     "homework_stack": dict(size=(1.8, 2.1, 5.3)),
     "school_bell":  dict(size=(1.8, 1.0, 1.8)),
+    "car_keys":     dict(size=(1.2, 1.6, 0.3), hand=True),
+    "alarm_clock":  dict(size=(1.2, 0.6, 0.8)),
     # cooties (2026-11-19)
     "marker":       dict(size=(0.5, 0.5, 2.7), hand=True),
     "pool_noodle":  dict(size=(0.64, 5.0, 0.64), hand=True, grip=(0.0, 0.0, -1.7)),

@@ -1139,6 +1139,25 @@
    "need": [
     "set:classroom"
    ]
+  },
+  {
+   "words": [
+    "keys",
+    "key"
+   ],
+   "need": [
+    "prop:keys",
+    "held:car_keys"
+   ]
+  },
+  {
+   "words": [
+    "clock",
+    "clocks"
+   ],
+   "need": [
+    "prop:clock"
+   ]
   }
  ]
 }

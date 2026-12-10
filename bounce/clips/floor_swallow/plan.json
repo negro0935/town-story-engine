@@ -1,0 +1,2159 @@
+{
+ "cast": {
+  "andy": "red",
+  "mom": "mom",
+  "kai": "kai",
+  "fogg": "fogg",
+  "lily": "lily",
+  "ben": "ben",
+  "jax": "jax"
+ },
+ "beats": [
+  {
+   "text": "In this town, say \"it wasn't me,\" and the floor swallows you.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.0,
+      0.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w4",
+     "yaw": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w8",
+     "to": 2.6,
+     "slam": true,
+     "dur": 0.4
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w9",
+     "pose": "both_arms_up",
+     "face": "terror"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plates_broken",
+     "name": "broken",
+     "pos": [
+      1.5,
+      1.6,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.7
+    ],
+    [
+     "boing",
+     "w8",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "text": "Ben's cookie jar was empty.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     -1.2,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "pos": [
+      1.6,
+      -4.4,
+      3.05
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "prop:cookie jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He said, \"It wasn't me.\"",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Gulp!",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "sink",
+     "at": 0.05,
+     "to": 1.2,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Down to his knees.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": 2.0,
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "Lily broke a plate.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plates_broken",
+     "name": "plate",
+     "pos": [
+      1.4,
+      1.8,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "plate",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "prop:plate"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"It wasn't me.\"",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plates_broken",
+     "name": "plates",
+     "pos": [
+      1.4,
+      1.8,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Gulp!",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "sink",
+     "at": 0.05,
+     "to": 4.1,
+     "slam": true,
+     "dur": 0.35
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0.05,
+     "face": "terror"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": 1.6,
+     "az": 0,
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "text": "Now only her head sticks out.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "at": "w3",
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mister Fogg lost a letter.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_head",
+     "face": "worried"
+    }
+   ],
+   "props": [
+    {
+     "prop": "map_paper",
+     "name": "letter",
+     "pos": [
+      1.6,
+      2.0,
+      0.05
+     ],
+     "yaw": 30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "prop:letter"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Nobody has seen him since.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0,
+     7.0
+    ]
+   },
+   "props": [
+    {
+     "prop": "mailbag",
+     "name": "mailbag",
+     "pos": [
+      2.2,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "wide",
+     "height": 5.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But there's one way out.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 WAY OUT",
+     "pos": [
+      0,
+      0.5,
+      5.6
+     ],
+     "color": "#22c55e",
+     "show": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Tell the truth, and the floor spits you back up.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "ben",
+     "do": "pop",
+     "at": "w6"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TRUTH",
+     "pos": [
+      0,
+      0.5,
+      6.2
+     ],
+     "color": "#facc15",
+     "show": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "pose_at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I never tell the truth.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0.1
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hips",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Today I was playing soccer in my bedroom.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -3,
+     1.0,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0.8,
+      1.2
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "turkeys": [],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "soccer",
+     "pos": [
+      1.8,
+      1.4,
+      0
+     ]
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      3.2,
+      -1.5,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:soccer"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Mom's favorite lamp crashed to the floor.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      2.2,
+      0.5,
+      0
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "soccer",
+     "pos": [
+      -0.4,
+      1.6,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "plate",
+     "w3",
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w3",
+     [
+      2.2,
+      0.5,
+      0.6
+     ],
+     4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:lamp",
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom ran in.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -8,
+     2.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.6,
+      1.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "\"Who did this?\"",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -1.6,
+     1.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      2.2,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      2.2,
+      0.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"It wasn't me.\"",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Gulp!",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "sink",
+     "at": 0.05,
+     "to": 1.2,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Down to my knees.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 2.0,
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "Mom looked at the lamp.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -1.4,
+     1.5,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      2.2,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "turn",
+     "at": "w2",
+     "yaw": -50
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then at me.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -2.4,
+     1.5,
+     40
+    ],
+    "andy": [
+     2.0,
+     0.5,
+     -40,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Andy?\"",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"It wasn't me!\"",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 2.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Gulp!",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "sink",
+     "at": 0.05,
+     "to": 2.6,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.05,
+     "face": "terror"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 2.0,
+     "az": 0,
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "text": "Down to my belly.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     2.6
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 1.4,
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "Then Jax walked past the house.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     -8,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2,
+      1.0
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "\"It was Jax!\"",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     2.6
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      8,
+      6
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 1.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Gulp!",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     2.6
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "sink",
+     "at": 0.05,
+     "to": 4.1,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.05,
+     "face": "terror"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 1.4,
+     "az": 0,
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "text": "Down to my neck.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom grabbed my hands and pulled.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     3.4,
+     1.2,
+     50
+    ],
+    "andy": [
+     -0.8,
+     0.5,
+     -40,
+     3.0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "pain",
+     "keep": true
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "hands": "Mom pulls him up by the hands (pose)"
+   }
+  },
+  {
+   "text": "I didn't move.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The floor started to rumble.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "sfx": [
+    [
+     "rumble",
+     0.05,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     "w1",
+     [
+      0,
+      0.5,
+      0.1
+     ],
+     10
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 1.2,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "One more lie, and I'd be gone forever.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 MORE LIE",
+     "pos": [
+      0,
+      0.5,
+      2.6
+     ],
+     "color": "#ef4444",
+     "show": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 1.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom whispered, \"Just tell me the truth.\"",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I closed my eyes.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w1",
+     "face": "sleep"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"It was me.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "ground",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "I broke your lamp.\"",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     4.1
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      2.6,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": 1.2,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Pop!",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0,
+     4.1
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pop",
+     "at": 0.05
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.05,
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "wide",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The floor spat me out like a cork.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "jump",
+     "at": 0.05,
+     "height": 3.0
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom hugged me tight.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -1.6,
+     0.5,
+     60
+    ],
+    "andy": [
+     1.6,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hug",
+     "at": 0.05,
+     "to": "andy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then I saw the empty cookie jar.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.2,
+     -1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "pos": [
+      1.6,
+      -4.4,
+      3.05
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:cookie jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Mom, who ate my cookies?\"",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.2,
+     0.5,
+     35
+    ],
+    "mom": [
+     2.2,
+     0.5,
+     -35
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "pos": [
+      1.6,
+      -4.4,
+      3.05
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "andy",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      2.2,
+      0.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "ate": "Andy asks who ate them; the cookies are already gone"
+   }
+  },
+  {
+   "text": "\"It wasn't me.\"",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Gulp.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "sink",
+     "at": 0.1,
+     "to": 1.2,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0.1,
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.1,
+     0.7
+    ],
+    [
+     "boing",
+     0.1,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "move": "hold"
+    }
+   ]
+  }
+ ],
+ "belly": false
+}

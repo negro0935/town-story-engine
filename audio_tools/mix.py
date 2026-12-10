@@ -26,6 +26,7 @@ SFX = {
     'burp': lambda: burp(0.55, 95),
     'burp_small': lambda: burp(0.25, 150) * 0.6,
     'burp_big': lambda: burp(1.3, 70),
+    'rumble': lambda: (smooth(noise(1.4), 90) * 6 + 0.5 * np.sin(2 * np.pi * 38 * t_(1.4))) * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t_(1.4))) * np.sin(np.pi * t_(1.4) / 1.4) ** 0.5,  # the ground shaking
     'whoosh': lambda: smooth(noise(0.34), 60) * np.sin(np.pi * t_(0.34) / 0.34) ** 2 * 5.0,                       # big camera moves, entrances
     'pop': lambda: np.sin(2 * np.pi * (520 * t_(0.09) + 2600 * t_(0.09) ** 2)) * env(0.09, 0.002),                # things appearing, face snaps
     'sparkle': lambda: sum(np.pad(tone(f, 0.5, 0.002, (1, 0.2)), (int(i * 0.045 * SR), int((4 - i) * 0.045 * SR))) for i, f in enumerate([1568, 1976, 2349, 3136, 3951])) * 0.5,  # the rule firing

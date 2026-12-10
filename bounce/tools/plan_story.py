@@ -21,6 +21,7 @@ plan.json
      "life": [4, 2],            extras: walkers, idle groups (default from the set; [0, 0] = nobody)
      "bus": "w2",               a school bus passes behind (school_front)
      "sfx": [["sparkle", "w5", 0.5]],
+     "fx": [["sparkle", "w5", [0, 0, 1], 5]],                                  visible sparkles at a spot
      "look": "hall_night"}      optional look override
   ]
 }
@@ -905,6 +906,8 @@ def build_beat(plan, i):
         bus_pass(S, at(b["bus"]), direction=b.get("bus_dir", 1))
     for name, tt, g in b.get("sfx", []):
         S.effect(at(tt), "sfx", name=name, gain=g)
+    for fx in b.get("fx", []):                     # "fx": [["sparkle", "w3", [x, y, z], n]] visible sparkles on a spot
+        S.effect(at(fx[1]), fx[0], pos=tuple(fx[2]), n=(fx[3] if len(fx) > 3 else 5), area=1.2)
     # shots
     group = list(actors.values())
     if b.get("shots"):
@@ -927,6 +930,9 @@ def build_beat(plan, i):
                             if pn in ((pr.get("name") or "").lower(), (pr.get("prop") or "").lower()):
                                 return dict(pos=pr["pos"], size=pr["size"], yaw=pr.get("yaw", 0))
                         raise ValueError("beat %d: shot on unknown prop %r" % (i, n))
+                    if isinstance(n, dict):               # a spot in a group shot (a flying creature): frame it as a box
+                        return dict(pos=(n["x"], n["y"], n.get("z", 0.0)), size=n.get("size", (2.0, 2.0, 3.5)),
+                                    yaw=n.get("yaw", 0))
                     return actors[n]
                 subj = [_res(n) for n in on] if isinstance(on, list) else (_res(on) if on else group)
             t = at(sh.get("at", 0.0))
