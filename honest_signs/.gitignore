@@ -1,0 +1,7 @@
+# temporary render files (rebuilt by blocky.py)
+.cache/
+chunks/
+stills/
+plan.json
+render_info.json
+voice.wav
