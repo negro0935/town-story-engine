@@ -1126,18 +1126,18 @@
      "text": "8:59",
      "pos": [
       1.5,
-      -4.2,
-      4.9
+      -4.4,
+      4.3
      ],
      "color": "#ef4444",
-     "size": 0.8
+     "size": 0.45
     }
    ],
    "shots": [
     {
      "at": 0,
      "on": "prop:clock",
-     "size": "close",
+     "size": "wide",
      "height": "chest",
      "az": 0
     }
