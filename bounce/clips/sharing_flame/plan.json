@@ -2390,7 +2390,7 @@
     ]
    },
    "flames": {
-    "grandma": 0.16
+    "grandma": 0.24
    },
    "snow": {
     "pos": [
@@ -2438,7 +2438,7 @@
     {
      "at": 0,
      "on": "grandma",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 0
     }
@@ -2460,7 +2460,7 @@
     ]
    },
    "flames": {
-    "grandma": 0.16
+    "grandma": 0.24
    },
    "props": [
     {
@@ -2510,7 +2510,7 @@
     {
      "at": 0,
      "on": "grandma",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 0
     }
@@ -2532,7 +2532,7 @@
     ]
    },
    "flames": {
-    "grandma": 0.16
+    "grandma": 0.24
    },
    "snow": {
     "pos": [
@@ -2559,7 +2559,7 @@
      "who": "grandma",
      "do": "flame",
      "at": 0.0,
-     "to": 0.09,
+     "to": 0.14,
      "dur": 0.15
     },
     {
@@ -2592,7 +2592,7 @@
     {
      "at": 0,
      "on": "grandma",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 10
     }
@@ -2614,7 +2614,7 @@
     ]
    },
    "flames": {
-    "grandma": 0.09
+    "grandma": 0.14
    },
    "snow": {
     "pos": [
@@ -2648,7 +2648,7 @@
     {
      "at": 0,
      "on": "grandma",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 0
     }
@@ -2675,7 +2675,7 @@
     ]
    },
    "flames": {
-    "grandma": 0.09,
+    "grandma": 0.14,
     "andy": 2.0
    },
    "snow": {
@@ -2760,7 +2760,7 @@
     ]
    },
    "flames": {
-    "grandma": 0.09,
+    "grandma": 0.14,
     "andy": 2.0
    },
    "snow": {
@@ -3119,7 +3119,7 @@
     ]
    },
    "flames": {
-    "grandma": 0.09,
+    "grandma": 0.14,
     "andy": 2.0
    },
    "snow": {
@@ -3226,7 +3226,7 @@
    ],
    "look": "night_soft",
    "flames": {
-    "grandma": 0.09,
+    "grandma": 0.14,
     "andy": 2.0
    },
    "do": [
@@ -3426,7 +3426,7 @@
    ],
    "look": "night_soft",
    "flames": {
-    "grandma": 0.09,
+    "grandma": 0.14,
     "andy": 2.0
    },
    "do": [
