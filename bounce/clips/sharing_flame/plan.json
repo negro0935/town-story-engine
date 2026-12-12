@@ -2026,12 +2026,12 @@
    "place": {
     "andy": [
      2.5,
-     4.0,
+     -8.0,
      0
     ],
     "grandma": [
      -2.5,
-     4.0,
+     -8.0,
      0
     ]
    },
@@ -2071,12 +2071,8 @@
      "color": "#22c55e",
      "show": "w3",
      "z": 8.6,
-     "pos": [
-      0,
-      -20,
-      20
-     ],
-     "size": 0.8
+     "over": "andy",
+     "size": 0.6
     }
    ],
    "shots": [
@@ -2084,8 +2080,7 @@
      "at": 0,
      "on": [
       "andy",
-      "grandma",
-      "prop:lights"
+      "grandma"
      ],
      "size": "wide",
      "height": "ground",
@@ -2104,7 +2099,7 @@
    "place": {
     "grandma": [
      0,
-     3.0,
+     -8.0,
      0
     ]
    },
