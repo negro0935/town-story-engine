@@ -1464,7 +1464,7 @@ def build_effects(data):
         elif kind == "rain":
             _rain(e, f0, fps, rng)
         elif kind == "snow":
-            _snow(e, f0, fps, rng)
+            _snow(e, f0, fps, rng, [fr["cam"]["pos"] for fr in data.get("frames", [])[::6]])
         elif kind == "orbs":
             _orbs(e, f0, fps, rng, spark)
 
@@ -1576,7 +1576,7 @@ def _rain_mesh(item, col):
     return me
 
 
-def _snow(e, f0, fps, rng):
+def _snow(e, f0, fps, rng, cams=()):
     """Snowflakes drift down over a disc and settle: {"pos": (x, y, z_floor), "area", "n", "dur" (landings spread
     over it), "fall" (seconds in the air), "height", "size", "until" (they lie there until then; default 30 s),
     "land_z" (a height to land at instead of the floor, e.g. a flame)}."""
@@ -1601,6 +1601,8 @@ def _snow(e, f0, fps, rng):
         a, r = rng.uniform(0, 2 * math.pi), area * math.sqrt(rng.uniform(0.0, 1.0))
         x, y = cx + r * math.cos(a), cy + r * math.sin(a)
         sz = size * rng.uniform(0.7, 1.3)
+        if i and any((x - c[0]) ** 2 + (y - c[1]) ** 2 < 25.0 for c in cams):
+            continue                          # never right in front of the lens (a flake there is a white blob)
         rest_z = (e["land_z"] if "land_z" in e and i == 0 else cz) + 0.5 * sz
         if "land_z" in e and i == 0:
             x, y = cx, cy
