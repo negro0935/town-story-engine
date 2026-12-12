@@ -625,6 +625,7 @@ class Scene:
         self.duration = duration
         self.set = set_name
         self.look = None     # optional look preset override for the renderer ("day" | "night" | "interior")
+        self.flames = None   # head flames (flame video): default size for everyone (None = no flames)
         self.actors = []
         self.cam = Camera()
         self.cuts = []       # (t, Camera) camera switches: from t on use that camera
@@ -701,9 +702,29 @@ class Scene:
                         else:
                             break
                     fr["actors"][a.name]["bug"] = round(g, 4)
+                if getattr(a, "flame_keys", None):                    # head flame size (plan_story flame/flicker)
+                    g = 0.0
+                    for (t0, val, dur) in sorted(a.flame_keys, key=lambda k: k[0]):
+                        if t >= t0 + dur:
+                            g = val
+                        elif t > t0:
+                            u = (t - t0) / dur
+                            g = g + (val - g) * (1 - (1 - u) ** 2)
+                            break
+                        else:
+                            break
+                    fr["actors"][a.name]["flame"] = round(g, 4)
+                if getattr(a, "hat_keys", None):                      # 0 = hat off (hidden), 1 = on
+                    h = 1
+                    for (t0, val) in sorted(a.hat_keys):
+                        if t >= t0:
+                            h = val
+                    fr["actors"][a.name]["hat"] = h
             frames.append(fr)
         _hide_blocking_extras(self, frames)
         extra = {"look": self.look} if self.look else {}
+        if self.flames is not None:
+            extra["flames"] = self.flames
         return dict(name=self.name, fps=fps, set=self.set, frames=frames, **extra, joint_order=JOINT_ORDER,
                     actors={a.name: a.avatar for a in self.actors},
                     captions=self.captions, effects=self.effects, props=self.props, events=self.events(),

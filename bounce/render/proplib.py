@@ -788,12 +788,74 @@ def alarm_clock(k):
     k.box((0.2, 0.2, 0.08), (0, 0, 0.74), "#9ca3af", bevel=0.03)
 
 
+def umbrella(k):
+    """Open umbrella held up by its handle (flame video): long pole so the canopy clears a head flame."""
+    k.cyl(0.06, 5.2, (0, 0, 2.6), "#374151", sides=8, bevel=0.0)                      # pole
+    k.torus(0.18, 0.06, (0.18, 0, 0.0), "#7c2d12", rot=(90, 0, 0), seg=16, ring=6)     # J handle
+    cols = ("#dc2626", "#f8fafc")
+    for i in range(8):                                                                  # 8 striped panels
+        a = 2 * math.pi * i / 8
+        k.box((1.55, 0.06, 0.62), (1.05 * math.cos(a + 0.39), 1.05 * math.sin(a + 0.39), 4.95),
+              cols[i % 2], rot=(0, 18, math.degrees(a + 0.39)), bevel=0.0)
+    k.cyl(2.0, 0.9, (0, 0, 5.0), "#dc2626", r2=0.15, sides=16, bevel=0.0)               # canopy dome
+    k.sphere(0.12, (0, 0, 5.5), "#374151")
+
+
+def gingerbread(k):
+    """A burnt gingerbread man, held up (flame video)."""
+    burnt, icing = "#5a2e12", "#f8fafc"
+    k.cyl(0.32, 0.14, (0, 0, 1.0), burnt, rot=(90, 0, 0), sides=18)                    # head
+    k.box((0.6, 0.14, 0.62), (0, 0, 0.5), burnt, bevel=0.12)                           # body
+    for sx in (-1, 1):
+        k.box((0.4, 0.14, 0.2), (sx * 0.45, 0, 0.66), burnt, rot=(0, sx * -20, 0), bevel=0.08)   # arms
+        k.box((0.22, 0.14, 0.45), (sx * 0.17, 0, 0.12), burnt, rot=(0, sx * -12, 0), bevel=0.08)  # legs
+        k.sphere(0.05, (sx * 0.11, 0.08, 1.05), icing)                                  # eyes
+    k.box((0.3, 0.03, 0.05), (0, 0.08, 0.9), icing, bevel=0.0)                         # smile
+    for z in (0.65, 0.45):
+        k.sphere(0.05, (0, 0.08, z), "#ef4444")                                         # buttons
+    k.box((0.25, 0.16, 0.2), (0.22, 0.0, 1.12), "#1c0f08", bevel=0.05)                 # extra-burnt corner
+
+
+def tv_news(k):
+    """A TV on a stand showing the news: anchor desk + a snowflake + a red ticker (flame video)."""
+    k.box((3.4, 1.4, 1.2), (0, 0, 0.6), "#8b5a2b", rough=0.7)
+    k.box((3.4, 0.25, 2.1), (0, -0.2, 2.3), "#111318", rough=0.3, bevel=0.06)
+    k.box((3.1, 0.05, 1.8), (0, -0.06, 2.3), "#1e3a8a", emit=1.2, bevel=0.0)          # blue news screen
+    k.box((3.1, 0.06, 0.35), (0, -0.04, 1.55), "#dc2626", emit=1.6, bevel=0.0)        # red ticker
+    k.box((1.6, 0.07, 0.12), (-0.5, -0.03, 1.55), "#ffffff", emit=1.6, bevel=0.0)
+    k.box((1.3, 0.06, 0.35), (-0.6, -0.04, 1.95), "#e5e7eb", emit=1.0, bevel=0.0)     # anchor desk
+    k.sphere(0.22, (-0.6, -0.03, 2.45), "#f5c89a", scale=(1, 0.3, 1), emit=0.8)        # anchor head
+    for i in range(3):                                                                  # snowflake
+        k.box((0.9, 0.06, 0.08), (0.8, -0.03, 2.4), "#ffffff", rot=(0, i * 60, 0), emit=2.5, bevel=0.0)
+
+
+def xmas_lights(k):
+    """Two thousand Christmas lights on the driveway house (place at [0, -26, 0]): the garage gable edges, the eave,
+    the wing's front eave, glowing bulbs in four colours."""
+    cols = ("#ef4444", "#22c55e", "#facc15", "#3b82f6")
+    rise = 10.5 * math.tan(math.radians(32))
+    pts = []
+    for side in (-1, 1):                                                                # gable edges
+        n = 22
+        for i in range(n + 1):
+            u = i / n
+            pts.append((side * 10.7 * (1 - u), 0.5, 11.15 + rise * u))
+    for i in range(23):                                                                 # garage eave
+        pts.append((-10.6 + 21.2 * i / 22, 0.55, 10.9))
+    for i in range(30):                                                                 # wing eave
+        pts.append((10.8 + 29.5 * i / 29, -2.4, 9.9))
+    wire = "#14532d"
+    for j, (x, y, z) in enumerate(pts):
+        k.sphere(0.2, (x, y, z - 0.18), cols[j % 4], scale=(1, 1, 1.35), emit=6.0)
+        k.box((0.12, 0.12, 0.12), (x, y, z), wire, bevel=0.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights").split()}
 
 
 def build(name, parent=None):

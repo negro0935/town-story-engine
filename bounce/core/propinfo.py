@@ -57,6 +57,11 @@ PROPS = {
     "pudding":      dict(size=(0.8, 0.8, 1.1), hand=True),
     "pudding_cups": dict(size=(2.2, 2.0, 0.75)),
     "homework_stack": dict(size=(1.8, 2.1, 5.3)),
+    # flame video (2026-12-12)
+    "umbrella":     dict(size=(4.0, 4.0, 5.6), hand=True, grip=(0.0, -0.4, -1.7)),
+    "gingerbread":  dict(size=(1.3, 0.15, 1.35), hand=True),
+    "tv_news":      dict(size=(3.4, 1.6, 3.4)),
+    "xmas_lights":  dict(size=(41.0, 4.0, 18.0)),
     "school_bell":  dict(size=(1.8, 1.0, 1.8)),
     "car_keys":     dict(size=(1.2, 1.6, 0.3), hand=True),
     "alarm_clock":  dict(size=(1.2, 0.6, 0.8)),

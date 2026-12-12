@@ -15,6 +15,9 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
               "pigeon_kid:bow:#f472b6" a bow, ":beanie:#dc2626" a beanie, ":cap:#1e3a8a" a cap (they combine)
   cat         a sneaky orange tabby with pointy ears, stripes and a tall tail (scale 0.8); "cat:crouch" = low, ready
               to pounce; "cat:#hex" sets the coat
+  snowman     a kid-sized snowman (flame video): coal eyes, carrot nose, stick arms. "snowman:scarf:#dc2626" adds a
+              scarf, ":drip" makes it melt (drips + puddle, slumped), ":hat" a top hat (they combine)
+  roof_snow   a snow blanket for the driveway garage roof (place at [0, -26, 0], yaw 0); hide it to "melt" it
   pixel       a kid turned into a glitchy low-res video-game sprite of big cubes (cheat video).
               "pixel:#shirt:#pants:#skin[:#hair]" sets the colours (default red shirt, dark jeans). Scale 1 is kid-sized
 
@@ -25,7 +28,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel", "pigeon_kid", "cat")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel", "pigeon_kid", "cat", "snowman", "roof_snow")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -360,6 +363,54 @@ def cat(k, coat="#f59e0b", crouch=False):
     k.box((0.26, 0.26, 0.35), (0, -1.6, 3.15 + lift), st, rot=(-15, 0, 0), bevel=0.1)
 
 
+def snowman(k, scarf=None, drip=False, hat=False):
+    """Three snowballs, faces +y, ~4.6 studs tall."""
+    snow, coal = "#f4f8ff", "#1f2328"
+    sq = 0.88 if drip else 1.0
+    z1, z2, z3 = 1.05 * sq, 2.65 * sq, 3.9 * sq
+    k.sphere(1.15, (0, 0, z1), snow, scale=(1, 1, 0.92 * sq), rough=0.85)
+    k.sphere(0.85, (0, 0, z2), snow, scale=(1, 1, 0.95 * sq), rough=0.85)
+    k.sphere(0.62, (0, 0, z3), snow, scale=(1, 1, sq), rough=0.85)
+    for sx in (-1, 1):
+        k.sphere(0.09, (sx * 0.22, 0.55, z3 + 0.15), coal, rough=0.3)                         # coal eyes
+        k.cyl(0.04, 1.5, (sx * 1.25, 0.0, z2 + 0.25), "#6b4423", rot=(0, sx * 62, 0), sides=6)  # stick arms
+        k.cyl(0.03, 0.4, (sx * 1.8, 0.0, z2 + 0.75), "#6b4423", rot=(0, sx * 20, 0), sides=6)
+    k.cyl(0.11, 0.7, (0, 0.85, z3), "#f97316", rot=(-90, 0, 0), r2=0.01, sides=10)            # carrot nose
+    for i in range(5):                                                                     # coal smile
+        a = math.radians(-40 + 20 * i)
+        k.sphere(0.05, (0.3 * math.sin(a), 0.56, z3 - 0.25 + 0.08 * abs(math.sin(a)) * 2), coal)
+    for z in (z2 + 0.35, z2 - 0.05, z1 + 0.35):
+        k.sphere(0.09, (0, 0.84 if z > z1 + 0.5 else 1.08, z), coal)                       # buttons
+    if scarf:
+        k.torus(0.62, 0.17, (0, 0, z3 - 0.55), scarf, rot=(0, 0, 0))
+        k.box((0.32, 0.12, 1.0), (0.35, 0.62, z3 - 1.05), scarf, rot=(8, 0, -10), bevel=0.04)
+        for j in range(3):
+            k.box((0.34, 0.13, 0.08), (0.35, 0.63, z3 - 0.75 - 0.25 * j), "#fde68a", rot=(8, 0, -10), bevel=0.0)
+    if hat:
+        k.cyl(0.62, 0.08, (0, 0, z3 + 0.5), coal, sides=20)
+        k.cyl(0.4, 0.75, (0, 0, z3 + 0.9), coal, sides=20)
+    if drip:
+        for (x, y, z, r) in ((0.5, 0.75, z2 - 0.4, 0.09), (-0.35, 0.8, z2 - 0.1, 0.07), (0.15, 0.55, z3 - 0.45, 0.07),
+                             (-0.7, 0.75, z1 + 0.1, 0.1), (0.8, 0.55, z1 - 0.2, 0.09)):
+            k.sphere(r, (x, y, z), "#93c5fd", scale=(1, 1, 1.7), rough=0.05)
+        k.cyl(1.9, 0.04, (0, 0.2, 0.03), "#bfdbfe", sides=28, rough=0.05)                     # puddle
+
+
+def roof_snow(k):
+    """Snow on the driveway garage roof (gw 21, depth 26, eave 11, pitch 32) plus the wing roof."""
+    pitch = 32
+    rise = 10.5 * math.tan(math.radians(pitch))
+    slab = 10.5 / math.cos(math.radians(pitch)) + 1.0
+    for side in (-1, 1):
+        k.box((slab, 27.2, 0.45), (side * (21 / 4 + 0.35), -13.0, 11 + rise / 2 + 0.95), "#f8fbff",
+              rot=(0, side * pitch, 0), rough=0.9, bevel=0.2)
+    wrise = 11 * math.tan(math.radians(26))
+    wslab = 11 / math.cos(math.radians(26)) + 1.0
+    for side in (-1, 1):
+        k.box((31.0, wslab, 0.45), (26.0, -3 - 11 + side * (11 / 2 + 0.2), 10 + wrise / 2 + 0.9), "#f8fbff",
+              rot=(-side * 26, 0, 0), rough=0.9, bevel=0.2)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -384,6 +435,12 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "cat":                             # "cat", "cat:crouch", "cat:#9ca3af"
         opts = arg.split(":") if arg else []
         cat(k, coat=next((o for o in opts if o.startswith("#")), "#f59e0b"), crouch="crouch" in opts)
+    elif style == "snowman":                         # "snowman", "snowman:scarf:#dc2626", "snowman:drip:scarf:#dc2626"
+        opts = arg.split(":") if arg else []
+        sc_ = next((o for o in opts if o.startswith("#")), "#dc2626") if "scarf" in opts else None
+        snowman(k, scarf=sc_, drip="drip" in opts, hat="hat" in opts)
+    elif style == "roof_snow":
+        roof_snow(k)
     elif style == "backpack":                        # "backpack", "backpack:sleep", "backpack:#16a34a"
         opts = arg.split(":") if arg else []
         backpack(k, color=next((o for o in opts if o.startswith("#")), "#2563eb"), sleep="sleep" in opts)

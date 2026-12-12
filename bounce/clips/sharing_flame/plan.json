@@ -1,0 +1,4319 @@
+{
+ "cast": {
+  "andy": "red",
+  "grandma": "grandma",
+  "grandpa": "gary",
+  "mom": "mom",
+  "baby": "red",
+  "mia": "mia",
+  "kai": "kai",
+  "ben": "ben",
+  "lily": "lily",
+  "teacher": "teacher",
+  "fogg": "fogg"
+ },
+ "beats": [
+  {
+   "text": "In this town, everyone has a flame on top of their head.",
+   "set": "school_front",
+   "life": [
+    3,
+    1
+   ],
+   "place": {
+    "andy": [
+     -2,
+     -9,
+     -10
+    ],
+    "mia": [
+     3.5,
+     -3.5,
+     20
+    ],
+    "kai": [
+     -5.5,
+     -1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      1.0
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "flame",
+     "at": "w2",
+     "to": 2.0
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "andy",
+      "mia",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Happy people burn bright.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": 0.05
+    },
+    {
+     "who": "mia",
+     "do": "flame",
+     "at": "w2",
+     "to": 2.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Sad people burn low.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flames": {
+    "ben": 0.9
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "ben",
+     "do": "flame",
+     "at": "w1",
+     "to": 0.3,
+     "dur": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And if your flame ever goes out, you turn into a snowman.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flames": {
+    "kai": 0.6
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "flame",
+     "at": "w5",
+     "to": 0.0,
+     "dur": 0.4
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": "w9",
+     "id": "s3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "s3",
+     "style": "snowman",
+     "at": "kai",
+     "scale": 1.0,
+     "show": "w9"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.7
+    ],
+    [
+     "boing",
+     "w9",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "That's why nobody here builds snowmen.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     3.2,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "s4a",
+     "style": "snowman:hat",
+     "at": [
+      -3.6,
+      -1.0,
+      -15
+     ],
+     "scale": 1.0
+    },
+    {
+     "id": "s4b",
+     "style": "snowman:scarf:#2563eb",
+     "at": [
+      -0.4,
+      -2.5,
+      0
+     ],
+     "scale": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      {
+       "x": -3.6,
+       "y": -1.0,
+       "yaw": 0
+      },
+      {
+       "x": -0.4,
+       "y": -2.5,
+       "yaw": 0
+      }
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "They don't have to.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     1.6,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "s5",
+     "style": "snowman:hat",
+     "at": [
+      -1.8,
+      0.0,
+      -15
+     ],
+     "scale": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      {
+       "x": -1.8,
+       "y": 0.0,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So everyone protects their flame.",
+   "set": "school_front",
+   "life": [
+    3,
+    1
+   ],
+   "place": {
+    "kai": [
+     -2.6,
+     0.5,
+     -20
+    ],
+    "lily": [
+     2.6,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "face": "worried"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "hands_on_head",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Hats have a hole in the top.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "andy",
+     "do": "point",
+     "at": 0.2,
+     "xy": [
+      0,
+      0.5
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "HOLE",
+     "color": "#facc15",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      1.8,
+      0.5,
+      6.8
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "high",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Umbrellas are the law.",
+   "set": "school_front",
+   "life": [
+    3,
+    1
+   ],
+   "place": {
+    "mom": [
+     -3.4,
+     0.5,
+     -15
+    ],
+    "ben": [
+     0.4,
+     -1.5,
+     0
+    ],
+    "mia": [
+     3.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "umbrella"
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "umbrella"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "umbrella"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "THE LAW",
+     "color": "#ef4444",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.5,
+      9.6
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "ben",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And you only hug sideways, heads apart, like this.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     -1.7,
+     0.5,
+     0
+    ],
+    "lily": [
+     1.7,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "rarm.swing": 20,
+      "rarm.raise": -70,
+      "head.tilt": -22,
+      "torso.roll": -6
+     },
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "larm.swing": 20,
+      "larm.raise": -70,
+      "head.tilt": 22,
+      "torso.roll": 6
+     },
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    }
+   ],
+   "not_shown": {
+    "hug": "a sideways hug: arms round each other, heads leaning apart"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The only time two flames ever touch is the day you're born.",
+   "set": "doctor_office",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "baby": [
+     0.2,
+     -6.0,
+     0
+    ],
+    "mom": [
+     1.9,
+     -7.2,
+     55
+    ]
+   },
+   "lift": {
+    "baby": 2.85
+   },
+   "scale": {
+    "baby": 0.42
+   },
+   "flames": {
+    "baby": 0.0
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "baby",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "DAY 1",
+     "color": "#f9a8d4",
+     "show": "w8",
+     "z": 8.6,
+     "pos": [
+      0.6,
+      -6.0,
+      9.2
+     ],
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "baby",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "baby",
+     "size": "medium",
+     "height": "high",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Your mom bends down and lights yours with hers, and for one second, her flame flickers.",
+   "set": "doctor_office",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "baby": [
+     0.2,
+     -6.0,
+     0
+    ],
+    "mom": [
+     1.9,
+     -7.2,
+     55
+    ]
+   },
+   "lift": {
+    "baby": 2.85
+   },
+   "scale": {
+    "baby": 0.42
+   },
+   "flames": {
+    "baby": 0.0
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "baby",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "torso.pitch": 38,
+      "head.nod": 20,
+      "arms.swing": [
+       40,
+       40
+      ]
+     }
+    },
+    {
+     "who": "baby",
+     "do": "flame",
+     "at": "w5",
+     "to": 0.8,
+     "dur": 0.4
+    },
+    {
+     "who": "mom",
+     "do": "flicker",
+     "at": "w14",
+     "low": 0.2,
+     "dur": 0.7
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w8",
+     "pose": "neutral"
+    },
+    {
+     "who": "baby",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w5",
+     [
+      0.2,
+      -6.0,
+      5.4
+     ],
+     3
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "baby",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "That's why every grown-up says the same thing: never let your flame touch anyone else's.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -3.9,
+     0.5,
+     -15
+    ],
+    "teacher": [
+     0,
+     0.5,
+     0
+    ],
+    "fogg": [
+     3.9,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "point",
+     "at": 0.1,
+     "xy": [
+      0,
+      6
+     ]
+    },
+    {
+     "who": "teacher",
+     "do": "point",
+     "at": 0.3,
+     "xy": [
+      0,
+      6
+     ]
+    },
+    {
+     "who": "fogg",
+     "do": "point",
+     "at": 0.5,
+     "xy": [
+      0,
+      6
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NEVER TOUCH FLAMES!",
+     "color": "#ef4444",
+     "show": "w7",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      9.4
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "teacher",
+      "fogg"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "It steals your light.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     -0.9,
+     0.5,
+     -70
+    ],
+    "ben": [
+     0.9,
+     0.5,
+     70
+    ]
+   },
+   "flames": {
+    "kai": 1.2,
+    "ben": 1.2
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "flame",
+     "at": "w1",
+     "to": 0.3,
+     "dur": 0.5
+    },
+    {
+     "who": "ben",
+     "do": "flame",
+     "at": "w1",
+     "to": 1.9,
+     "dur": 0.5
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w1",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My flame is the tallest on my street.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ],
+    "kai": [
+     -3.4,
+     -1.5,
+     -15
+    ],
+    "lily": [
+     3.4,
+     -1.5,
+     15
+    ]
+   },
+   "flames": {
+    "andy": 2.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hips"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TALLEST",
+     "color": "#facc15",
+     "show": "w4",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      10.4
+     ],
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "kai",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Nine inches.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flames": {
+    "andy": 2.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9 INCHES",
+     "color": "#fb923c",
+     "show": 0.05,
+     "z": 8.6,
+     "pos": [
+      2.3,
+      0.5,
+      7.2
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "That's because every Sunday I go to Grandma June's.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     2.4,
+     -1.5,
+     30
+    ],
+    "grandma": [
+     -2.4,
+     -2.5,
+     -30
+    ]
+   },
+   "flames": {
+    "andy": 2.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": "w2"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": "w4"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "gp",
+     "style": "snowman:scarf:#dc2626",
+     "at": [
+      -11.5,
+      -12.0,
+      25
+     ],
+     "scale": 1.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SUNDAY",
+     "color": "#38bdf8",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      0,
+      -6,
+      12
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "grandma"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "She calls me Sparky, and she lets me eat the burnt gingerbread.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -2.0,
+     0.5,
+     -30
+    ],
+    "andy": [
+     2.0,
+     0.5,
+     30
+    ]
+   },
+   "flames": {
+    "andy": 2.0
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "grandma",
+     "do": "point",
+     "at": 0.1,
+     "xy": [
+      2.0,
+      0.5
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "eat",
+     "at": "w6",
+     "item": "gingerbread"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SPARKY",
+     "color": "#fb923c",
+     "show": "w3",
+     "z": 8.6,
+     "over": "andy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "But last winter, Grandpa's flame went out.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandpa": [
+     -2.1,
+     0.5,
+     -15
+    ],
+    "grandma": [
+     2.2,
+     0.5,
+     20
+    ]
+   },
+   "flames": {
+    "grandpa": 0.5
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandpa",
+     "do": "flame",
+     "at": "w4",
+     "to": 0.0,
+     "dur": 0.5
+    },
+    {
+     "who": "grandpa",
+     "do": "turkey",
+     "at": "w6",
+     "id": "g18"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g18",
+     "style": "snowman:scarf:#dc2626",
+     "at": "grandpa",
+     "scale": 1.0,
+     "show": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.7
+    ],
+    [
+     "boing",
+     "w6",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandpa",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Now he stands in her front yard, wearing his old red scarf.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -7.6,
+     -8.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "gp",
+     "style": "snowman:scarf:#dc2626",
+     "at": [
+      -11.5,
+      -12.0,
+      25
+     ],
+     "scale": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      {
+       "x": -11.5,
+       "y": -12.0,
+       "yaw": 0
+      },
+      "grandma"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": {
+      "x": -11.5,
+      "y": -12.0,
+      "yaw": 25
+     },
+     "size": "medium",
+     "height": 3.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Since then, Grandma's flame has been shrinking.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 1.0
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "grandma",
+     "do": "flame",
+     "at": "w3",
+     "to": 0.55,
+     "dur": 1.2
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A candle.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 0.55
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CANDLE",
+     "color": "#fde68a",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      1.8,
+      0.5,
+      7.0
+     ],
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then a match.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 0.55
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "grandma",
+     "do": "flame",
+     "at": 0.02,
+     "to": 0.3,
+     "dur": 0.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "MATCH",
+     "color": "#fdba74",
+     "show": 0.1,
+     "z": 8.6,
+     "pos": [
+      1.8,
+      0.5,
+      7.0
+     ],
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "high",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Then a spark.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 0.3
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "grandma",
+     "do": "flame",
+     "at": 0.02,
+     "to": 0.14,
+     "dur": 0.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "SPARK",
+     "color": "#fca5a5",
+     "show": 0.1,
+     "z": 8.6,
+     "pos": [
+      1.8,
+      0.5,
+      7.0
+     ],
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "high",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "I tried everything.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flames": {
+    "andy": 2.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "flex_r",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I brought her a puppy.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     3.2,
+     -2.4,
+     30
+    ],
+    "grandma": [
+     -2.6,
+     0.5,
+     -30
+    ]
+   },
+   "flames": {
+    "grandma": 0.14,
+    "andy": 2.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.0,
+      0.6
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pup",
+     "style": "dog",
+     "at": [
+      -0.4,
+      -3.6,
+      20
+     ],
+     "scale": 0.7,
+     "walk": [
+      [
+       0,
+       -0.2,
+       1.8
+      ]
+     ],
+     "speed": 2.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "grandma",
+      {
+       "x": -0.2,
+       "y": 1.8,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Flicker.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -0.6,
+     0.5,
+     10
+    ]
+   },
+   "flames": {
+    "grandma": 0.14
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "flame",
+     "at": 0.02,
+     "to": 0.35,
+     "dur": 0.12
+    },
+    {
+     "who": "grandma",
+     "do": "flame",
+     "at": 0.22,
+     "to": 0.14,
+     "dur": 0.15
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pup2",
+     "style": "dog",
+     "at": [
+      2.4,
+      1.8,
+      30
+     ],
+     "scale": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      {
+       "x": 2.4,
+       "y": 1.8,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I told her my best joke.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     2.0,
+     0.5,
+     30
+    ],
+    "grandma": [
+     -2.0,
+     0.5,
+     -30
+    ]
+   },
+   "flames": {
+    "grandma": 0.14,
+    "andy": 2.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "laughcry"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "tada"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "KNOCK KNOCK!",
+     "color": "#a78bfa",
+     "show": "w2",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Flicker.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 0.14
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "flame",
+     "at": 0.02,
+     "to": 0.35,
+     "dur": 0.12
+    },
+    {
+     "who": "grandma",
+     "do": "flame",
+     "at": 0.24,
+     "to": 0.14,
+     "dur": 0.15
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "high",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "I hung two thousand Christmas lights on her roof.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "andy": [
+     2.5,
+     4.0,
+     0
+    ],
+    "grandma": [
+     -2.5,
+     4.0,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 0.14,
+    "andy": 2.0
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "tada",
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2,000",
+     "color": "#22c55e",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      0,
+      -20,
+      20
+     ],
+     "size": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "grandma",
+      "prop:lights"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Nothing.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "grandma": [
+     0,
+     3.0,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 0.14
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then the news said the first snow would fall on Christmas Eve, at midnight.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     2.0,
+     0.8,
+     55
+    ]
+   },
+   "flames": {
+    "andy": 2.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "tv_news",
+     "name": "news",
+     "pos": [
+      -1.8,
+      -1.2,
+      25
+     ],
+     "yaw": 25
+    }
+   ],
+   "signs": [
+    {
+     "text": "FIRST SNOW: MIDNIGHT",
+     "color": "#ef4444",
+     "show": "w5",
+     "z": 8.6,
+     "pos": [
+      -1.8,
+      -1.2,
+      5.6
+     ],
+     "size": 0.45
+    },
+    {
+     "text": "CHRISTMAS EVE",
+     "color": "#22c55e",
+     "show": "w10",
+     "z": 8.6,
+     "pos": [
+      -1.8,
+      -1.2,
+      7.2
+     ],
+     "size": 0.45
+    }
+   ],
+   "not_shown": {
+    "fall": "the snow is forecast on the news; it falls later",
+    "christmas": "the news sign reads CHRISTMAS EVE"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:news",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "And snow puts out small flames.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flames": {
+    "ben": 0.25
+   },
+   "look": "night_soft",
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 8,
+    "n": 160,
+    "size": 0.16
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "flame",
+     "at": "w4",
+     "to": 0.0,
+     "dur": 0.3
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "At eleven fifty-nine, I ran to her house.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "andy": [
+     2,
+     18,
+     180
+    ]
+   },
+   "flames": {
+    "andy": 2.0
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "roof",
+     "style": "roof_snow",
+     "at": [
+      0,
+      -26,
+      0
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": "w2",
+     "to": [
+      0.5,
+      3.0
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "11:59",
+     "color": "#ef4444",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      0,
+      -6,
+      11
+     ],
+     "size": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "wide",
+     "height": "chest",
+     "az": 180,
+     "world_az": true,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Her flame was the size of a grain of rice.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "grandma": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 0.08
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 8,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "RICE",
+     "color": "#f8fafc",
+     "show": "w7",
+     "z": 8.6,
+     "pos": [
+      1.6,
+      1.0,
+      6.6
+     ],
+     "size": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The first snowflake landed.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "grandma": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 0.08
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "snow": [
+    {
+     "pos": [
+      0,
+      0
+     ],
+     "area": 8,
+     "n": 160,
+     "size": 0.16
+    },
+    {
+     "land": [
+      0,
+      1.0,
+      6.25
+     ],
+     "from": "w3-1.0",
+     "fall": 1.0,
+     "n": 1,
+     "size": 0.25
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "not_shown": {
+    "landed": "a snowflake lands on her flame"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Hissss.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "grandma": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 0.08
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 8,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "flame",
+     "at": 0.0,
+     "to": 0.035,
+     "dur": 0.15
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     0.02,
+     [
+      0,
+      1.0,
+      6.3
+     ],
+     4
+    ]
+   ],
+   "sfx": [
+    [
+     "hit_soft_light",
+     0.02,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Grandma smiled.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "grandma": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "flames": {
+    "grandma": 0.035
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 8,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Don't come closer, Sparky.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "grandma": [
+     -1.8,
+     1.0,
+     -40
+    ],
+    "andy": [
+     2.2,
+     1.0,
+     40
+    ]
+   },
+   "flames": {
+    "grandma": 0.035,
+    "andy": 2.0
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "roof",
+     "style": "roof_snow",
+     "at": [
+      0,
+      -26,
+      0
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "wave",
+     "face": "talk"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "You'll lose your light.\"",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "grandma": [
+     -1.8,
+     1.0,
+     -40
+    ],
+    "andy": [
+     2.2,
+     1.0,
+     40
+    ]
+   },
+   "flames": {
+    "grandma": 0.035,
+    "andy": 2.0
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "Then I thought about my mom's flame.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "andy": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "flames": {
+    "andy": 2.0
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "think",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "It flickered for one second...",
+   "set": "doctor_office",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "baby": [
+     0.2,
+     -6.0,
+     0
+    ],
+    "mom": [
+     1.9,
+     -7.2,
+     55
+    ]
+   },
+   "lift": {
+    "baby": 2.85
+   },
+   "scale": {
+    "baby": 0.42
+   },
+   "flames": {
+    "baby": 0.8
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.0,
+     "pose": {
+      "torso.pitch": 38,
+      "head.nod": 20,
+      "arms.swing": [
+       40,
+       40
+      ]
+     }
+    },
+    {
+     "who": "mom",
+     "do": "flame",
+     "at": "w1",
+     "to": 0.15,
+     "dur": 0.25
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "baby",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "baby",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "and then it came back.",
+   "set": "doctor_office",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "baby": [
+     0.2,
+     -6.0,
+     0
+    ],
+    "mom": [
+     1.9,
+     -7.2,
+     55
+    ]
+   },
+   "lift": {
+    "baby": 2.85
+   },
+   "scale": {
+    "baby": 0.42
+   },
+   "flames": {
+    "baby": 0.8,
+    "mom": 0.15
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "neutral"
+    },
+    {
+     "who": "mom",
+     "do": "flame",
+     "at": "w2",
+     "to": 1.5,
+     "dur": 0.25
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "baby",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w2",
+     [
+      1.9,
+      -7.2,
+      7.5
+     ],
+     3
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "Nobody ever waits to see what happens after the flicker.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "andy": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "flames": {
+    "andy": 2.0
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    },
+    {
+     "who": "andy",
+     "do": "nod",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "So I took off my hat, and I pressed my head against Grandma's.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "andy": [
+     1.8,
+     -1.2,
+     35
+    ],
+    "grandma": [
+     -1.2,
+     0.8,
+     -60
+    ]
+   },
+   "flames": {
+    "grandma": 0.035,
+    "andy": 2.0
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "roof",
+     "style": "roof_snow",
+     "at": [
+      0,
+      -26,
+      0
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "hat_off",
+     "at": "w4"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "andy",
+     "do": "walk",
+     "at": "w6",
+     "to": [
+      0.5,
+      0.8
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "hug",
+     "at": "w9",
+     "to": "grandma",
+     "until": 8.0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w6",
+     "on": [
+      "andy",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My flame flickered.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "flames": {
+    "grandma": 0.035,
+    "andy": 2.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hat_off",
+     "at": 0.0
+    },
+    {
+     "who": "andy",
+     "do": "hug",
+     "at": 0.0,
+     "to": "grandma",
+     "until": 8.0
+    },
+    {
+     "who": "andy",
+     "do": "flicker",
+     "at": "w2",
+     "low": 0.15,
+     "dur": 0.8
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    }
+   ],
+   "place": {
+    "andy": [
+     0.5,
+     0.8,
+     60
+    ],
+    "grandma": [
+     -1.2,
+     0.8,
+     -60
+    ]
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "roof",
+     "style": "roof_snow",
+     "at": [
+      0,
+      -26,
+      0
+     ],
+     "scale": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The whole street screamed.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "mom": [
+     -3.4,
+     6.0,
+     170
+    ],
+    "kai": [
+     0,
+     8.0,
+     180
+    ],
+    "lily": [
+     3.4,
+     6.0,
+     190
+    ]
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": 0.1
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hands_on_head"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "kai",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 180,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then, WHOOSH.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "flames": {
+    "grandma": 0.035,
+    "andy": 2.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hat_off",
+     "at": 0.0
+    },
+    {
+     "who": "andy",
+     "do": "hug",
+     "at": 0.0,
+     "to": "grandma",
+     "until": 8.0
+    },
+    {
+     "who": "andy",
+     "do": "flame",
+     "at": "w1",
+     "to": 11.0,
+     "dur": 0.3
+    },
+    {
+     "who": "grandma",
+     "do": "flame",
+     "at": "w1",
+     "to": 11.0,
+     "dur": 0.3
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    }
+   ],
+   "place": {
+    "andy": [
+     0.5,
+     0.8,
+     60
+    ],
+    "grandma": [
+     -1.2,
+     0.8,
+     -60
+    ]
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "roof",
+     "style": "roof_snow",
+     "at": [
+      0,
+      -26,
+      0
+     ],
+     "scale": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "grandma"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Both our flames shot up higher than the house.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "flames": {
+    "andy": 11.0,
+    "grandma": 11.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hat_off",
+     "at": 0.0
+    },
+    {
+     "who": "andy",
+     "do": "hug",
+     "at": 0.0,
+     "to": "grandma",
+     "until": 8.0
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "place": {
+    "andy": [
+     0.5,
+     0.8,
+     60
+    ],
+    "grandma": [
+     -1.2,
+     0.8,
+     -60
+    ]
+   },
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "roof",
+     "style": "roof_snow",
+     "at": [
+      0,
+      -26,
+      0
+     ],
+     "scale": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "grandma",
+      "prop:lights"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The snow melted off the roof.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "andy": [
+     0.5,
+     0.8,
+     60
+    ],
+    "grandma": [
+     -1.2,
+     0.8,
+     -60
+    ]
+   },
+   "flames": {
+    "andy": 11.0,
+    "grandma": 11.0
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "hat_off",
+     "at": 0.0
+    },
+    {
+     "who": "andy",
+     "do": "hug",
+     "at": 0.0,
+     "to": "grandma",
+     "until": 8.0
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "roof49",
+     "style": "roof_snow",
+     "at": [
+      0,
+      -26,
+      0
+     ],
+     "scale": 1.0,
+     "hide": "w2+0.2"
+    }
+   ],
+   "fx": [
+    [
+     "dust",
+     "w2",
+     [
+      -6,
+      -36,
+      15.5
+     ],
+     6
+    ],
+    [
+     "dust",
+     "w2+0.1",
+     [
+      6,
+      -36,
+      15.5
+     ],
+     6
+    ],
+    [
+     "dust",
+     "w2+0.2",
+     [
+      24,
+      -40,
+      12.5
+     ],
+     6
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.4
+    ]
+   ],
+   "not_shown": {
+    "melted": "the roof snow puffs away into steam"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:lights",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And the snowman in the front yard started to drip.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "grandma": [
+     -8.2,
+     -8.5,
+     -40
+    ]
+   },
+   "flames": {
+    "grandma": 2.0
+   },
+   "turkeys": [
+    {
+     "id": "gp50",
+     "style": "snowman:scarf:#dc2626",
+     "at": [
+      -11.5,
+      -12.0,
+      25
+     ],
+     "scale": 1.0,
+     "hide": "w7"
+    },
+    {
+     "id": "gp50d",
+     "style": "snowman:drip:scarf:#dc2626",
+     "at": [
+      -11.5,
+      -12.0,
+      25
+     ],
+     "scale": 1.0,
+     "show": "w7"
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft_light",
+     "w7",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -11.5,
+      "y": -12.0,
+      "yaw": 25
+     },
+     "size": "medium",
+     "height": 3.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Under the red scarf, something sneezed.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "grandpa": [
+     -11.5,
+     -12.0,
+     25
+    ]
+   },
+   "flames": {
+    "grandpa": 1.4
+   },
+   "turkeys": [
+    {
+     "id": "gp51",
+     "style": "snowman:drip:scarf:#dc2626",
+     "at": [
+      -11.5,
+      -12.0,
+      25
+     ],
+     "scale": 1.0,
+     "pecks": [
+      "w4"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "unturkey",
+     "at": "w5",
+     "id": "gp51"
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "grandpa",
+     "do": "pose",
+     "at": "w5+0.3",
+     "pose": "tada"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.6
+    ]
+   ],
+   "fx": [
+    [
+     "dust",
+     "w5",
+     [
+      -11.5,
+      -12.0,
+      3.0
+     ],
+     8
+    ],
+    [
+     "sparkle",
+     "w5",
+     [
+      -11.5,
+      -12.0,
+      4.0
+     ],
+     4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -11.5,
+      "y": -12.0,
+      "yaw": 25
+     },
+     "size": "medium",
+     "height": 3.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Turns out, a flame doesn't get smaller when you share it.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "grandpa": [
+     -4.3,
+     0.5,
+     -20
+    ],
+    "grandma": [
+     0,
+     -0.5,
+     0
+    ],
+    "andy": [
+     4.4,
+     0.5,
+     20
+    ]
+   },
+   "flames": {
+    "grandpa": 2.2,
+    "grandma": 2.2,
+    "andy": 2.2
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "hat_off",
+     "at": 0.0
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w6",
+     "pose": "tada"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandpa",
+      "grandma",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "grandma",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Now every Christmas Eve, the whole town stands in one big circle, heads together.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "mom": [
+     -8.27,
+     -2.46,
+     -36.0
+    ],
+    "mia": [
+     -6.74,
+     -6.02,
+     -24.0
+    ],
+    "grandpa": [
+     -3.77,
+     -8.51,
+     -12.0
+    ],
+    "andy": [
+     -0.0,
+     -9.4,
+     -0.0
+    ],
+    "grandma": [
+     3.77,
+     -8.51,
+     12.0
+    ],
+    "kai": [
+     6.74,
+     -6.02,
+     24.0
+    ],
+    "lily": [
+     8.27,
+     -2.46,
+     36.0
+    ]
+   },
+   "flames": {
+    "mom": 2.5,
+    "mia": 2.5,
+    "grandpa": 2.5,
+    "andy": 2.5,
+    "grandma": 2.5,
+    "kai": 2.5,
+    "lily": 2.5
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "torso.pitch": 18,
+      "head.nod": 12
+     }
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0.15000000000000002,
+     "pose": {
+      "torso.pitch": 18,
+      "head.nod": 12
+     }
+    },
+    {
+     "who": "grandpa",
+     "do": "pose",
+     "at": 0.2,
+     "pose": {
+      "torso.pitch": 18,
+      "head.nod": 12
+     }
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.25,
+     "pose": {
+      "torso.pitch": 18,
+      "head.nod": 12
+     }
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0.30000000000000004,
+     "pose": {
+      "torso.pitch": 18,
+      "head.nod": 12
+     }
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.35,
+     "pose": {
+      "torso.pitch": 18,
+      "head.nod": 12
+     }
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "torso.pitch": 18,
+      "head.nod": 12
+     }
+    }
+   ],
+   "not_shown": {
+    "circle": "everyone stands in a ring, heads together"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "mia",
+      "grandpa",
+      "andy",
+      "grandma",
+      "kai",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "grandpa",
+      "andy",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And every year, a few more snowmen walk home.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "snow": {
+    "pos": [
+     0,
+     0
+    ],
+    "area": 14,
+    "n": 160,
+    "size": 0.16
+   },
+   "props": [
+    {
+     "prop": "xmas_lights",
+     "name": "lights",
+     "pos": [
+      0,
+      -26,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "w1",
+     "style": "snowman:hat",
+     "at": [
+      -9.0,
+      10.0,
+      -90
+     ],
+     "scale": 1.0,
+     "walk": [
+      [
+       0.0,
+       1.0,
+       10.0
+      ]
+     ],
+     "speed": 2.2
+    },
+    {
+     "id": "w2",
+     "style": "snowman:scarf:#16a34a",
+     "at": [
+      -12.0,
+      13.5,
+      -90
+     ],
+     "scale": 1.0,
+     "walk": [
+      [
+       0.2,
+       -2.0,
+       13.5
+      ]
+     ],
+     "speed": 2.2
+    },
+    {
+     "id": "w3",
+     "style": "snowman:scarf:#2563eb",
+     "at": [
+      -15.0,
+      10.5,
+      -90
+     ],
+     "scale": 1.0,
+     "walk": [
+      [
+       0.4,
+       -5.0,
+       10.5
+      ]
+     ],
+     "speed": 2.2
+    }
+   ],
+   "not_shown": {
+    "walk": "the snowmen slide-walk home along the street"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      {
+       "x": -4.0,
+       "y": 10.0,
+       "yaw": 0
+      },
+      {
+       "x": -8.0,
+       "y": 13.5,
+       "yaw": 0
+      }
+     ],
+     "size": "wide",
+     "height": 3.0,
+     "az": -20
+    }
+   ]
+  }
+ ],
+ "flames": 1.0
+}

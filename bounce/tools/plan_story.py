@@ -384,6 +384,27 @@ def bug_to(a, t, stage, dur=0.6):
     a.bug_keys.append((t, max(0.0, min(3.0, stage)), dur))
 
 
+def flame_to(a, t, v, dur=0.4):
+    """Head flame size (flame video): 0 out, ~0.15 a spark, 0.5 low, 1 normal, 1.6 bright, 10+ higher than a house."""
+    if not hasattr(a, "flame_keys"):
+        a.flame_keys = [(0.0, getattr(a, "flame_start", FLAME_DEFAULT[0]), 0.0)]
+    a.flame_keys.append((t, max(0.0, float(v)), dur))
+
+
+def flame_at(a, t):
+    keys = getattr(a, "flame_keys", None)
+    if not keys:
+        return getattr(a, "flame_start", FLAME_DEFAULT[0])
+    g = keys[0][1]
+    for (t0, val, dur) in sorted(keys, key=lambda k: k[0]):
+        if t0 + dur <= t:
+            g = val
+    return g
+
+
+FLAME_DEFAULT = [1.0]
+
+
 def _fly_layer(a):
     """Additive root.z layer from a.fly_keys [(t, height, dur)]: eased take-off/landing, a buzz bob in the air."""
     if getattr(a, "_fly_on", False):
@@ -475,6 +496,13 @@ def build_beat(plan, i):
         if name in actors:
             actors[name].bug_start = float(st)
             bug_to(actors[name], 0.0, float(st), 0.0)
+    if plan.p.get("flames") is not None:                # plan "flames": 1.0 = everyone has a head flame this size
+        S.flames = float(b.get("flames_all", plan.p["flames"]))
+        FLAME_DEFAULT[0] = S.flames
+    for name, v in (b.get("flames") or {}).items():     # "flames": {"grandma": 0.3} = starts the beat at that size
+        if name in actors:
+            actors[name].flame_start = float(v)
+            flame_to(actors[name], 0.0, float(v), 0.0)
     for name, h in (b.get("flying") or {}).items():     # "flying": {"fogg": 5} = starts the beat in the air
         if name in actors:
             actors[name].fly_start = float(h)
@@ -488,6 +516,19 @@ def build_beat(plan, i):
     at = lambda v: _at(b, v, T0)  # noqa: E731
     dur = S.duration
     busy, falls, walkers, reactions = set(), [], [], []
+    for sn in ([b["snow"]] if isinstance(b.get("snow"), dict) else b.get("snow") or []):
+        # "snow": {"pos": [x, y], "area": 10, "n": 120, "from": "w3" (default: already falling), "fall": 2.5,
+        #          "size": 0.18, "land": [x, y, z] (the first flake lands exactly there, e.g. on a flame)}
+        fall = sn.get("fall", 2.5)
+        t_ = at(sn["from"]) if "from" in sn else -fall
+        kw = {}
+        if "land" in sn:
+            kw = dict(land_z=sn["land"][2])
+        px, py = (sn["land"][:2] if "land" in sn else sn.get("pos", [0, 0]))
+        S.effect(t_, "snow", pos=(px, py, 0.0), area=sn.get("area", 10.0), n=sn.get("n", 120),
+                 dur=max(0.5, dur - t_ - fall + 0.5) if "from" not in sn else sn.get("dur", dur), fall=fall,
+                 size=sn.get("size", 0.18), height=sn.get("height", 12.0),
+                 until=(t_ + fall + 0.35) if "land" in sn else dur + 1.0, **kw)
     for d in b.get("do", []):
         verb = d["do"]
         t = at(d.get("at", 0.0))
@@ -708,6 +749,31 @@ def build_beat(plan, i):
             else:
                 S.effect(t, "sfx", name="boing" if st_ < 3 else "whoosh", gain=0.6)
                 S.effect(t, "sparkle", pos=(px, py, 5.2 if st_ < 3 else 3.5), n=2, area=0.8)
+            reactions.append((t, a))
+        elif verb == "flame":                        # {"to": size, "dur"}: the head flame grows / shrinks
+            v = float(d.get("to", 1.0))
+            before = flame_at(a, t)
+            flame_to(a, t, v, d.get("dur", 0.25 if v > before * 2 + 1 else 0.6))
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            if v <= 0.01:                            # out: a puff of smoke where it was
+                S.effect(t + d.get("dur", 0.6), "dust", pos=(px, py, 5.6), n=5, size=0.4, spread=0.6, dur=0.9)
+                S.effect(t, "sfx", name=d.get("sfx", "hit_soft_light"), gain=0.5)
+            elif v > before * 2 + 1:
+                S.effect(t, "sfx", name=d.get("sfx", "whoosh"), gain=0.8)
+                S.effect(t, "sparkle", pos=(px, py, 6.5), n=4, area=1.5)
+            reactions.append((t, a))
+        elif verb == "flicker":                      # {"low": 0.25, "dur": 0.6}: dips and comes back
+            base = flame_at(a, t)
+            dur_ = d.get("dur", 0.6)
+            low = base * d.get("low", 0.25)
+            flame_to(a, t, low, dur_ * 0.3)
+            flame_to(a, t + dur_ * 0.45, base * 0.7, dur_ * 0.15)
+            flame_to(a, t + dur_ * 0.6, low * 1.2, dur_ * 0.15)
+            flame_to(a, t + dur_ * 0.75, base, dur_ * 0.25)
+        elif verb in ("hat_off", "hat_on"):          # hides / shows hats and caps (the flame sits on the hair)
+            if not hasattr(a, "hat_keys"):
+                a.hat_keys = [(0.0, 1)]
+            a.hat_keys.append((t, 0 if verb == "hat_off" else 1))
             reactions.append((t, a))
         elif verb == "cure":                         # drawn cootie shot: spots/antennae/wings gone, lands
             bug_to(a, t, 0.0, 0.15)

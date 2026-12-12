@@ -1463,6 +1463,8 @@ def build_effects(data):
 
         elif kind == "rain":
             _rain(e, f0, fps, rng)
+        elif kind == "snow":
+            _snow(e, f0, fps, rng)
         elif kind == "orbs":
             _orbs(e, f0, fps, rng, spark)
 
@@ -1572,6 +1574,50 @@ def _rain_mesh(item, col):
         me.materials.append(mat("rain_%s" % c.strip("#"), c, rough=0.3, emit=0.15))
     _RAIN_MESHES[key] = me
     return me
+
+
+def _snow(e, f0, fps, rng):
+    """Snowflakes drift down over a disc and settle: {"pos": (x, y, z_floor), "area", "n", "dur" (landings spread
+    over it), "fall" (seconds in the air), "height", "size", "until" (they lie there until then; default 30 s),
+    "land_z" (a height to land at instead of the floor, e.g. a flame)}."""
+    n, area = e.get("n", 80), e.get("area", 8.0)
+    dur, fall = e.get("dur", 3.0), e.get("fall", 2.5)
+    size, height = e.get("size", 0.18), e.get("height", 12.0)
+    cx, cy, cz = e["pos"]
+    f_end = int(round(e.get("until", e["t"] + 30.0) * fps)) + 1
+    m = mat("snowflake", "#ffffff", rough=0.6, emit=1.2, spec=0.2)
+    m["no_haze"] = True
+    me = bpy.data.meshes.get("snowflake_m")
+    if me is None:
+        bm = bmesh.new()
+        bmesh.ops.create_icosphere(bm, subdivisions=1, radius=1.0)
+        me = bpy.data.meshes.new("snowflake_m")
+        bm.to_mesh(me)
+        bm.free()
+        me.materials.append(m)
+    for i in range(n):
+        ob = _link(bpy.data.objects.new("snowflake", me))
+        ob.visible_shadow = False
+        a, r = rng.uniform(0, 2 * math.pi), area * math.sqrt(rng.uniform(0.0, 1.0))
+        x, y = cx + r * math.cos(a), cy + r * math.sin(a)
+        sz = size * rng.uniform(0.7, 1.3)
+        rest_z = (e["land_z"] if "land_z" in e and i == 0 else cz) + 0.5 * sz
+        if "land_z" in e and i == 0:
+            x, y = cx, cy
+        land = f0 + int(round((0 if i == 0 else rng.uniform(0, dur)) * fps)) + int(round(fall * fps))
+        start = land - int(round(fall * fps))
+        z0 = rest_z + height * rng.uniform(0.7, 1.2)
+        ph, amp = rng.uniform(0, 6.3), rng.uniform(0.2, 0.6)
+        ob.scale = (sz, sz, sz * 0.6)
+        _key_life(ob, max(1, start), max(land + 2, f_end))
+        nfall = max(1, land - start)
+        for f in range(start, land + 1, 2):
+            u = (f - start) / nfall
+            sw = amp * math.sin(ph + u * 7.0) * (1 - u)
+            ob.location = (x + sw, y + 0.5 * sw, z0 + (rest_z - z0) * u)
+            ob.keyframe_insert("location", frame=f)
+        ob.location = (x, y, rest_z)
+        ob.keyframe_insert("location", frame=land)
 
 
 def _rain(e, f0, fps, rng):

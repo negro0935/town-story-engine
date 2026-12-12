@@ -312,6 +312,101 @@ for aname, rig in rigs.items():
         _bug_kit(aname, rig)
 
 
+# head flames (flame video, 2026-12-12): baked "flame" size per actor (default data["flames"]); "hat" 0 hides hats
+FLAMES = {}
+HAT_WORDS = ("beanie", "hat", "cap", "helmet", "hood", "crown")
+
+
+def _flame_mesh():
+    import bmesh
+    me = bpy.data.meshes.new("flame_drop")
+    bm = bmesh.new()
+    bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=12, radius=1.0)
+    for v in bm.verts:                       # teardrop: round bottom, pointed top, base at z = 0
+        z = v.co.z
+        if z > 0:
+            k = (1 - z) ** 1.4
+            v.co.x *= k
+            v.co.y *= k
+            v.co.z = z * 2.4
+        v.co.z += 1.0
+    bm.to_mesh(me)
+    bm.free()
+    for p in me.polygons:
+        p.use_smooth = True
+    return me
+
+
+def _flame_kit(aname, rig):
+    from mathutils import Matrix as _M
+    bpy.context.view_layer.update()
+    head = rig["parts"].get("Head")
+    if head is None:
+        return
+    hb = [head.matrix_world @ Vector(c) for c in head.bound_box]
+    cx = sum(c.x for c in hb) / 8
+    cy = sum(c.y for c in hb) / 8
+    hz0, hz1 = min(c.z for c in hb), max(c.z for c in hb)
+    top_all, top_bare, hats = hz1, hz1, []
+    for ob in rig["collection"].objects:
+        if ob.type != "MESH" or ob.parent is not head:
+            continue
+        wb = [ob.matrix_world @ Vector(c) for c in ob.bound_box]
+        z1 = max(c.z for c in wb)
+        is_hat = any(w in ob.name.lower() for w in HAT_WORDS)
+        if is_hat:
+            hats.append(ob)
+        top_all = max(top_all, z1)
+        if not is_hat:
+            top_bare = max(top_bare, z1)
+    top_all = min(top_all, hz1 + 1.6)
+    top_bare = min(top_bare, hz1 + 1.6)
+    if "flame_drop" not in bpy.data.meshes:
+        me = _flame_mesh()
+    else:
+        me = bpy.data.meshes["flame_drop"]
+    outer_m = bsets.emit_mat("flame_outer", "#ff6a1a", 7.0)
+    inner_m = bsets.emit_mat("flame_inner", "#ffe36b", 10.0)
+    piv = bpy.data.objects.new("%s_flamepiv" % aname, None)
+    scene.collection.objects.link(piv)
+    piv.parent = head
+    piv.matrix_world = _M.Translation((cx, cy, top_all - 0.25))
+    root = bpy.data.objects.new("%s_flame" % aname, None)
+    scene.collection.objects.link(root)
+    root.parent = piv
+    objs = []
+    for nm, m, sc, z in (("outer", outer_m, (0.42, 0.42, 0.62), 0.0), ("inner", inner_m, (0.25, 0.25, 0.4), 0.02)):
+        o = bpy.data.objects.new("%s_flame_%s" % (aname, nm), me.copy() if False else me)
+        o.data = me
+        scene.collection.objects.link(o)
+        o.material_slots[0].link = "OBJECT"
+        o.material_slots[0].material = m
+        o.parent = root
+        o.location = (0, 0, z)
+        o.scale = sc
+        o.visible_shadow = False
+        objs.append(o)
+    FLAMES[aname] = dict(root=root, objs=objs, hats=hats, drop=top_all - top_bare,
+                         phase=(sum(map(ord, aname)) % 97) / 9.7)
+
+
+def _flame_update(name, st, vis, t_now):
+    k = FLAMES[name]
+    v = st.get("flame", data.get("flames", 1.0) or 0.0)
+    hat = st.get("hat", 1)
+    for o in k["hats"]:
+        o.hide_render = (not vis) or not hat
+    ph = k["phase"]
+    wob = 1.0 + 0.09 * math.sin(t_now * 15.0 + ph) + 0.06 * math.sin(t_now * 23.0 + 2 * ph)
+    w = max(0.001, v ** 0.6) * (1.0 + 0.05 * math.sin(t_now * 19.0 + ph))
+    h = max(0.001, v) * wob
+    k["root"].scale = (w, w, h)
+    k["root"].location = (0, 0, -k["drop"] if not hat else 0.0)
+    k["root"].rotation_euler = (math.radians(4 * math.sin(t_now * 11 + ph)), math.radians(5 * math.sin(t_now * 7 + ph)), 0)
+    for o in k["objs"]:
+        o.hide_render = (not vis) or v <= 0.02
+
+
 def _bug_update(name, st, vis, t_now):
     k = BUGS[name]
     g = st.get("bug", 0.0)
@@ -330,6 +425,16 @@ def _bug_update(name, st, vis, t_now):
         piv.scale = (max(0.001, w), 1.0, max(0.001, w))
         for o in objs:
             o.hide_render = (not vis) or w <= 0.02
+
+
+if data.get("flames") is not None or any("flame" in st for fr in frames for st in fr["actors"].values()):
+    for aname, rig in rigs.items():
+        _flame_kit(aname, rig)
+else:
+    for aname, rig in rigs.items():           # hats can come off without flames too
+        if any("hat" in fr["actors"].get(aname, {}) for fr in frames):
+            _flame_kit(aname, rig)
+            data.setdefault("_noflame", set()).add(aname)
 
 
 # holes: anyone below the floor stands in a visible pit (dark hole + cracked rim chunks) that follows them
@@ -594,6 +699,8 @@ def _apply_frame(scn, *_):
                 root.scale = (rad, rad, 1.0)
         if name in BUGS:
             _bug_update(name, st, vis, t_now)
+        if name in FLAMES:
+            _flame_update(name, dict(st, flame=0.0) if name in data.get("_noflame", ()) else st, vis, t_now)
         if name in BELLY:
             g = st.get("girth", 0.0)
             BELLY[name].hide_render = (not vis) or g < 0.03

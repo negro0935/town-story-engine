@@ -1178,6 +1178,53 @@
     "prop:cake",
     "held:cake"
    ]
+  },
+  {
+   "words": [
+    "snowman",
+    "snowmen"
+   ],
+   "need": [
+    "creature:snowman"
+   ]
+  },
+  {
+   "words": [
+    "umbrella",
+    "umbrellas"
+   ],
+   "need": [
+    "held:umbrella",
+    "prop:umbrella"
+   ]
+  },
+  {
+   "words": [
+    "gingerbread"
+   ],
+   "need": [
+    "held:gingerbread",
+    "verb:eat"
+   ]
+  },
+  {
+   "words": [
+    "christmas"
+   ],
+   "need": [
+    "prop:lights",
+    "prop:xmas_lights",
+    "snow"
+   ]
+  },
+  {
+   "words": [
+    "news"
+   ],
+   "need": [
+    "prop:news",
+    "prop:tv_news"
+   ]
   }
  ]
 }
