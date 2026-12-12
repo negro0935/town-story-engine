@@ -365,8 +365,8 @@ def _flame_kit(aname, rig):
         me = _flame_mesh()
     else:
         me = bpy.data.meshes["flame_drop"]
-    outer_m = bsets.emit_mat("flame_outer", "#ff6a1a", 7.0)
-    inner_m = bsets.emit_mat("flame_inner", "#ffe36b", 10.0)
+    outer_m = bsets.emit_mat("flame_outer", "#ff4a00", 3.2, alpha=0.75)
+    inner_m = bsets.emit_mat("flame_inner", "#ffd84a", 5.0)
     if not me.materials:
         me.materials.append(outer_m)
     piv = bpy.data.objects.new("%s_flamepiv" % aname, None)
@@ -377,7 +377,7 @@ def _flame_kit(aname, rig):
     scene.collection.objects.link(root)
     root.parent = piv
     objs = []
-    for nm, m, sc, z in (("outer", outer_m, (0.42, 0.42, 0.62), 0.0), ("inner", inner_m, (0.25, 0.25, 0.4), 0.02)):
+    for nm, m, sc, z in (("outer", outer_m, (0.48, 0.48, 0.68), 0.0), ("inner", inner_m, (0.26, 0.26, 0.4), 0.02)):
         o = bpy.data.objects.new("%s_flame_%s" % (aname, nm), me.copy() if False else me)
         o.data = me
         scene.collection.objects.link(o)
