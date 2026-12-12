@@ -1,0 +1,2254 @@
+{
+ "cast": {
+  "andy": "red",
+  "lily": "lily",
+  "mom": "mom",
+  "kai": "kai",
+  "ben": "ben",
+  "fogg": "fogg",
+  "teacher": "teacher",
+  "jax": "jax"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you snitch, you turn into a pigeon.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     -4,
+     -8,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      1.0
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      6,
+      4
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "turkey",
+     "at": "w7",
+     "id": "h0"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNITCH!",
+     "over": "jax",
+     "color": "#ef4444",
+     "show": "w5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "h0",
+     "style": "pigeon_kid:flap:beanie:#2563eb",
+     "at": "jax",
+     "scale": 0.6,
+     "show": "w7",
+     "trail": "jax",
+     "z_keys": [
+      [
+       "w7",
+       0.0
+      ],
+      [
+       "w7+0.6",
+       2.4
+      ]
+     ],
+     "hover": 0.25
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.7
+    ],
+    [
+     "boing",
+     "w7",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.6,
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Kai told the teacher that Ben copied his homework.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     -3.2,
+     0.5,
+     35
+    ],
+    "teacher": [
+     3.2,
+     0.5,
+     -35
+    ],
+    "ben": [
+     0,
+     -4.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      -4.0
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "k2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "k2",
+     "style": "pigeon_kid:cap:#f59e0b",
+     "at": "kai",
+     "scale": 0.55,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Pigeon.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "k3",
+     "style": "pigeon_kid:cap:#f59e0b",
+     "at": [
+      0,
+      1.0,
+      10
+     ],
+     "scale": 0.55,
+     "pecks": [
+      0.15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": 1.8,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mister Fogg reported his neighbor's messy lawn.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     -1.4,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "fogg",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      4,
+      2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mud",
+     "name": "lawn",
+     "pos": [
+      2.6,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "prop:lawn"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now he pecks at the park all day.",
+   "set": "park",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "f5",
+     "style": "pigeon_kid:cap:#1e3a8a",
+     "at": [
+      0,
+      1.0,
+      -15
+     ],
+     "scale": 0.55,
+     "pecks": [
+      "w2",
+      "w5"
+     ],
+     "walk": [
+      [
+       "w4",
+       0.8,
+       1.2
+      ]
+     ],
+     "speed": 2
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every pigeon in this town used to be a snitch.",
+   "set": "park",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "p6_0",
+     "style": "pigeon_kid:cap:#16a34a",
+     "at": [
+      -3.6,
+      0.5,
+      30
+     ],
+     "scale": 0.55,
+     "pecks": [
+      0.3
+     ]
+    },
+    {
+     "id": "p6_1",
+     "style": "pigeon_kid:bow:#a855f7",
+     "at": [
+      -1.2,
+      -1.5,
+      10
+     ],
+     "scale": 0.55,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "p6_2",
+     "style": "pigeon_kid:cap:#1e3a8a",
+     "at": [
+      1.2,
+      0.8,
+      -10
+     ],
+     "scale": 0.55,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "p6_3",
+     "style": "pigeon_kid:beanie:#f97316",
+     "at": [
+      3.6,
+      -0.5,
+      -30
+     ],
+     "scale": 0.55,
+     "pecks": [
+      "w6"
+     ]
+    },
+    {
+     "id": "p6_4",
+     "style": "pigeon_kid:cap:#f59e0b",
+     "at": [
+      0.0,
+      -4.0,
+      0
+     ],
+     "scale": 0.55,
+     "pecks": [
+      0.5
+     ]
+    },
+    {
+     "id": "p6_5",
+     "style": "pigeon_kid",
+     "at": [
+      -2.6,
+      -5.0,
+      20
+     ],
+     "scale": 0.55,
+     "pecks": [
+      "w8"
+     ]
+    },
+    {
+     "id": "p6_6",
+     "style": "pigeon_kid:cap:#e11d48",
+     "at": [
+      2.6,
+      -5.5,
+      -20
+     ],
+     "scale": 0.55,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "EX-SNITCHES",
+     "pos": [
+      0,
+      -2.0,
+      5.2
+     ],
+     "color": "#facc15",
+     "show": "w8",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 2.8,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and my little sister Lily snitches on me for everything.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     1.4,
+     0.5,
+     0
+    ],
+    "lily": [
+     -6,
+     1.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0.05
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "walk",
+     "at": "w4",
+     "to": [
+      -3.0,
+      0.8
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "turn",
+     "at": "w6",
+     "yaw": 40
+    },
+    {
+     "who": "lily",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      1.4,
+      0.5
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w6",
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "turn",
+     "at": "w6",
+     "yaw": -35
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w7",
+     "pose": "facepalm",
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TATTLE #1",
+     "over": "lily",
+     "color": "#f472b6",
+     "show": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "lily",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "But here's the thing nobody remembers.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "think",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "If you tell a grown-up to keep someone safe, that's not snitching.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     -2.2,
+     0.5,
+     35
+    ],
+    "mom": [
+     2.2,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "point",
+     "at": 0.05,
+     "xy": [
+      -8,
+      6
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w8"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w9",
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w10",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w10",
+     [
+      0,
+      0.5,
+      4.0
+     ],
+     6
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w10",
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "NOT SNITCHING",
+     "pos": [
+      0,
+      0.5,
+      6.6
+     ],
+     "color": "#22c55e",
+     "show": "w10",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Yesterday I ate the last slice of cake.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "cake"
+    },
+    {
+     "who": "andy",
+     "do": "eat",
+     "at": "w2"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Lily ran straight to Mom.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -6,
+     -2.0,
+     -70
+    ],
+    "mom": [
+     2.8,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.4,
+      0.8
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Mom, Andy ate the cake!",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -3.2,
+     0.5,
+     30
+    ],
+    "mom": [
+     0,
+     -1.4,
+     0
+    ],
+    "andy": [
+     3.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "point",
+     "at": 0.05,
+     "xy": [
+      3.2,
+      0.5
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "cake"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNITCH!",
+     "over": "lily",
+     "color": "#ef4444",
+     "show": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "ate": "Lily is telling on Andy; he already ate it"
+   }
+  },
+  {
+   "text": "Poof.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "l13"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "l13",
+     "style": "pigeon_kid:bow:#f472b6",
+     "at": "lily",
+     "scale": 0.55,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My sister was a pigeon.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     2.2,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "face": "shock"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "l14",
+     "style": "pigeon_kid:bow:#f472b6",
+     "at": [
+      -1.6,
+      0.8,
+      30
+     ],
+     "scale": 0.55,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      {
+       "x": -1.6,
+       "y": 0.8,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then the neighbor's cat saw her.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "l15",
+     "style": "pigeon_kid:bow:#f472b6",
+     "at": [
+      -2.2,
+      1.5,
+      20
+     ],
+     "scale": 0.55,
+     "pecks": [
+      0.2
+     ]
+    },
+    {
+     "id": "c15",
+     "style": "cat",
+     "at": [
+      3.0,
+      -1.0,
+      140
+     ],
+     "scale": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      {
+       "x": 3.0,
+       "y": -1.0,
+       "yaw": 0
+      },
+      {
+       "x": -2.2,
+       "y": 1.5,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": 2.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The cat crouched.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "c16",
+     "style": "cat:crouch",
+     "at": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.8,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": 1.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Its tail twitched.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "c17",
+     "style": "cat:crouch",
+     "at": [
+      0,
+      0.8,
+      60
+     ],
+     "scale": 0.8,
+     "z_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w1",
+       0.15
+      ],
+      [
+       "w2",
+       0
+      ],
+      [
+       "w2+0.2",
+       0.15
+      ]
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.8,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": 1.8,
+     "az": -40
+    }
+   ]
+  },
+  {
+   "text": "Lily flapped, but brand new pigeons can't really fly.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "l18",
+     "style": "pigeon_kid:flap:bow:#f472b6",
+     "at": [
+      0,
+      1.0,
+      10
+     ],
+     "scale": 0.55,
+     "z_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w1",
+       1.2
+      ],
+      [
+       "w3",
+       0.0
+      ],
+      [
+       "w5",
+       0.9
+      ],
+      [
+       "w7",
+       0.0
+      ]
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.2,
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.4
+    ]
+   ],
+   "not_shown": {
+    "fly": "the line says she can't fly: she flaps and hops"
+   }
+  },
+  {
+   "text": "The cat chased her down the driveway.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "l19",
+     "style": "pigeon_kid:flap:bow:#f472b6",
+     "at": [
+      -6,
+      -6,
+      30
+     ],
+     "scale": 0.55,
+     "walk": [
+      [
+       0,
+       1.0,
+       2.0
+      ]
+     ],
+     "speed": 4.5,
+     "hover": 0.2
+    },
+    {
+     "id": "c19",
+     "style": "cat",
+     "at": [
+      -9,
+      -10,
+      35
+     ],
+     "scale": 0.8,
+     "walk": [
+      [
+       0.4,
+       -1.5,
+       -1.0
+      ]
+     ],
+     "speed": 4.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -2.0,
+      "y": -2.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 2.4,
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "I had one choice.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "If I told Mom, I might turn into a pigeon too.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     1.6,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a21",
+     "style": "pigeon_kid:beanie:#dc2626",
+     "at": [
+      -1.8,
+      0.8,
+      25
+     ],
+     "scale": 0.5,
+     "show": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.4
+    ]
+   ],
+   "signs": [
+    {
+     "text": "ME?!",
+     "pos": [
+      -1.8,
+      0.8,
+      3.6
+     ],
+     "color": "#facc15",
+     "show": "w6",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      {
+       "x": -1.8,
+       "y": 0.8,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I ran inside anyway.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -3,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      1.0
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Mom!",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "both_arms_up",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Lily's in trouble, the cat's gonna get her!",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.2,
+     0.5,
+     30
+    ],
+    "mom": [
+     2.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "point",
+     "at": 0.05,
+     "xy": [
+      -9,
+      -6
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_face",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "cat": "Andy is telling Mom indoors; the cat is outside"
+   }
+  },
+  {
+   "text": "I closed my eyes and waited for the poof.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.05,
+     "face": "sleep"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w3",
+     "pose": "cover",
+     "face": "sleep"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Instead, sparkles.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w1",
+     [
+      0,
+      0.5,
+      3.0
+     ],
+     8
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Telling to keep someone safe isn't snitching.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.2,
+     0.5,
+     30
+    ],
+    "mom": [
+     2.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NOT SNITCHING",
+     "pos": [
+      0,
+      0.5,
+      6.6
+     ],
+     "color": "#22c55e",
+     "show": "w4",
+     "size": 0.6
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     [
+      0,
+      0.5,
+      4.0
+     ],
+     5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Lily popped back into a kid, right in front of the cat.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -1.4,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "unturkey",
+     "at": "w1",
+     "id": "l28"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "turn",
+     "at": "w8",
+     "yaw": 60
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hips",
+     "face": "angry"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "l28",
+     "style": "pigeon_kid:bow:#f472b6",
+     "at": [
+      -1.4,
+      1.0,
+      30
+     ],
+     "scale": 0.55,
+     "hide": "w1"
+    },
+    {
+     "id": "c28",
+     "style": "cat:crouch",
+     "at": [
+      2.4,
+      0.0,
+      -70
+     ],
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.7
+    ],
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      {
+       "x": 2.4,
+       "y": 0.0,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "popped": "she poofs back from a pigeon into a kid"
+   }
+  },
+  {
+   "text": "The cat ran away.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -2.0,
+     1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "smug"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "c29",
+     "style": "cat",
+     "at": [
+      1.6,
+      0.5,
+      150
+     ],
+     "scale": 0.8,
+     "walk": [
+      [
+       0.2,
+       6.0,
+       -9.0
+      ]
+     ],
+     "speed": 7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.2,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      {
+       "x": 2.0,
+       "y": -1.5,
+       "yaw": 0
+      }
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "ran": "the cat runs off fast (creature path)"
+   }
+  },
+  {
+   "text": "Lily hugged me so tight.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -1.6,
+     0.5,
+     60
+    ],
+    "andy": [
+     1.6,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hug",
+     "at": 0.05,
+     "to": "andy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then she turned to Mom.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -2.4,
+     0.5,
+     30
+    ],
+    "andy": [
+     0.2,
+     -0.8,
+     0
+    ],
+    "mom": [
+     2.6,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "turn",
+     "at": "w2",
+     "yaw": 60
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "andy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Mom, Andy ate the cake!",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -3.2,
+     0.5,
+     30
+    ],
+    "mom": [
+     0,
+     -1.4,
+     0
+    ],
+    "andy": [
+     3.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "point",
+     "at": 0.05,
+     "xy": [
+      3.2,
+      0.5
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNITCH!",
+     "over": "lily",
+     "color": "#ef4444",
+     "show": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "cake": "Lily repeats her old snitch line; the cake is long gone",
+    "ate": "Lily repeats her old snitch line"
+   }
+  },
+  {
+   "text": "Poof.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "l33"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "l33",
+     "style": "pigeon_kid:bow:#f472b6",
+     "at": "lily",
+     "scale": 0.55,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Coo.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     2.0,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "facepalm",
+     "face": "sad"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "l34",
+     "style": "pigeon_kid:bow:#f472b6",
+     "at": [
+      -1.4,
+      0.8,
+      30
+     ],
+     "scale": 0.55,
+     "pecks": [
+      0.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      {
+       "x": -1.4,
+       "y": 0.8,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  }
+ ]
+}

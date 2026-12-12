@@ -241,7 +241,8 @@
     "pigeons"
    ],
    "need": [
-    "creature:pigeon"
+    "creature:pigeon",
+    "creature:pigeon_kid"
    ]
   },
   {
@@ -1157,6 +1158,25 @@
    ],
    "need": [
     "prop:clock"
+   ]
+  },
+  {
+   "words": [
+    "cat",
+    "cats",
+    "kitty"
+   ],
+   "need": [
+    "creature:cat"
+   ]
+  },
+  {
+   "words": [
+    "cake"
+   ],
+   "need": [
+    "prop:cake",
+    "held:cake"
    ]
   }
  ]

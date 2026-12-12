@@ -10,6 +10,11 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
   backpack    a hungry monster school backpack with a toothy mouth (homework video). "backpack:sleep" = calm,
               eyes and mouth shut; "backpack:#hex" sets the colour. Scale 1 is kid-sized, 0.45 a normal backpack
+  pigeon_kid  a chunky cartoon pigeon (a kid turned into one; plain "pigeon" is the older turkey-shaped one), kid-sized
+              at scale 1 (use 0.45-0.6): grey, shiny green/purple neck, big eyes. "pigeon_kid:flap" flaps its wings;
+              "pigeon_kid:bow:#f472b6" a bow, ":beanie:#dc2626" a beanie, ":cap:#1e3a8a" a cap (they combine)
+  cat         a sneaky orange tabby with pointy ears, stripes and a tall tail (scale 0.8); "cat:crouch" = low, ready
+              to pounce; "cat:#hex" sets the coat
   pixel       a kid turned into a glitchy low-res video-game sprite of big cubes (cheat video).
               "pixel:#shirt:#pants:#skin[:#hair]" sets the colours (default red shirt, dark jeans). Scale 1 is kid-sized
 
@@ -20,7 +25,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel", "pigeon_kid", "cat")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -288,6 +293,73 @@ def pixel(k, shirt="#dc2626", pants="#1f2a44", skin="#f5c89a", hair=None, seed=7
               bevel=0.02)
 
 
+def pigeon(k, flap=False, hat=None, color=None):
+    """Chunky cartoon pigeon, ~4 studs tall at scale 1, faces +y."""
+    import bpy
+    grey, dark, light = "#9aa3b2", "#5f6878", "#c9d0db"
+    k.sphere(1.0, (0, -0.1, 1.75), grey, scale=(1.05, 1.3, 1.0), rough=0.6)                   # round body
+    k.sphere(0.75, (0, 0.55, 1.6), light, scale=(0.9, 0.7, 0.95), rough=0.6)                  # pale chest
+    k.box((1.1, 1.0, 0.9), (0, 0.75, 2.75), "#4f8a6e", bevel=0.35, rough=0.25)               # shiny green neck
+    k.box((1.12, 0.6, 0.35), (0, 0.9, 2.5), "#7c5ca8", bevel=0.15, rough=0.25)               # purple band
+    k.box((1.05, 1.05, 1.0), (0, 0.95, 3.55), dark, bevel=0.4, rough=0.55)                    # head
+    k.box((0.32, 0.55, 0.26), (0, 1.65, 3.4), "#f59e0b", bevel=0.1)                          # beak
+    k.box((0.3, 0.2, 0.14), (0, 1.38, 3.62), "#f1f5f9", bevel=0.05)                          # nose bump
+    _eyes(k, 0.3, 1.42, 3.72, r=0.24)
+    k.box((1.1, 0.6, 0.25), (0, -1.45, 1.55), dark, rot=(20, 0, 0), bevel=0.1)                # tail fan
+    for sx in (-1, 1):
+        k.box((0.18, 0.18, 0.75), (sx * 0.38, 0.15, 0.45), "#f472b6", bevel=0.05)             # pink legs
+        k.box((0.45, 0.6, 0.12), (sx * 0.38, 0.35, 0.07), "#f472b6", bevel=0.04)              # feet
+        if not flap:                                                                          # folded wings
+            k.box((0.3, 1.5, 0.95), (sx * 1.0, -0.25, 1.85), dark, rot=(-12, 0, 0), bevel=0.12)
+    if flap:                                       # wing pivots: sets.prop() beats them (named bugwing_*)
+        for sx, nm in ((-1, "L"), (1, "R")):
+            piv = bpy.data.objects.new("bugwing_" + nm, None)
+            bpy.context.scene.collection.objects.link(piv)
+            piv.parent = k.root
+            piv.location = (sx * 0.85, -0.1, 2.1)
+            piv["side"] = sx
+            for j, (L, c) in enumerate(((1.6, dark), (1.2, grey))):
+                w = k.box((L, 1.2 - 0.25 * j, 0.14), (0, 0, 0), c, bevel=0.06)
+                w.parent = piv
+                w.location = (sx * L / 2, -0.1 * j, 0.05 * j)
+    c = color or "#f472b6"
+    if hat == "bow":
+        for sx in (-1, 1):
+            k.box((0.5, 0.2, 0.42), (sx * 0.3, 0.8, 4.12), c, rot=(0, sx * 20, 0), bevel=0.1)
+        k.sphere(0.15, (0, 0.8, 4.12), c)
+    elif hat == "beanie":
+        k.box((1.15, 1.15, 0.5), (0, 0.95, 4.1), c, bevel=0.22)
+        for sx in (-1, 1):
+            k.sphere(0.2, (sx * 0.4, 0.95, 4.4), c)
+    elif hat == "cap":
+        k.box((1.12, 1.12, 0.38), (0, 0.9, 4.1), c, bevel=0.15)
+        k.box((0.9, 0.7, 0.08), (0, 1.6, 3.98), c, bevel=0.03)
+
+
+def cat(k, coat="#f59e0b", crouch=False):
+    """Sneaky orange tabby, faces +y. crouch=True: low body, raised rump, ready to pounce."""
+    st, belly = "#b45309", "#fde68a"
+    lift = 0.0 if not crouch else -0.45
+    k.box((1.2, 2.5, 1.1), (0, 0, 1.45 + lift), coat, rot=((-8 if crouch else 0), 0, 0), bevel=0.35)     # body
+    for y in (-0.7, 0.0, 0.7):
+        k.box((1.24, 0.22, 0.6), (0, y, 1.85 + lift), st, bevel=0.08)                         # stripes
+    hz = 2.3 + (lift * 0.9)
+    k.box((1.25, 1.1, 1.05), (0, 1.5, hz), coat, bevel=0.35)                                  # head
+    k.box((0.65, 0.35, 0.4), (0, 2.05, hz - 0.25), belly, bevel=0.15)                          # muzzle
+    k.sphere(0.1, (0, 2.22, hz - 0.1), "#f472b6")                                              # nose
+    for sx in (-1, 1):
+        k.box((0.42, 0.25, 0.55), (sx * 0.4, 1.4, hz + 0.68), coat, rot=(0, sx * 18, 0), bevel=0.06)   # ears
+        k.box((0.22, 0.1, 0.3), (sx * 0.4, 1.52, hz + 0.62), "#f9a8d4", rot=(0, sx * 18, 0), bevel=0.03)
+        k.sphere(0.2, (sx * 0.3, 2.03, hz + 0.12), "#84cc16", scale=(1, 0.5, 1.2), rough=0.2)        # green eyes
+        k.box((0.07, 0.04, 0.3), (sx * 0.3, 2.13, hz + 0.12), "#111111", bevel=0.01)                  # slit pupils
+        k.box((0.6, 0.03, 0.03), (sx * 0.55, 2.2, hz - 0.22), "#ffffff", rot=(0, sx * 10, 0), bevel=0.0)  # whiskers
+        for y in (0.85, -0.85):
+            k.box((0.35, 0.35, 0.95 + lift), (sx * 0.38, y, (0.95 + lift) / 2), coat, bevel=0.1)       # legs
+            k.box((0.4, 0.45, 0.16), (sx * 0.38, y + 0.08, 0.08), belly, bevel=0.06)                   # paws
+    k.box((0.24, 0.24, 1.6), (0, -1.4, 2.4 + lift), coat, rot=(-15, 0, 0), bevel=0.1)        # tall tail
+    k.box((0.26, 0.26, 0.35), (0, -1.6, 3.15 + lift), st, rot=(-15, 0, 0), bevel=0.1)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -305,6 +377,13 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         queen(k)
     elif style == "dog":
         dog(k)
+    elif style == "pigeon_kid":                      # "pigeon_kid", "pigeon_kid:flap", "pigeon_kid:bow:#f472b6", "pigeon_kid:flap:cap:#hex"
+        opts = arg.split(":") if arg else []
+        pigeon(k, flap="flap" in opts, hat=next((o for o in opts if o in ("bow", "beanie", "cap")), None),
+               color=next((o for o in opts if o.startswith("#")), None))
+    elif style == "cat":                             # "cat", "cat:crouch", "cat:#9ca3af"
+        opts = arg.split(":") if arg else []
+        cat(k, coat=next((o for o in opts if o.startswith("#")), "#f59e0b"), crouch="crouch" in opts)
     elif style == "backpack":                        # "backpack", "backpack:sleep", "backpack:#16a34a"
         opts = arg.split(":") if arg else []
         backpack(k, color=next((o for o in opts if o.startswith("#")), "#2563eb"), sleep="sleep" in opts)
