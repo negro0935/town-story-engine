@@ -481,6 +481,8 @@ def _make_hole(aname):
 
 
 for aname in rigs:
+    if data.get("no_holes"):                      # plan "holes": false (bows and dips never open the floor)
+        break
     if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
         _make_hole(aname)
 

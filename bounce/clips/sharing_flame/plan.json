@@ -526,20 +526,44 @@
    "do": [
     {
      "who": "mom",
-     "do": "hold",
+     "do": "pose",
      "at": 0,
+     "pose": {
+      "rarm.swing": 85
+     }
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 85
+     }
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 85
+     }
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0.2,
      "item": "umbrella"
     },
     {
      "who": "ben",
      "do": "hold",
-     "at": 0,
+     "at": 0.2,
      "item": "umbrella"
     },
     {
      "who": "mia",
      "do": "hold",
-     "at": 0,
+     "at": 0.2,
      "item": "umbrella"
     },
     {
@@ -583,7 +607,7 @@
       "ben",
       "mia"
      ],
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 0
     }
@@ -727,8 +751,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 0,
-     "world_az": true
+     "az": -15
     },
     {
      "at": "w8",
@@ -848,8 +871,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 0,
-     "world_az": true
+     "az": -15
     },
     {
      "at": "w9",
@@ -2914,8 +2936,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 0,
-     "world_az": true
+     "az": -15
     }
    ]
   },
@@ -4315,5 +4336,6 @@
    ]
   }
  ],
- "flames": 1.0
+ "flames": 1.0,
+ "holes": false
 }

@@ -496,6 +496,8 @@ def build_beat(plan, i):
         if name in actors:
             actors[name].bug_start = float(st)
             bug_to(actors[name], 0.0, float(st), 0.0)
+    if plan.p.get("holes") is False:                   # plan "holes": false = no floor pits under dips/bows
+        S.no_holes = True
     if plan.p.get("flames") is not None:                # plan "flames": 1.0 = everyone has a head flame this size
         S.flames = float(b.get("flames_all", plan.p["flames"]))
         FLAME_DEFAULT[0] = S.flames

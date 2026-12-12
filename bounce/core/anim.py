@@ -725,6 +725,8 @@ class Scene:
         extra = {"look": self.look} if self.look else {}
         if self.flames is not None:
             extra["flames"] = self.flames
+        if getattr(self, "no_holes", False):
+            extra["no_holes"] = True
         return dict(name=self.name, fps=fps, set=self.set, frames=frames, **extra, joint_order=JOINT_ORDER,
                     actors={a.name: a.avatar for a in self.actors},
                     captions=self.captions, effects=self.effects, props=self.props, events=self.events(),
