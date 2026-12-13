@@ -11,3 +11,10 @@ cast_lineup.png
 
 # your own recording notes
 FILMING_NOTES.md
+
+# blocky-shorts-phone: made while rendering
+blocky_projects/*/chunks/
+blocky_projects/*/stills/
+blocky_projects/*/voice.wav
+blocky_projects/*/*.mp4
+blocky_projects/*/.models/

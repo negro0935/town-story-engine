@@ -1,0 +1,1525 @@
+{
+ "fps": 30,
+ "duration": 28.0,
+ "words": [
+  {
+   "w": "In",
+   "s": 0.05,
+   "e": 0.321,
+   "sent": 0
+  },
+  {
+   "w": "this",
+   "s": 0.351,
+   "e": 0.648,
+   "sent": 0
+  },
+  {
+   "w": "world,",
+   "s": 0.681,
+   "e": 0.991,
+   "sent": 0
+  },
+  {
+   "w": "every",
+   "s": 1.175,
+   "e": 1.782,
+   "sent": 0
+  },
+  {
+   "w": "lie",
+   "s": 1.849,
+   "e": 2.12,
+   "sent": 0
+  },
+  {
+   "w": "adds",
+   "s": 2.151,
+   "e": 2.447,
+   "sent": 0
+  },
+  {
+   "w": "a",
+   "s": 2.48,
+   "e": 2.739,
+   "sent": 0
+  },
+  {
+   "w": "brick",
+   "s": 2.767,
+   "e": 3.077,
+   "sent": 0
+  },
+  {
+   "w": "to",
+   "s": 3.112,
+   "e": 3.383,
+   "sent": 0
+  },
+  {
+   "w": "your",
+   "s": 3.413,
+   "e": 3.684,
+   "sent": 0
+  },
+  {
+   "w": "backpack.",
+   "s": 3.714,
+   "e": 4.211,
+   "sent": 0
+  },
+  {
+   "w": "Max",
+   "s": 4.616,
+   "e": 4.9,
+   "sent": 1
+  },
+  {
+   "w": "said",
+   "s": 4.932,
+   "e": 5.216,
+   "sent": 1
+  },
+  {
+   "w": "he",
+   "s": 5.247,
+   "e": 5.518,
+   "sent": 1
+  },
+  {
+   "w": "did",
+   "s": 5.548,
+   "e": 5.832,
+   "sent": 1
+  },
+  {
+   "w": "his",
+   "s": 5.864,
+   "e": 6.148,
+   "sent": 1
+  },
+  {
+   "w": "homework.",
+   "s": 6.179,
+   "e": 6.825,
+   "sent": 1
+  },
+  {
+   "w": "One",
+   "s": 7.247,
+   "e": 7.518,
+   "sent": 2
+  },
+  {
+   "w": "brick.",
+   "s": 7.548,
+   "e": 7.858,
+   "sent": 2
+  },
+  {
+   "w": "He",
+   "s": 8.242,
+   "e": 8.513,
+   "sent": 3
+  },
+  {
+   "w": "told",
+   "s": 8.543,
+   "e": 8.84,
+   "sent": 3
+  },
+  {
+   "w": "the",
+   "s": 8.873,
+   "e": 9.157,
+   "sent": 3
+  },
+  {
+   "w": "shopkeeper",
+   "s": 9.189,
+   "e": 9.847,
+   "sent": 3
+  },
+  {
+   "w": "the",
+   "s": 9.92,
+   "e": 10.204,
+   "sent": 3
+  },
+  {
+   "w": "money",
+   "s": 10.236,
+   "e": 10.681,
+   "sent": 3
+  },
+  {
+   "w": "was",
+   "s": 10.73,
+   "e": 11.014,
+   "sent": 3
+  },
+  {
+   "w": "his.",
+   "s": 11.046,
+   "e": 11.33,
+   "sent": 3
+  },
+  {
+   "w": "Three",
+   "s": 11.712,
+   "e": 12.008,
+   "sent": 4
+  },
+  {
+   "w": "bricks.",
+   "s": 12.041,
+   "e": 12.364,
+   "sent": 4
+  },
+  {
+   "w": "By",
+   "s": 12.75,
+   "e": 13.021,
+   "sent": 5
+  },
+  {
+   "w": "night,",
+   "s": 13.051,
+   "e": 13.361,
+   "sent": 5
+  },
+  {
+   "w": "he",
+   "s": 13.545,
+   "e": 13.816,
+   "sent": 5
+  },
+  {
+   "w": "could",
+   "s": 13.847,
+   "e": 14.144,
+   "sent": 5
+  },
+  {
+   "w": "barely",
+   "s": 14.176,
+   "e": 14.796,
+   "sent": 5
+  },
+  {
+   "w": "stand.",
+   "s": 14.865,
+   "e": 15.175,
+   "sent": 5
+  },
+  {
+   "w": "Then",
+   "s": 15.559,
+   "e": 15.856,
+   "sent": 6
+  },
+  {
+   "w": "Mia",
+   "s": 15.889,
+   "e": 16.16,
+   "sent": 6
+  },
+  {
+   "w": "got",
+   "s": 16.19,
+   "e": 16.474,
+   "sent": 6
+  },
+  {
+   "w": "blamed",
+   "s": 16.506,
+   "e": 16.816,
+   "sent": 6
+  },
+  {
+   "w": "for",
+   "s": 16.85,
+   "e": 17.134,
+   "sent": 6
+  },
+  {
+   "w": "something",
+   "s": 17.166,
+   "e": 17.824,
+   "sent": 6
+  },
+  {
+   "w": "Max",
+   "s": 17.897,
+   "e": 18.181,
+   "sent": 6
+  },
+  {
+   "w": "did.",
+   "s": 18.213,
+   "e": 18.497,
+   "sent": 6
+  },
+  {
+   "w": "Max",
+   "s": 18.878,
+   "e": 19.162,
+   "sent": 7
+  },
+  {
+   "w": "knew",
+   "s": 19.194,
+   "e": 19.491,
+   "sent": 7
+  },
+  {
+   "w": "the",
+   "s": 19.524,
+   "e": 19.807,
+   "sent": 7
+  },
+  {
+   "w": "truth.",
+   "s": 19.839,
+   "e": 20.149,
+   "sent": 7
+  },
+  {
+   "w": "He",
+   "s": 20.533,
+   "e": 20.804,
+   "sent": 8
+  },
+  {
+   "w": "told",
+   "s": 20.834,
+   "e": 21.131,
+   "sent": 8
+  },
+  {
+   "w": "it",
+   "s": 21.164,
+   "e": 21.435,
+   "sent": 8
+  },
+  {
+   "w": "anyway.",
+   "s": 21.466,
+   "e": 22.072,
+   "sent": 8
+  },
+  {
+   "w": "The",
+   "s": 22.49,
+   "e": 22.774,
+   "sent": 9
+  },
+  {
+   "w": "bricks",
+   "s": 22.805,
+   "e": 23.128,
+   "sent": 9
+  },
+  {
+   "w": "fell",
+   "s": 23.164,
+   "e": 23.461,
+   "sent": 9
+  },
+  {
+   "w": "off,",
+   "s": 23.494,
+   "e": 23.778,
+   "sent": 9
+  },
+  {
+   "w": "one",
+   "s": 23.959,
+   "e": 24.23,
+   "sent": 9
+  },
+  {
+   "w": "by",
+   "s": 24.26,
+   "e": 24.531,
+   "sent": 9
+  },
+  {
+   "w": "one.",
+   "s": 24.562,
+   "e": 24.833,
+   "sent": 9
+  },
+  {
+   "w": "Turns",
+   "s": 25.213,
+   "e": 25.523,
+   "sent": 10
+  },
+  {
+   "w": "out",
+   "s": 25.557,
+   "e": 25.828,
+   "sent": 10
+  },
+  {
+   "w": "the",
+   "s": 25.858,
+   "e": 26.142,
+   "sent": 10
+  },
+  {
+   "w": "truth",
+   "s": 26.174,
+   "e": 26.484,
+   "sent": 10
+  },
+  {
+   "w": "weighs",
+   "s": 26.518,
+   "e": 26.828,
+   "sent": 10
+  },
+  {
+   "w": "nothing.",
+   "s": 26.862,
+   "e": 27.346,
+   "sent": 10
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.849,
+   "w": 0,
+   "frame": "full",
+   "on": "max",
+   "angle": 30,
+   "height": "eye",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "street",
+   "set_args": {},
+   "mood": "day",
+   "beats": [
+    {
+     "t": 0.0,
+     "frame": "full",
+     "angle": 30
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max"
+   ],
+   "world_angle": false,
+   "lock": false
+  },
+  {
+   "t0": 1.849,
+   "t1": 4.616,
+   "w": 4,
+   "frame": "medium",
+   "on": "max",
+   "angle": 145,
+   "height": "high",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "street",
+   "set_args": {},
+   "mood": "day",
+   "beats": [
+    {
+     "t": 1.849,
+     "frame": "medium",
+     "angle": 145
+    },
+    {
+     "t": 3.112,
+     "frame": "medium",
+     "angle": 145
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max"
+   ],
+   "world_angle": false,
+   "lock": true
+  },
+  {
+   "t0": 4.616,
+   "t1": 7.247,
+   "w": 11,
+   "frame": "two",
+   "on": [
+    "max",
+    "dad"
+   ],
+   "angle": 20,
+   "height": "eye",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "room",
+   "set_args": {},
+   "mood": "day",
+   "beats": [
+    {
+     "t": 4.616,
+     "frame": "two",
+     "angle": 20
+    },
+    {
+     "t": 6.179,
+     "frame": "medium",
+     "angle": -2
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "dad"
+   ],
+   "world_angle": false,
+   "lock": false
+  },
+  {
+   "t0": 7.247,
+   "t1": 8.242,
+   "w": 17,
+   "frame": "medium",
+   "on": "max",
+   "angle": 140,
+   "height": "high",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "room",
+   "set_args": {},
+   "mood": "day",
+   "beats": [
+    {
+     "t": 7.247,
+     "frame": "medium",
+     "angle": 140
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "dad"
+   ],
+   "world_angle": false,
+   "lock": true
+  },
+  {
+   "t0": 8.242,
+   "t1": 11.712,
+   "w": 19,
+   "frame": "two",
+   "on": [
+    "max",
+    "clerk"
+   ],
+   "angle": 25,
+   "height": "eye",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "shop",
+   "set_args": {},
+   "mood": "day",
+   "beats": [
+    {
+     "t": 8.242,
+     "frame": "two",
+     "angle": 25
+    },
+    {
+     "t": 9.92,
+     "frame": "medium",
+     "angle": 3
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "clerk"
+   ],
+   "world_angle": false,
+   "lock": false
+  },
+  {
+   "t0": 11.712,
+   "t1": 12.75,
+   "w": 27,
+   "frame": "full",
+   "on": "max",
+   "angle": 140,
+   "height": "high",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "shop",
+   "set_args": {},
+   "mood": "day",
+   "beats": [
+    {
+     "t": 11.712,
+     "frame": "full",
+     "angle": 140
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "clerk"
+   ],
+   "world_angle": false,
+   "lock": true
+  },
+  {
+   "t0": 12.75,
+   "t1": 15.559,
+   "w": 29,
+   "frame": "full",
+   "on": "max",
+   "angle": 40,
+   "height": "high",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "room",
+   "set_args": {},
+   "mood": "night",
+   "beats": [
+    {
+     "t": 12.75,
+     "frame": "full",
+     "angle": 40
+    },
+    {
+     "t": 14.176,
+     "frame": "medium",
+     "angle": 18
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max"
+   ],
+   "world_angle": false,
+   "lock": false
+  },
+  {
+   "t0": 15.559,
+   "t1": 16.506,
+   "w": 35,
+   "frame": "two",
+   "on": [
+    "clerk",
+    "mia",
+    "max"
+   ],
+   "angle": 0,
+   "height": "eye",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "street",
+   "set_args": {},
+   "mood": "day",
+   "beats": [
+    {
+     "t": 15.559,
+     "frame": "two",
+     "angle": 0
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "clerk",
+    "mia"
+   ],
+   "world_angle": false,
+   "lock": false
+  },
+  {
+   "t0": 16.506,
+   "t1": 17.166,
+   "w": 38,
+   "frame": "close",
+   "on": "mia",
+   "angle": -10,
+   "height": "eye",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "street",
+   "set_args": {},
+   "mood": "day",
+   "beats": [
+    {
+     "t": 16.506,
+     "frame": "close",
+     "angle": -10
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "clerk",
+    "mia"
+   ],
+   "world_angle": false,
+   "lock": true
+  },
+  {
+   "t0": 17.166,
+   "t1": 18.878,
+   "w": 40,
+   "frame": "medium",
+   "on": "max",
+   "angle": 18,
+   "height": "eye",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "street",
+   "set_args": {},
+   "mood": "day",
+   "beats": [
+    {
+     "t": 17.166,
+     "frame": "medium",
+     "angle": 18
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "clerk",
+    "mia"
+   ],
+   "world_angle": false,
+   "lock": true
+  },
+  {
+   "t0": 18.878,
+   "t1": 20.533,
+   "w": 43,
+   "frame": "close",
+   "on": "max",
+   "angle": 12,
+   "height": "eye",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "street",
+   "set_args": {},
+   "mood": "day",
+   "beats": [
+    {
+     "t": 18.878,
+     "frame": "close",
+     "angle": 12
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "clerk",
+    "mia"
+   ],
+   "world_angle": false,
+   "lock": true
+  },
+  {
+   "t0": 20.533,
+   "t1": 22.49,
+   "w": 47,
+   "frame": "two",
+   "on": [
+    "clerk",
+    "max"
+   ],
+   "angle": 18,
+   "height": "eye",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "street",
+   "set_args": {},
+   "mood": "golden",
+   "beats": [
+    {
+     "t": 20.533,
+     "frame": "two",
+     "angle": 18
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "clerk",
+    "mia"
+   ],
+   "world_angle": false,
+   "lock": true
+  },
+  {
+   "t0": 22.49,
+   "t1": 25.213,
+   "w": 51,
+   "frame": "full",
+   "on": "max",
+   "angle": 80,
+   "height": "eye",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "street",
+   "set_args": {},
+   "mood": "golden",
+   "beats": [
+    {
+     "t": 22.49,
+     "frame": "full",
+     "angle": 80
+    },
+    {
+     "t": 23.959,
+     "frame": "full",
+     "angle": 80
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "clerk",
+    "mia"
+   ],
+   "world_angle": true,
+   "lock": true
+  },
+  {
+   "t0": 25.213,
+   "t1": 28.0,
+   "w": 58,
+   "frame": "two",
+   "on": [
+    "max",
+    "mia"
+   ],
+   "angle": 10,
+   "height": "eye",
+   "fov": 50,
+   "dist": 1.0,
+   "at": null,
+   "set": "street",
+   "set_args": {},
+   "mood": "golden",
+   "beats": [
+    {
+     "t": 25.213,
+     "frame": "two",
+     "angle": 10
+    },
+    {
+     "t": 26.518,
+     "frame": "medium",
+     "angle": -12
+    }
+   ],
+   "fg": true,
+   "cast": [
+    "max",
+    "mia"
+   ],
+   "world_angle": false,
+   "lock": false
+  }
+ ],
+ "cast": {
+  "max": {
+   "look": "teen",
+   "at": "left",
+   "face": "cam",
+   "over": {
+    "acc": [
+     "backpack"
+    ],
+    "backpack": "#3a5fa8",
+    "bricks": 0
+   }
+  },
+  "dad": {
+   "look": "dad",
+   "at": "right",
+   "face": "max",
+   "hold": "book"
+  },
+  "clerk": {
+   "look": "clerk",
+   "at": "right",
+   "face": "max"
+  },
+  "mia": {
+   "look": "girl",
+   "at": "right",
+   "face": "max"
+  }
+ },
+ "events": [
+  {
+   "w": 0,
+   "who": "max",
+   "act": "walk",
+   "to": "center",
+   "t": 0.05
+  },
+  {
+   "w": 3,
+   "who": "max",
+   "look": "cam",
+   "expr": "smile",
+   "t": 1.175
+  },
+  {
+   "w": 6,
+   "who": "max",
+   "wear": {
+    "bricks": 1
+   },
+   "expr": "o",
+   "t": 2.48
+  },
+  {
+   "w": 8,
+   "who": "max",
+   "act": "shrug",
+   "expr": "worried",
+   "t": 3.112
+  },
+  {
+   "w": 11,
+   "who": "max",
+   "act": "teleport",
+   "to": [
+    -0.7,
+    0.4
+   ],
+   "face": "dad",
+   "t": 4.616
+  },
+  {
+   "w": 11,
+   "who": "dad",
+   "act": "teleport",
+   "to": [
+    0.7,
+    0.2
+   ],
+   "face": "max",
+   "expr": "neutral",
+   "t": 4.616
+  },
+  {
+   "w": 12,
+   "who": "max",
+   "act": "shrug",
+   "expr": "sly",
+   "say": [
+    12,
+    16
+   ],
+   "t": 4.932
+  },
+  {
+   "w": 14,
+   "who": "dad",
+   "act": "nod",
+   "expr": "smile",
+   "t": 5.548
+  },
+  {
+   "w": 17,
+   "who": "max",
+   "act": "pop",
+   "expr": "worried",
+   "t": 7.247
+  },
+  {
+   "w": 19,
+   "who": "max",
+   "act": "teleport",
+   "to": [
+    2.9,
+    0.5
+   ],
+   "face": "clerk",
+   "hold": "money",
+   "t": 8.242
+  },
+  {
+   "w": 19,
+   "who": "clerk",
+   "act": "teleport",
+   "to": [
+    1.8,
+    -0.7
+   ],
+   "face": "max",
+   "expr": "neutral",
+   "t": 8.242
+  },
+  {
+   "w": 20,
+   "who": "max",
+   "say": [
+    20,
+    26
+   ],
+   "expr": "sly",
+   "t": 8.543
+  },
+  {
+   "w": 24,
+   "who": "clerk",
+   "act": "shrug",
+   "expr": "smile",
+   "t": 10.236
+  },
+  {
+   "w": 27,
+   "who": "max",
+   "wear": {
+    "bricks": 3
+   },
+   "act": "stagger",
+   "expr": "worried",
+   "hold": null,
+   "t": 11.712
+  },
+  {
+   "w": 29,
+   "who": "max",
+   "act": "teleport",
+   "to": [
+    -1.6,
+    -0.5
+   ],
+   "face": 40,
+   "expr": "sad",
+   "t": 12.75
+  },
+  {
+   "w": 29,
+   "who": "max",
+   "act": "stagger",
+   "dur": 1.6,
+   "t": 12.75
+  },
+  {
+   "w": 33,
+   "who": "max",
+   "act": "sit",
+   "h": 0.62,
+   "expr": "sad",
+   "t": 14.176
+  },
+  {
+   "w": 35,
+   "who": "clerk",
+   "act": "teleport",
+   "to": [
+    -0.6,
+    0.2
+   ],
+   "face": "mia",
+   "expr": "angry",
+   "t": 15.559
+  },
+  {
+   "w": 35,
+   "who": "mia",
+   "act": "teleport",
+   "to": [
+    0.8,
+    0.5
+   ],
+   "face": 25,
+   "expr": "worried",
+   "t": 15.559
+  },
+  {
+   "w": 35,
+   "who": "max",
+   "act": "teleport",
+   "to": [
+    -2.0,
+    1.0
+   ],
+   "face": "mia",
+   "expr": "worried",
+   "t": 15.559
+  },
+  {
+   "w": 36,
+   "who": "clerk",
+   "act": "point_fwd",
+   "side": "R",
+   "dur": 2.0,
+   "t": 15.889
+  },
+  {
+   "w": 38,
+   "who": "mia",
+   "act": "recoil",
+   "expr": "shock",
+   "look": "clerk",
+   "t": 16.506
+  },
+  {
+   "w": 40,
+   "who": "max",
+   "look": "mia",
+   "expr": "worried",
+   "t": 17.166
+  },
+  {
+   "w": 43,
+   "who": "max",
+   "look": "cam",
+   "expr": "sad",
+   "t": 18.878
+  },
+  {
+   "w": 45,
+   "who": "max",
+   "expr": "angry",
+   "act": "nod",
+   "t": 19.524
+  },
+  {
+   "w": 47,
+   "who": "max",
+   "act": "teleport",
+   "to": [
+    -1.6,
+    0.8
+   ],
+   "face": "clerk",
+   "t": 20.533
+  },
+  {
+   "w": 48,
+   "who": "max",
+   "act": "confess",
+   "expr": "neutral",
+   "say": [
+    48,
+    50
+   ],
+   "hands": false,
+   "t": 20.834
+  },
+  {
+   "w": 48,
+   "who": "clerk",
+   "look": "max",
+   "expr": "o",
+   "t": 20.834
+  },
+  {
+   "w": 48,
+   "who": "mia",
+   "look": "max",
+   "expr": "o",
+   "t": 20.834
+  },
+  {
+   "w": 51,
+   "who": "max",
+   "act": "walk",
+   "to": [
+    -1.2,
+    2.6
+   ],
+   "face": "cam",
+   "t": 22.49
+  },
+  {
+   "w": 52,
+   "who": "max",
+   "act": "drop",
+   "n": 3,
+   "expr": "o",
+   "t": 22.805
+  },
+  {
+   "w": 55,
+   "who": "max",
+   "act": "pop",
+   "expr": "grin",
+   "t": 23.959
+  },
+  {
+   "w": 58,
+   "who": "max",
+   "act": "teleport",
+   "to": [
+    -0.6,
+    0.7
+   ],
+   "face": "cam",
+   "expr": "joy",
+   "t": 25.213
+  },
+  {
+   "w": 58,
+   "who": "mia",
+   "act": "teleport",
+   "to": [
+    0.6,
+    0.6
+   ],
+   "face": -30,
+   "expr": "joy",
+   "t": 25.213
+  },
+  {
+   "w": 59,
+   "who": "max",
+   "act": "cheer",
+   "look": "mia",
+   "t": 25.557
+  },
+  {
+   "w": 60,
+   "who": "mia",
+   "act": "cheer",
+   "jump": false,
+   "look": "max",
+   "t": 25.858
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.0,
+   "words": [
+    "In",
+    "this"
+   ],
+   "e": 0.614
+  },
+  {
+   "s": 0.614,
+   "words": [
+    "world,"
+   ],
+   "e": 1.108
+  },
+  {
+   "s": 1.108,
+   "words": [
+    "every"
+   ],
+   "e": 1.782
+  },
+  {
+   "s": 1.782,
+   "words": [
+    "lie",
+    "adds"
+   ],
+   "e": 2.413
+  },
+  {
+   "s": 2.413,
+   "words": [
+    "a",
+    "brick"
+   ],
+   "e": 3.045
+  },
+  {
+   "s": 3.045,
+   "words": [
+    "to",
+    "your"
+   ],
+   "e": 3.647
+  },
+  {
+   "s": 3.647,
+   "words": [
+    "backpack."
+   ],
+   "e": 4.549
+  },
+  {
+   "s": 4.549,
+   "words": [
+    "Max",
+    "said"
+   ],
+   "e": 5.18
+  },
+  {
+   "s": 5.18,
+   "words": [
+    "he",
+    "did"
+   ],
+   "e": 5.797
+  },
+  {
+   "s": 5.797,
+   "words": [
+    "his"
+   ],
+   "e": 6.112
+  },
+  {
+   "s": 6.112,
+   "words": [
+    "homework."
+   ],
+   "e": 7.18
+  },
+  {
+   "s": 7.18,
+   "words": [
+    "One",
+    "brick."
+   ],
+   "e": 8.175
+  },
+  {
+   "s": 8.175,
+   "words": [
+    "He",
+    "told"
+   ],
+   "e": 8.806
+  },
+  {
+   "s": 8.806,
+   "words": [
+    "the"
+   ],
+   "e": 9.122
+  },
+  {
+   "s": 9.122,
+   "words": [
+    "shopkeeper"
+   ],
+   "e": 9.853
+  },
+  {
+   "s": 9.853,
+   "words": [
+    "the",
+    "money"
+   ],
+   "e": 10.663
+  },
+  {
+   "s": 10.663,
+   "words": [
+    "was",
+    "his."
+   ],
+   "e": 11.645
+  },
+  {
+   "s": 11.645,
+   "words": [
+    "Three"
+   ],
+   "e": 11.974
+  },
+  {
+   "s": 11.974,
+   "words": [
+    "bricks."
+   ],
+   "e": 12.683
+  },
+  {
+   "s": 12.683,
+   "words": [
+    "By",
+    "night,"
+   ],
+   "e": 13.478
+  },
+  {
+   "s": 13.478,
+   "words": [
+    "he",
+    "could"
+   ],
+   "e": 14.109
+  },
+  {
+   "s": 14.109,
+   "words": [
+    "barely"
+   ],
+   "e": 14.798
+  },
+  {
+   "s": 14.798,
+   "words": [
+    "stand."
+   ],
+   "e": 15.492
+  },
+  {
+   "s": 15.492,
+   "words": [
+    "Then",
+    "Mia"
+   ],
+   "e": 16.123
+  },
+  {
+   "s": 16.123,
+   "words": [
+    "got",
+    "blamed"
+   ],
+   "e": 16.783
+  },
+  {
+   "s": 16.783,
+   "words": [
+    "for"
+   ],
+   "e": 17.099
+  },
+  {
+   "s": 17.099,
+   "words": [
+    "something"
+   ],
+   "e": 17.83
+  },
+  {
+   "s": 17.83,
+   "words": [
+    "Max",
+    "did."
+   ],
+   "e": 18.811
+  },
+  {
+   "s": 18.811,
+   "words": [
+    "Max",
+    "knew"
+   ],
+   "e": 19.457
+  },
+  {
+   "s": 19.457,
+   "words": [
+    "the",
+    "truth."
+   ],
+   "e": 20.466
+  },
+  {
+   "s": 20.466,
+   "words": [
+    "He",
+    "told"
+   ],
+   "e": 21.097
+  },
+  {
+   "s": 21.097,
+   "words": [
+    "it",
+    "anyway."
+   ],
+   "e": 22.423
+  },
+  {
+   "s": 22.423,
+   "words": [
+    "The",
+    "bricks"
+   ],
+   "e": 23.097
+  },
+  {
+   "s": 23.097,
+   "words": [
+    "fell",
+    "off,"
+   ],
+   "e": 23.892
+  },
+  {
+   "s": 23.892,
+   "words": [
+    "one",
+    "by"
+   ],
+   "e": 24.495
+  },
+  {
+   "s": 24.495,
+   "words": [
+    "one."
+   ],
+   "e": 25.146
+  },
+  {
+   "s": 25.146,
+   "words": [
+    "Turns"
+   ],
+   "e": 25.49
+  },
+  {
+   "s": 25.49,
+   "words": [
+    "out",
+    "the"
+   ],
+   "e": 26.107
+  },
+  {
+   "s": 26.107,
+   "words": [
+    "truth"
+   ],
+   "e": 26.451
+  },
+  {
+   "s": 26.451,
+   "words": [
+    "weighs"
+   ],
+   "e": 26.795
+  },
+  {
+   "s": 26.795,
+   "words": [
+    "nothing."
+   ],
+   "e": 28.0
+  }
+ ],
+ "props": [],
+ "lowercase": true
+}
