@@ -18,3 +18,5 @@ blocky_projects/*/stills/
 blocky_projects/*/voice.wav
 blocky_projects/*/*.mp4
 blocky_projects/*/.models/
+blocky_projects/*/.cache/
+blocky_projects/*/render_info.json
