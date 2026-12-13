@@ -1,0 +1,4 @@
+# exact versions tested (Windows / Python 3.12 clean install, all checks passed). Needs Python 3.12+.
+skia-python==144.1
+numpy==2.5.5
+imageio-ffmpeg==0.8.2
