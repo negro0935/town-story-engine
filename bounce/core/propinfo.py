@@ -113,6 +113,7 @@ SEATS = {
     "school_front": {"bench": (30.0, 3.9, 0.0, 1.6)},
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
+    "driveway": {"step": (0.0, 0.0, 0.0, 1.0)},     # add the step block: {"pos": [0, -0.3, 0], "size": [3.2, 1.6, 1.0]}
 }
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66
 

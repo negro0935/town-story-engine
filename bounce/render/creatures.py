@@ -17,6 +17,9 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
               to pounce; "cat:#hex" sets the coat
   snowman     a kid-sized snowman (flame video): coal eyes, carrot nose, stick arms. "snowman:scarf:#dc2626" adds a
               scarf, ":drip" makes it melt (drips + puddle, slumped), ":hat" a top hat (they combine)
+  ghost       a kid turned into a glowing white sheet ghost (ghost video), kid-sized at scale 1, floats (use "hover").
+              "ghost:sad" = sad mouth, "ghost:cap:#hex" / "ghost:bow:#hex" / "ghost:beanie:#hex" a hat so you can
+              tell who it is (they combine)
   roof_snow   a snow blanket for the driveway garage roof (place at [0, -26, 0], yaw 0); hide it to "melt" it
   pixel       a kid turned into a glitchy low-res video-game sprite of big cubes (cheat video).
               "pixel:#shirt:#pants:#skin[:#hair]" sets the colours (default red shirt, dark jeans). Scale 1 is kid-sized
@@ -28,7 +31,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel", "pigeon_kid", "cat", "snowman", "roof_snow")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel", "pigeon_kid", "cat", "snowman", "roof_snow", "ghost")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -411,6 +414,37 @@ def roof_snow(k):
               rot=(-side * 26, 0, 0), rough=0.9, bevel=0.2)
 
 
+def ghost(k, hat=None, color=None, sad=False):
+    """A sheet ghost, faces +y, ~4.6 studs tall, bottom edge at z 0.5 (floats)."""
+    w, glow = "#f8fafc", 0.6
+    k.sphere(1.25, (0, 0, 3.1), w, scale=(1, 0.95, 1.05), rough=0.6, emit=glow)          # dome head
+    k.cyl(1.25, 2.1, (0, 0, 2.05), w, r2=1.32, sides=28, rough=0.6, emit=glow)            # body
+    for i in range(8):                                                                    # wavy hem
+        a = math.radians(i * 45 + 22)
+        k.sphere(0.42, (1.18 * math.sin(a), 1.18 * math.cos(a), 1.0), w, scale=(1, 1, 1.25), rough=0.6, emit=glow)
+    for sx in (-1, 1):                                                                    # stubby arms
+        k.sphere(0.42, (sx * 1.45, 0.25, 2.35), w, scale=(1.1, 0.8, 0.7), rough=0.6, emit=glow)
+        k.sphere(0.26, (sx * 0.45, 1.13, 3.25), "#111111", scale=(0.8, 0.5, 1.3), rough=0.2)   # eyes
+        k.sphere(0.07, (sx * 0.4, 1.27, 3.4), "#ffffff", rough=0.2)
+    if sad:
+        k.torus(0.22, 0.06, (0, 1.2, 2.45), "#111111", rot=(90, 0, 0))
+        k.box((0.6, 0.3, 0.3), (0, 1.25, 2.3), w, emit=glow, bevel=0.02)                  # hide lower half: frown
+    else:
+        k.sphere(0.2, (0, 1.2, 2.55), "#111111", scale=(0.9, 0.4, 1.2), rough=0.2)        # "O" mouth
+    c = color or "#dc2626"
+    if hat == "cap":
+        k.cyl(0.95, 0.5, (0, 0, 4.2), c, sides=24)
+        k.box((1.3, 0.9, 0.1), (0, 0.95, 4.0), c, rot=(-8, 0, 0), bevel=0.03)
+    elif hat == "beanie":
+        k.sphere(1.0, (0, 0, 4.05), c, scale=(1, 1, 0.6))
+        for sx in (-1, 1):
+            k.sphere(0.25, (sx * 0.6, 0, 4.55), c)
+    elif hat == "bow":
+        k.sphere(0.35, (-0.45, 0.2, 4.25), c, scale=(1.2, 0.5, 0.8))
+        k.sphere(0.35, (0.45, 0.2, 4.25), c, scale=(1.2, 0.5, 0.8))
+        k.sphere(0.16, (0, 0.25, 4.25), c)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -441,6 +475,10 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         snowman(k, scarf=sc_, drip="drip" in opts, hat="hat" in opts)
     elif style == "roof_snow":
         roof_snow(k)
+    elif style == "ghost":                           # "ghost", "ghost:sad", "ghost:cap:#1e3a8a", "ghost:sad:bow:#f472b6"
+        opts = arg.split(":") if arg else []
+        ghost(k, hat=next((o for o in opts if o in ("cap", "beanie", "bow")), None),
+              color=next((o for o in opts if o.startswith("#")), None), sad="sad" in opts)
     elif style == "backpack":                        # "backpack", "backpack:sleep", "backpack:#16a34a"
         opts = arg.split(":") if arg else []
         backpack(k, color=next((o for o in opts if o.startswith("#")), "#2563eb"), sleep="sleep" in opts)
