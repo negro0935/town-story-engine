@@ -19,18 +19,18 @@
    ],
    "place": {
     "ben": [
-     -7,
-     0.5,
-     -90
+     0,
+     -9,
+     0
     ],
     "kai": [
+     -4.5,
      -3.5,
-     -5.5,
      15
     ],
     "mia": [
      4.5,
-     -6.0,
+     -4.0,
      -15
     ]
    },
@@ -40,8 +40,8 @@
      "do": "walk",
      "at": 0,
      "to": [
-      6.5,
-      0.5
+      0,
+      1.5
      ]
     },
     {
@@ -107,7 +107,7 @@
      "show": 0.05,
      "z": 8.6,
      "over": "ben",
-     "size": 0.7
+     "size": 1.0
     }
    ],
    "sfx": [
@@ -126,17 +126,21 @@
     {
      "at": 0,
      "on": "ben",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
-     "az": -30,
+     "az": 0,
      "follow": true
     },
     {
      "at": "w8",
-     "on": "ben",
-     "size": "medium",
+     "on": [
+      "ben",
+      "kai",
+      "mia"
+     ],
+     "size": "wide",
      "height": "chest",
-     "az": -20,
+     "az": 0,
      "follow": true
     }
    ]
@@ -1378,8 +1382,8 @@
       "fogg",
       "prop:stack"
      ],
-     "size": "medium",
-     "height": "high",
+     "size": "wide",
+     "height": "chest",
      "az": 0
     }
    ]
@@ -1619,8 +1623,8 @@
      0
     ],
     "fogg": [
-     9.5,
-     2.5,
+     6.5,
+     -5.5,
      -20
     ]
    },
@@ -1684,8 +1688,8 @@
      "do": "rock_race",
      "at": 0,
      "to": [
-      9.5,
-      2.51
+      6.5,
+      -5.49
      ],
      "dur": 6.0,
      "face": "sleep"
@@ -1742,7 +1746,7 @@
       "mia"
      ],
      "size": "medium",
-     "height": "high",
+     "height": "chest",
      "az": 0
     },
     {
