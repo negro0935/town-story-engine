@@ -1,0 +1,4064 @@
+{
+ "cast": {
+  "andy": "red",
+  "lily": "lily",
+  "ben": "ben",
+  "kai": "kai",
+  "mia": "mia",
+  "fogg": "teacher",
+  "mom": "mom",
+  "dad": "dad"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you say \"bet,\" your body has to do it.",
+   "set": "school_front",
+   "life": [
+    3,
+    1
+   ],
+   "place": {
+    "ben": [
+     -7,
+     0.5,
+     -90
+    ],
+    "kai": [
+     -3.5,
+     -5.5,
+     15
+    ],
+    "mia": [
+     4.5,
+     -6.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      6.5,
+      0.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0.1
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0.55
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 1.0
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 1.4500000000000002
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 1.9000000000000001
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 2.35
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 2.8000000000000003
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      0,
+      0.5
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": 0.05,
+     "z": 8.6,
+     "over": "ben",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "ding",
+     0.05,
+     0.45
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Ben said \"bet\" to hopping to school.",
+   "set": "school_front",
+   "life": [
+    3,
+    1
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": "w2",
+     "z": 8.6,
+     "over": "ben",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ],
+    [
+     "ding",
+     "w2",
+     0.45
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He hopped.",
+   "set": "school_front",
+   "life": [
+    1,
+    0
+   ],
+   "place": {
+    "ben": [
+     -6,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      5,
+      0.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0.05
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0.45
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0.8500000000000001
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "All.",
+   "set": "school_front",
+   "life": [
+    3,
+    1
+   ],
+   "place": {
+    "ben": [
+     -1,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0.05
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Day.",
+   "set": "school_front",
+   "life": [
+    3,
+    1
+   ],
+   "place": {
+    "ben": [
+     1,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      5,
+      0.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0.05
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Kai said \"bet\" to eating ten pizzas.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "kai": [
+     -1.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": "w4",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "kai",
+     "do": "eat",
+     "at": "w4",
+     "item": "pizza_slice"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      2.6,
+      1.2,
+      0.06
+     ],
+     "yaw": -8
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      2.6,
+      1.2,
+      0.48
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      2.6,
+      1.2,
+      0.8999999999999999
+     ],
+     "yaw": 8
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      2.6,
+      1.2,
+      1.32
+     ],
+     "yaw": -8
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      2.6,
+      1.2,
+      1.74
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      2.6,
+      1.2,
+      2.16
+     ],
+     "yaw": 8
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      2.6,
+      1.2,
+      2.58
+     ],
+     "yaw": -8
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      2.6,
+      1.2,
+      3.0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      2.6,
+      1.2,
+      3.42
+     ],
+     "yaw": 8
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizzas",
+     "pos": [
+      2.6,
+      1.2,
+      3.84
+     ],
+     "yaw": -8
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": "w2",
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.6
+    },
+    {
+     "text": "10",
+     "color": "#fb923c",
+     "show": "w5",
+     "z": 8.6,
+     "pos": [
+      2.6,
+      1.2,
+      7.4
+     ],
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ],
+    [
+     "ding",
+     "w2",
+     0.45
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "prop:pizzas"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He's on pizza number eleven.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "kai",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "#11",
+     "color": "#fb923c",
+     "show": "w4",
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Mia said \"bet\" to singing in the cafeteria.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "talk"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "talk"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.6,
+      1.4,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": "w2",
+     "z": 8.6,
+     "over": "mia",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ],
+    [
+     "ding",
+     "w2",
+     0.45
+    ],
+    [
+     "sing",
+     "w4",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "prop:microphone"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She sang for six hours.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     -4.6,
+     -1.5,
+     20
+    ],
+    "kai": [
+     4.6,
+     -1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "talk",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "dizzy",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      2.2,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "6 HOURS",
+     "color": "#a78bfa",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      0,
+      -3,
+      9.4
+     ],
+     "size": 0.55
+    }
+   ],
+   "not_shown": {
+    "sang": "Mia sings at the microphone with her arms up while the others cover their ears"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "ben",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I never, ever say that word.",
+   "set": "school_hall",
+   "life": [
+    2,
+    1
+   ],
+   "place": {
+    "andy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w4",
+     "pose": "cover",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But my little sister Lily is five.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.2,
+     0.5,
+     -20
+    ],
+    "lily": [
+     1.6,
+     0.5,
+     20
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "wave",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "color": "#f9a8d4",
+     "show": "w6",
+     "z": 8.6,
+     "over": "lily",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She says it about everything.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": "w1",
+     "z": 8.6,
+     "over": "lily",
+     "size": 0.5
+    },
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": "w4",
+     "z": 8.6,
+     "pos": [
+      -2.4,
+      0.5,
+      6.0
+     ],
+     "size": 0.45
+    },
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": "w4",
+     "z": 8.6,
+     "pos": [
+      2.4,
+      0.5,
+      6.6
+     ],
+     "size": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.7
+    ],
+    [
+     "ding",
+     "w1",
+     0.45
+    ],
+    [
+     "sparkle",
+     "w4",
+     0.7
+    ],
+    [
+     "ding",
+     "w4",
+     0.45
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Here's what most people forget.",
+   "set": "school_hall",
+   "life": [
+    2,
+    1
+   ],
+   "place": {
+    "andy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "A bet works on anybody who says it.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -2.2,
+     0.5,
+     15
+    ],
+    "dad": [
+     2.2,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "hop",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": "w2",
+     "z": 8.6,
+     "over": "dad",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ],
+    [
+     "ding",
+     "w2",
+     0.45
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Even grown-ups.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "dad",
+     "do": "hop",
+     "at": 0.05
+    },
+    {
+     "who": "dad",
+     "do": "hop",
+     "at": 0.5
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": 0,
+     "z": 8.6,
+     "over": "dad",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "That's why grown-ups never say it.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -2.2,
+     0.5,
+     15
+    ],
+    "dad": [
+     2.2,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w3",
+     "pose": "cover",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w3",
+     "pose": "cover",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Especially Mister Fogg.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "MR. FOGG",
+     "color": "#ef4444",
+     "show": "w2",
+     "z": 8.6,
+     "over": "fogg",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Every morning, he slams down a giant stack of papers.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "grin"
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_desk",
+     "name": "desk2",
+     "pos": [
+      3.4,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "homework_stack",
+     "name": "stack",
+     "pos": [
+      3.4,
+      0.2,
+      2.62
+     ],
+     "path": [
+      [
+       0,
+       3.4,
+       0.2,
+       0,
+       9.0,
+       0
+      ],
+      [
+       "w3",
+       3.4,
+       0.2,
+       0,
+       9.0,
+       0
+      ],
+      [
+       "w4",
+       3.4,
+       0.2,
+       0,
+       2.62,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "prop:stack"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Bet you can't grade all of these before lunch.\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "fogg",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      8
+     ]
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": "w8",
+     "face": "smug"
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_desk",
+     "name": "desk2",
+     "pos": [
+      3.4,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "homework_stack",
+     "name": "stack",
+     "pos": [
+      3.4,
+      0.2,
+      2.62
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "LUNCH 12:00",
+     "color": "#38bdf8",
+     "show": "w8",
+     "z": 8.6,
+     "pos": [
+      -3.5,
+      -6,
+      9.6
+     ],
+     "size": 0.5
+    }
+   ],
+   "not_shown": {
+    "lunch": "a sign reads LUNCH 12:00"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "prop:stack"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "And the whole class yells, \"Bet!\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     -7.5,
+     0.5,
+     0
+    ],
+    "kai": [
+     -2.5,
+     0.5,
+     0
+    ],
+    "mia": [
+     2.5,
+     0.5,
+     0
+    ],
+    "andy": [
+     7.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w5",
+     "pose": "cover",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": "w5",
+     "z": 8.6,
+     "over": "ben",
+     "size": 0.5
+    },
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": "w5",
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.5
+    },
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": "w5",
+     "z": 8.6,
+     "over": "mia",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.7
+    ],
+    [
+     "ding",
+     "w5",
+     0.45
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "kai",
+      "mia",
+      "andy"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then our hands start scribbling on their own, while Fogg naps in his rocking chair.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     -4.6,
+     -0.2,
+     0
+    ],
+    "kai": [
+     0,
+     -0.2,
+     0
+    ],
+    "mia": [
+     4.6,
+     -0.2,
+     0
+    ],
+    "fogg": [
+     9.5,
+     2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "ben",
+     "do": "loop",
+     "at": "w4",
+     "kind": "scrub"
+    },
+    {
+     "who": "kai",
+     "do": "loop",
+     "at": "w4",
+     "kind": "scrub"
+    },
+    {
+     "who": "mia",
+     "do": "loop",
+     "at": "w4",
+     "kind": "scrub"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w4",
+     "face": "dizzy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w4",
+     "face": "dizzy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "dizzy"
+    },
+    {
+     "who": "fogg",
+     "do": "rock_race",
+     "at": 0,
+     "to": [
+      9.5,
+      2.51
+     ],
+     "dur": 6.0,
+     "face": "sleep"
+    }
+   ],
+   "not_shown": {
+    "hands": "their hands scribble markers across the desks"
+   },
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "desk0",
+     "pos": [
+      -4.6,
+      1.6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_desk",
+     "name": "desk1",
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_desk",
+     "name": "desk2",
+     "pos": [
+      4.6,
+      1.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "snore",
+     "w10",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "kai",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Then Lily came to visit my class.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -7,
+     0.5,
+     -90
+    ],
+    "andy": [
+     4.0,
+     -2.5,
+     -20
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -0.8,
+      0.5
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "wave",
+     "at": "w4"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Fogg smiled at her.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "\"Bet you can't carry all my homework home.\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     2.4,
+     0.5,
+     -20
+    ],
+    "lily": [
+     -2.0,
+     0.5,
+     20
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "fogg",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      -5.0,
+      0.0
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework_stack",
+     "name": "homework",
+     "pos": [
+      -5.0,
+      0.0,
+      0
+     ]
+    }
+   ],
+   "not_shown": {
+    "home": "he points at the giant stack she has to take home"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "lily",
+      "prop:homework"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Bet!\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "lily",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.02,
+     0.7
+    ],
+    [
+     "ding",
+     0.02,
+     0.45
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "said Lily.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework_stack",
+     "name": "stack",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -2.2,
+       0.5,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.15,
+       -2.2,
+       0.5,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.6,
+       0,
+       0.5,
+       0,
+       4.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.1,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "prop:stack"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The stack wobbled higher than the door.",
+   "set": "school_hall",
+   "life": [
+    2,
+    1
+   ],
+   "place": {
+    "lily": [
+     -3.5,
+     0.0,
+     -90
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0.5,
+      0.0
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "terror",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework_stack",
+     "name": "stack",
+     "pos": [
+      -3.5,
+      0.0,
+      3.6
+     ],
+     "path": [
+      [
+       0.0,
+       -3.5,
+       0.5,
+       0,
+       3.6,
+       0,
+       1.6
+      ],
+      [
+       0.25,
+       -3.5,
+       0.5,
+       0,
+       3.6,
+       -7,
+       1.6
+      ],
+      [
+       0.5,
+       -3.0,
+       0.5,
+       0,
+       3.6,
+       7,
+       1.6
+      ],
+      [
+       0.75,
+       -2.5,
+       0.5,
+       0,
+       3.6,
+       -7,
+       1.6
+      ],
+      [
+       1.0,
+       -2.0,
+       0.5,
+       0,
+       3.6,
+       7,
+       1.6
+      ],
+      [
+       1.25,
+       -1.5,
+       0.5,
+       0,
+       3.6,
+       -7,
+       1.6
+      ],
+      [
+       1.5,
+       -1.0,
+       0.5,
+       0,
+       3.6,
+       7,
+       1.6
+      ],
+      [
+       1.75,
+       -0.5,
+       0.5,
+       0,
+       3.6,
+       -7,
+       1.6
+      ],
+      [
+       2.0,
+       0.0,
+       0.5,
+       0,
+       3.6,
+       7,
+       1.6
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "prop:stack"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Her little legs shook.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "terror",
+     "keep": true
+    },
+    {
+     "who": "lily",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework_stack",
+     "name": "stack",
+     "pos": [
+      0,
+      0.5,
+      3.6
+     ],
+     "path": [
+      [
+       0.0,
+       0,
+       0.5,
+       0,
+       3.6,
+       -4,
+       1.6
+      ],
+      [
+       0.1,
+       0,
+       0.5,
+       0,
+       3.45,
+       4,
+       1.6
+      ],
+      [
+       0.2,
+       0,
+       0.5,
+       0,
+       3.6,
+       -4,
+       1.6
+      ],
+      [
+       0.30000000000000004,
+       0,
+       0.5,
+       0,
+       3.45,
+       4,
+       1.6
+      ],
+      [
+       0.4,
+       0,
+       0.5,
+       0,
+       3.6,
+       -4,
+       1.6
+      ],
+      [
+       0.5,
+       0,
+       0.5,
+       0,
+       3.45,
+       4,
+       1.6
+      ],
+      [
+       0.6000000000000001,
+       0,
+       0.5,
+       0,
+       3.6,
+       -4,
+       1.6
+      ],
+      [
+       0.7000000000000001,
+       0,
+       0.5,
+       0,
+       3.45,
+       4,
+       1.6
+      ],
+      [
+       0.8,
+       0,
+       0.5,
+       0,
+       3.6,
+       -4,
+       1.6
+      ],
+      [
+       0.9,
+       0,
+       0.5,
+       0,
+       3.45,
+       4,
+       1.6
+      ],
+      [
+       1.0,
+       0,
+       0.5,
+       0,
+       3.6,
+       -4,
+       1.6
+      ],
+      [
+       1.1,
+       0,
+       0.5,
+       0,
+       3.45,
+       4,
+       1.6
+      ],
+      [
+       1.2000000000000002,
+       0,
+       0.5,
+       0,
+       3.6,
+       -4,
+       1.6
+      ],
+      [
+       1.3,
+       0,
+       0.5,
+       0,
+       3.45,
+       4,
+       1.6
+      ]
+     ]
+    }
+   ],
+   "not_shown": {
+    "shook": "the giant stack shakes over her head while she wobbles"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "prop:stack"
+     ],
+     "size": "medium",
+     "height": 2.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Fogg turned to me.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "turn",
+     "at": 0.1,
+     "yaw": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0.1,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Bet you can't save her.\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     2.2,
+     0.5,
+     -20
+    ],
+    "andy": [
+     -2.2,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "fogg",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -2.2,
+      0.5
+     ]
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": "w4",
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My mouth opened.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Be...\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I stopped.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Fogg never says \"bet.\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "NEVER SAYS IT",
+     "color": "#ef4444",
+     "show": "w1",
+     "z": 8.6,
+     "over": "fogg",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He just gets everyone else to say it.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     -4.6,
+     -0.2,
+     0
+    ],
+    "kai": [
+     0,
+     -0.2,
+     0
+    ],
+    "mia": [
+     4.6,
+     -0.2,
+     0
+    ],
+    "fogg": [
+     9.0,
+     2.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "ben",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    },
+    {
+     "who": "kai",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    },
+    {
+     "who": "mia",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "desk0",
+     "pos": [
+      -4.6,
+      1.6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_desk",
+     "name": "desk1",
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_desk",
+     "name": "desk2",
+     "pos": [
+      4.6,
+      1.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": 0,
+     "z": 8.6,
+     "over": "ben",
+     "size": 0.45
+    },
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": 0,
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.45
+    },
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": 0,
+     "z": 8.6,
+     "over": "mia",
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "kai",
+      "mia",
+      "fogg"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I walked right up to him.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -7,
+     1.5,
+     -90
+    ],
+    "fogg": [
+     3.0,
+     -2.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -0.8,
+      0.8
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "fogg"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "\"Mister Fogg, I bet even a teacher can't do every kid's homework all by himself.\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.2,
+     0.5,
+     20
+    ],
+    "fogg": [
+     2.2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "andy",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      2.2,
+      0.5
+     ]
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": "w11",
+     "face": "grin"
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework_stack",
+     "name": "homework",
+     "pos": [
+      5.6,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "fogg"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w11",
+     "on": [
+      "fogg",
+      "prop:homework"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The whole class gasped.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     -4.4,
+     0.5,
+     0
+    ],
+    "kai": [
+     0,
+     0.5,
+     0
+    ],
+    "mia": [
+     4.4,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "gasp",
+     "w3",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "kai",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Fogg laughed.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "laugh",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "\"Kid, I'm a teacher.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "fogg",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I can do anything.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Bet!\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0.4,
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "fogg",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.02,
+     0.7
+    ],
+    [
+     "ding",
+     0.02,
+     0.45
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Sparkles.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ],
+    "andy": [
+     -4.4,
+     1.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "shock",
+     "at": 0.05
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0.05,
+     "face": "terror"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.05,
+     "face": "grin"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": 0,
+     "z": 8.6,
+     "over": "fogg",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.02,
+     0.8
+    ],
+    [
+     "sparkle",
+     0.3,
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "sparkles": "sparkles burst around Fogg as the bet fires"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every paper flew off Lily and onto his desk.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -4.0,
+     0.5,
+     15
+    ],
+    "fogg": [
+     2.6,
+     -1.0,
+     -10
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "terror"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "desk",
+     "pos": [
+      2.6,
+      0.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "homework_stack",
+     "name": "paper",
+     "pos": [
+      -4.0,
+      0.5,
+      3.6
+     ],
+     "path": [
+      [
+       0,
+       -4.0,
+       0.5,
+       0,
+       3.6,
+       0,
+       1.4
+      ],
+      [
+       "w2",
+       -4.0,
+       0.5,
+       0,
+       3.6,
+       0,
+       1.4
+      ],
+      [
+       "w6",
+       -1.0,
+       0.0,
+       0,
+       8.0,
+       20,
+       1.4
+      ],
+      [
+       "w8",
+       2.6,
+       0.9,
+       0,
+       2.62,
+       0,
+       1.4
+      ]
+     ]
+    }
+   ],
+   "not_shown": {
+    "flew": "the whole stack flies through the air onto his desk"
+   },
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.6
+    ],
+    [
+     "thud",
+     "w8",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "fogg",
+      "prop:desk"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "His hands started scribbling.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "fogg",
+     "do": "loop",
+     "at": "w3",
+     "kind": "scrub"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_desk",
+     "name": "desk2",
+     "pos": [
+      3.4,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "homework_stack",
+     "name": "stack",
+     "pos": [
+      3.4,
+      0.2,
+      2.62
+     ]
+    }
+   ],
+   "not_shown": {
+    "hands": "his hand scribbles a marker nonstop"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "prop:stack"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And scribbling.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "fogg",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_desk",
+     "name": "desk2",
+     "pos": [
+      3.4,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "homework_stack",
+     "name": "stack",
+     "pos": [
+      3.4,
+      0.2,
+      2.62
+     ]
+    },
+    {
+     "prop": "homework_stack",
+     "name": "stack2",
+     "pos": [
+      -3.0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "prop": "homework_stack",
+     "name": "stack3",
+     "pos": [
+      3.2,
+      1.0,
+      0
+     ],
+     "yaw": 12
+    }
+   ],
+   "not_shown": {
+    "scribbling": "Fogg scribbles nonstop with a marker at his desk"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Lily ran over and hugged me.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -7,
+     0.5,
+     -90
+    ],
+    "andy": [
+     1.6,
+     0.5,
+     -15
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.2,
+      0.5
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "hug",
+     "at": "w4",
+     "to": "andy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 40
+    }
+   ]
+  },
+  {
+   "text": "Now Fogg does everyone's homework, every single night.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "fogg",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_desk",
+     "name": "desk2",
+     "pos": [
+      3.4,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "homework_stack",
+     "name": "stack",
+     "pos": [
+      3.4,
+      0.2,
+      2.62
+     ]
+    },
+    {
+     "prop": "homework_stack",
+     "name": "homework",
+     "pos": [
+      -3.0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      3.2,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "11:59 PM",
+     "color": "#60a5fa",
+     "show": "w7",
+     "z": 8.6,
+     "pos": [
+      0,
+      -6,
+      10.4
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "prop:homework"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And every morning, Lily hands him one more page and says, \"Bet you can't do it faster.\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -2.2,
+     0.5,
+     20
+    ],
+    "fogg": [
+     2.2,
+     0.5,
+     -20
+    ]
+   },
+   "scale": {
+    "lily": 0.72
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hold_forward",
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w10",
+     "face": "talk"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w16",
+     "face": "grin"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    }
+   ],
+   "not_shown": {
+    "hands": "Lily holds one more page out to him"
+   },
+   "props": [
+    {
+     "prop": "homework_stack",
+     "name": "stack",
+     "pos": [
+      6.0,
+      -2.5,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "fogg"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "And he always says...",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "at": "w3",
+     "pose": "facepalm",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Bet.\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "fogg": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0.2,
+     "item": "marker"
+    },
+    {
+     "who": "fogg",
+     "do": "loop",
+     "at": 0.25,
+     "kind": "scrub"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0.3,
+     "face": "dizzy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_desk",
+     "name": "desk2",
+     "pos": [
+      3.4,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "homework_stack",
+     "name": "stack",
+     "pos": [
+      3.4,
+      0.2,
+      2.62
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "BET!",
+     "color": "#22c55e",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "fogg",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.02,
+     0.7
+    ],
+    [
+     "ding",
+     0.02,
+     0.45
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "prop:stack"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ],
+ "belly": false
+}

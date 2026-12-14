@@ -750,6 +750,17 @@ def pudding_cups(k):
     k.box((0.07, 0.9, 0.07), (0.4, -0.5, 0.06), "#d1d5db", rot=(0, 0, 35), bevel=0.02)
 
 
+def school_desk(k):
+    """A student desk (top 2.5 studs high) with papers and a pencil on it."""
+    k.box((2.6, 1.9, 0.22), (0, 0, 2.5), "#d6a76a", bevel=0.05)
+    for dx in (-1.1, 1.1):
+        for dy in (-0.75, 0.75):
+            k.box((0.16, 0.16, 2.4), (dx, dy, 1.2), "#64748b", bevel=0.02)
+    for i, (dx, dy, r) in enumerate(((-0.3, 0.05, 0), (-0.1, 0.1, 10), (0.4, -0.05, -8))):
+        k.box((1.1, 1.4, 0.03), (dx, dy, 2.63 + i * 0.03), "#f8fafc", rot=(0, 0, r), bevel=0.0)
+    k.box((0.08, 0.9, 0.08), (0.8, 0.3, 2.7), "#facc15", rot=(0, 0, 30), bevel=0.02)
+
+
 def homework_stack(k):
     """A teetering tower of papers and notebooks, taller than a kid."""
     rng = random.Random(4)
@@ -851,7 +862,7 @@ def xmas_lights(k):
 
 
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
-    "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
+    "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
