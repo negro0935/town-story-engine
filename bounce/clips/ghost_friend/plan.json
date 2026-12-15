@@ -1313,9 +1313,19 @@
    "do": [
     {
      "who": "andy",
-     "do": "sleep",
+     "do": "face",
      "at": 0,
-     "on": "bed"
+     "face": "sleep"
+    }
+   ],
+   "signs": [
+    {
+     "text": "Zzz",
+     "color": "#a78bfa",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
     }
    ],
    "shots": [
@@ -1323,8 +1333,8 @@
      "at": 0,
      "on": "andy",
      "size": "medium",
-     "height": 3.0,
-     "az": -60
+     "height": "chest",
+     "az": 0
     }
    ]
   },
