@@ -264,10 +264,14 @@
    "shots": [
     {
      "at": 0,
-     "on": "prop:skateboard",
+     "on": {
+      "x": 0,
+      "y": 0.8,
+      "yaw": 0
+     },
      "size": "medium",
-     "height": 2.6,
-     "az": 0
+     "height": 3.0,
+     "az": 20
     }
    ],
    "not_shown": {
@@ -2788,9 +2792,20 @@
       "lily",
       "zoe"
      ],
-     "size": "wide",
-     "height": "chest",
+     "size": "medium",
+     "height": 5.0,
      "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "kai",
+      "lily",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
     }
    ]
   },
