@@ -794,10 +794,14 @@
    "do": [
     {
      "who": "andy",
-     "do": "pose",
+     "do": "face",
      "at": 0,
-     "pose": "hands_on_face",
      "face": "pain"
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": "w1"
     }
    ],
    "sfx": [
@@ -1721,12 +1725,12 @@
    ],
    "place": {
     "milo": [
-     -7,
+     -4.5,
      0.5,
      -90
     ],
     "principal": [
-     4.6,
+     3.8,
      -1.8,
      -30
     ]
@@ -1766,13 +1770,11 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "milo",
-      "principal"
-     ],
+     "on": "milo",
      "size": "medium",
      "height": "chest",
-     "az": 0
+     "az": -20,
+     "follow": true
     }
    ]
   },
