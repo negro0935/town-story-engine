@@ -1,0 +1,4168 @@
+{
+ "cast": {
+  "andy": "red",
+  "ivy": "ivy",
+  "mom": "mom",
+  "lady": "lunchlady",
+  "ben": "ben",
+  "jax": "jax",
+  "mia": "mia",
+  "kai": "kai",
+  "dex": "dex",
+  "theo": "theo",
+  "nora": "nora",
+  "lily": "lily",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you say \"ew,\" you turn into a bug.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "ben": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      1.0
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "ben",
+     "do": "turkey",
+     "at": "w11",
+     "id": "h0"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EW!",
+     "color": "#84cc16",
+     "show": "w6",
+     "z": 8.6,
+     "pos": [
+      0,
+      1.0,
+      7.2
+     ],
+     "size": 0.9
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "h0",
+     "style": "beetle:#16a34a",
+     "at": "ben",
+     "scale": 0.8,
+     "show": "w11",
+     "trail": "ben"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w11",
+     0.7
+    ],
+    [
+     "boing",
+     "w11",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w11",
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Ew, broccoli!\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head"
+    }
+   ],
+   "props": [
+    {
+     "prop": "broccoli_pile",
+     "name": "broc",
+     "pos": [
+      0,
+      2.6,
+      0
+     ],
+     "scale": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "EW!",
+     "color": "#84cc16",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "jax",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "prop:broc"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "jax",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "j2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "j2",
+     "style": "beetle:#2563eb",
+     "at": "jax",
+     "scale": 0.8,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Beetle.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "j3",
+     "style": "beetle:#2563eb",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 0.8,
+     "walk": [
+      [
+       0.1,
+       0.6,
+       0.8
+      ]
+     ],
+     "speed": 1
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": 2.2,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A kid stepped in mud.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "mia": [
+     -4,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0.2,
+      0.8
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "mud",
+     "name": "mud",
+     "pos": [
+      0.2,
+      0.8,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "prop:mud"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "\"Ew!\"",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EW!",
+     "color": "#84cc16",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "mia",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "mia",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "m6"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m6",
+     "style": "beetle:#facc15",
+     "at": "mia",
+     "scale": 0.8,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Another beetle.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "j7",
+     "style": "beetle:#2563eb",
+     "at": [
+      -1.8,
+      0.5,
+      25
+     ],
+     "scale": 0.8
+    },
+    {
+     "id": "m7",
+     "style": "beetle:#facc15",
+     "at": [
+      1.8,
+      0.5,
+      -25
+     ],
+     "scale": 0.8,
+     "pecks": [
+      0.3
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A kid smelled his brother's socks.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     -1.6,
+     0.5,
+     20
+    ],
+    "dex": [
+     2.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "pain"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w2",
+     "pose": "facepalm"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SOCKS",
+     "color": "#94a3b8",
+     "show": "w5",
+     "z": 8.6,
+     "over": "dex",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "socks": "his brother holds up the stinky socks (SOCKS sign)",
+    "smelled": "he gags at the smell"
+   }
+  },
+  {
+   "text": "\"Ew!\"",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EW!",
+     "color": "#84cc16",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "k10"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "k10",
+     "style": "beetle:#f59e0b",
+     "at": "kai",
+     "scale": 0.8,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now our school has more bugs than kids.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "theo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a",
+     "style": "beetle:#2563eb",
+     "at": [
+      -4.5,
+      0.5,
+      30
+     ],
+     "scale": 0.8,
+     "walk": [
+      [
+       0.1,
+       -2.5,
+       2.0
+      ]
+     ],
+     "speed": 1.2
+    },
+    {
+     "id": "b",
+     "style": "beetle:#facc15",
+     "at": [
+      4.5,
+      0.2,
+      -30
+     ],
+     "scale": 0.8,
+     "walk": [
+      [
+       0.1,
+       2.6,
+       2.2
+      ]
+     ],
+     "speed": 1.2
+    },
+    {
+     "id": "c",
+     "style": "beetle:#f59e0b",
+     "at": [
+      -3.0,
+      -3.0,
+      10
+     ],
+     "scale": 0.8
+    },
+    {
+     "id": "d",
+     "style": "beetle:#ec4899",
+     "at": [
+      3.0,
+      -3.2,
+      -10
+     ],
+     "scale": 0.8,
+     "pecks": [
+      0.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I'm the pickiest eater in town.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": "w5",
+     "item": "tray"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "PICKY",
+     "color": "#ef4444",
+     "show": "w5",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Everything is gross to me.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Tomatoes.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TOMATOES",
+     "color": "#ef4444",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "tomatoes": "a sign names it while Andy makes a face",
+    "cheese": "a sign names it while Andy makes a face",
+    "ketchup": "a sign names it while Andy makes a face"
+   }
+  },
+  {
+   "text": "Cheese.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CHEESE",
+     "color": "#facc15",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "not_shown": {
+    "tomatoes": "a sign names it while Andy makes a face",
+    "cheese": "a sign names it while Andy makes a face",
+    "ketchup": "a sign names it while Andy makes a face"
+   }
+  },
+  {
+   "text": "Even ketchup.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    }
+   ],
+   "signs": [
+    {
+     "text": "KETCHUP",
+     "color": "#dc2626",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "not_shown": {
+    "tomatoes": "a sign names it while Andy makes a face",
+    "cheese": "a sign names it while Andy makes a face",
+    "ketchup": "a sign names it while Andy makes a face"
+   }
+  },
+  {
+   "text": "At dinner, Mom made mushroom soup.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -2.4,
+     0.5,
+     20
+    ],
+    "andy": [
+     2.4,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      0,
+      -2
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "soup",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "MUSHROOM SOUP",
+     "color": "#a16207",
+     "show": "w4",
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.5,
+      7.4
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "prop:soup",
+     "size": "medium",
+     "height": 4.0,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "mushroom": "the soup bowl on the table, with a sign"
+   }
+  },
+  {
+   "text": "I almost said it.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Eeee...\"",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EEEE...",
+     "color": "#84cc16",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I swallowed it.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "andy",
+     "do": "nod",
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.3
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "swallowed": "a big gulp nod, eyes wide"
+   }
+  },
+  {
+   "text": "Here's the part nobody remembers.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      8
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "If someone says \"yum\" to a bug, it turns back into a kid.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "nora": [
+     -2.6,
+     0.5,
+     30
+    ],
+    "theo": [
+     2.0,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "unturkey",
+     "at": "w9",
+     "id": "t22"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w9",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "t22",
+     "style": "beetle:#16a34a",
+     "at": [
+      2.0,
+      0.5,
+      -20
+     ],
+     "scale": 0.8,
+     "hide": "w9"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.7
+    ],
+    [
+     "boing",
+     "w9",
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "YUM!",
+     "color": "#22c55e",
+     "show": "w3",
+     "z": 8.6,
+     "over": "nora",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      {
+       "x": 2.0,
+       "y": 0.5,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My little sister Ivy is five.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     -1.8,
+     0.5,
+     20
+    ],
+    "andy": [
+     2.2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "IVY, AGE 5",
+     "color": "#ec4899",
+     "show": "w3",
+     "z": 8.6,
+     "over": "ivy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ivy",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She hates every single vegetable.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "angry"
+    }
+   ],
+   "props": [
+    {
+     "prop": "broccoli_pile",
+     "name": "broc",
+     "on": "dining_table",
+     "x": 1.6,
+     "scale": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "vegetable": "broccoli on the table behind her"
+   }
+  },
+  {
+   "text": "One \"ew,\" and she's a bug forever.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BUG FOREVER",
+     "color": "#ef4444",
+     "show": "w5",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "bug": "the BUG FOREVER sign over scared Andy"
+   }
+  },
+  {
+   "text": "And she says \"ew\" about fifty times a day.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EW x50",
+     "color": "#84cc16",
+     "show": "w3",
+     "z": 8.6,
+     "over": "ivy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then a new lunch lady showed up.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     -7,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.3
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Her name was Miss Slop.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MISS SLOP",
+     "color": "#84cc16",
+     "show": "w3",
+     "z": 8.6,
+     "over": "lady",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She served green goop.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hold_forward",
+     "face": "evil"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GREEN GOOP",
+     "color": "#22c55e",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "lady",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "goop": "the tray she holds out, named by the sign",
+    "noodles": "the tray she holds out, named by the sign",
+    "pudding": "the tray she holds out, named by the sign",
+    "served": "the tray she holds out, named by the sign"
+   }
+  },
+  {
+   "text": "Gray noodles.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hold_forward",
+     "face": "evil"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GRAY NOODLES",
+     "color": "#9ca3af",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "lady",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "not_shown": {
+    "goop": "the tray she holds out, named by the sign",
+    "noodles": "the tray she holds out, named by the sign",
+    "pudding": "the tray she holds out, named by the sign",
+    "served": "the tray she holds out, named by the sign"
+   }
+  },
+  {
+   "text": "Fish pudding.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hold_forward",
+     "face": "evil"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FISH PUDDING",
+     "color": "#38bdf8",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "lady",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "not_shown": {
+    "goop": "the tray she holds out, named by the sign",
+    "noodles": "the tray she holds out, named by the sign",
+    "pudding": "the tray she holds out, named by the sign",
+    "served": "the tray she holds out, named by the sign"
+   }
+  },
+  {
+   "text": "Something that moved.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "crawl",
+     "style": "cootie",
+     "at": [
+      -3.4,
+      2.6,
+      90
+     ],
+     "scale": 0.35,
+     "walk": [
+      [
+       0.05,
+       -0.8,
+       2.6
+      ]
+     ],
+     "speed": 1.5
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.2,
+     0.3
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lady",
+      {
+       "x": -1.6,
+       "y": 2.6,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "moved": "a little bug crawls out of the food"
+   }
+  },
+  {
+   "text": "Kid after kid said it.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -3.6,
+     0.5,
+     20
+    ],
+    "zoe": [
+     0,
+     0.5,
+     0
+    ],
+    "dex": [
+     3.6,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "dex",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w0",
+     "face": "pain"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w1",
+     "face": "pain"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w2",
+     "face": "pain"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EW!",
+     "color": "#84cc16",
+     "show": "w1",
+     "z": 8.6,
+     "over": "lily",
+     "size": 0.7
+    },
+    {
+     "text": "EW!",
+     "color": "#84cc16",
+     "show": "w2",
+     "z": 8.6,
+     "over": "zoe",
+     "size": 0.7
+    },
+    {
+     "text": "EW!",
+     "color": "#84cc16",
+     "show": "w3",
+     "z": 8.6,
+     "over": "dex",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "zoe",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "lily",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "l34"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "l34",
+     "style": "beetle:#ec4899",
+     "at": "lily",
+     "scale": 0.8,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "zoe",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "z35"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "z35",
+     "style": "beetle:#a855f7",
+     "at": "zoe",
+     "scale": 0.8,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "dex",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "d36"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d36",
+     "style": "beetle:#14b8a6",
+     "at": "dex",
+     "scale": 0.8,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Thirty beetles in one day.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "b0",
+     "style": "beetle:#2563eb",
+     "at": [
+      -4.2,
+      0.4,
+      15
+     ],
+     "scale": 0.8,
+     "pecks": [
+      0.2
+     ]
+    },
+    {
+     "id": "b1",
+     "style": "beetle:#facc15",
+     "at": [
+      -1.4,
+      1.2,
+      -15
+     ],
+     "scale": 0.8,
+     "pecks": [
+      0.4
+     ]
+    },
+    {
+     "id": "b2",
+     "style": "beetle:#f59e0b",
+     "at": [
+      1.4,
+      1.0,
+      15
+     ],
+     "scale": 0.8,
+     "pecks": [
+      0.6000000000000001
+     ]
+    },
+    {
+     "id": "b3",
+     "style": "beetle:#ec4899",
+     "at": [
+      4.2,
+      0.3,
+      -15
+     ],
+     "scale": 0.8,
+     "pecks": [
+      0.8
+     ]
+    },
+    {
+     "id": "b4",
+     "style": "beetle:#a855f7",
+     "at": [
+      -2.8,
+      -2.6,
+      15
+     ],
+     "scale": 0.8,
+     "pecks": [
+      1.0
+     ]
+    },
+    {
+     "id": "b5",
+     "style": "beetle:#14b8a6",
+     "at": [
+      2.8,
+      -2.8,
+      -15
+     ],
+     "scale": 0.8,
+     "pecks": [
+      1.2
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "30 BEETLES",
+     "color": "#84cc16",
+     "show": "w0",
+     "z": 8.6,
+     "pos": [
+      0,
+      0,
+      7.6
+     ],
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w0",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -0.6,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 3.2,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Their empty chairs filled the cafeteria.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -18,
+      "y": 5.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 3.6,
+     "az": -30
+    }
+   ],
+   "not_shown": {
+    "chairs": "empty lunch tables, nobody sitting"
+   }
+  },
+  {
+   "text": "Miss Slop wasn't sad.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She was collecting them in a jar.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     -1.8,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      2.8,
+      0.8
+     ]
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "pos": [
+      2.8,
+      0.8,
+      0
+     ],
+     "scale": 2.2
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "c0",
+     "style": "beetle:#ec4899",
+     "at": [
+      2.0,
+      2.2,
+      -20
+     ],
+     "scale": 0.3,
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "c1",
+     "style": "beetle:#a855f7",
+     "at": [
+      2.6,
+      2.2,
+      -20
+     ],
+     "scale": 0.3,
+     "pecks": [
+      0.30000000000000004
+     ]
+    },
+    {
+     "id": "c2",
+     "style": "beetle:#14b8a6",
+     "at": [
+      3.2,
+      2.2,
+      -20
+     ],
+     "scale": 0.3,
+     "pecks": [
+      0.5
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lady",
+      "prop:jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She wanted her own bug army.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "evil"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ar0",
+     "style": "beetle:#2563eb",
+     "at": [
+      -5,
+      -2.6,
+      0
+     ],
+     "scale": 0.8
+    },
+    {
+     "id": "ar1",
+     "style": "beetle:#facc15",
+     "at": [
+      -2.5,
+      -2.6,
+      0
+     ],
+     "scale": 0.8
+    },
+    {
+     "id": "ar2",
+     "style": "beetle:#f59e0b",
+     "at": [
+      2.5,
+      -2.6,
+      0
+     ],
+     "scale": 0.8
+    },
+    {
+     "id": "ar3",
+     "style": "beetle:#ec4899",
+     "at": [
+      5,
+      -2.6,
+      0
+     ],
+     "scale": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "BUG ARMY",
+     "color": "#84cc16",
+     "show": "w5",
+     "z": 8.6,
+     "pos": [
+      0,
+      1.5,
+      7.6
+     ],
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And Ivy was next in line.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NEXT",
+     "color": "#ef4444",
+     "show": "w3",
+     "z": 8.6,
+     "over": "ivy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then Ivy got her tray.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     2.4,
+     0.5,
+     -30
+    ],
+    "ivy": [
+     -2.0,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hold_forward"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "ivy",
+     "do": "hold",
+     "at": 0.1,
+     "item": "tray"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lady",
+      "ivy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She looked at the goop.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "ivy",
+     "do": "look",
+     "at": "w1",
+     "nod": 20
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Her lip started to wiggle.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "lip": "her face starts to crumple",
+    "wiggle": "her face starts to crumple"
+   }
+  },
+  {
+   "text": "Miss Slop grabbed the jar lid.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0.6,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "evil"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "pos": [
+      2.8,
+      0.8,
+      0
+     ],
+     "scale": 2.2
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lady",
+      "prop:jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "lid": "her hands reach for the jar",
+    "grabbed": "her hands reach for the jar"
+   }
+  },
+  {
+   "text": "She was smiling.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Eeee...\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EEEE...",
+     "color": "#84cc16",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "ivy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I shoved my pizza in her mouth.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -6.0,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hold_forward"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ],
+   "not_shown": {
+    "shoved": "he rushes in with the pizza",
+    "mouth": "he holds the pizza out to her"
+   }
+  },
+  {
+   "text": "She chewed.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Her eyes lit up.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0.1,
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     [
+      0,
+      0.5,
+      4.2
+     ],
+     5
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Yum!\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "YUM!",
+     "color": "#22c55e",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "ivy",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "she yelled, right at the jar.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     -2.0,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      2.8,
+      0.8
+     ]
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "pos": [
+      2.8,
+      0.8,
+      0
+     ],
+     "scale": 2.2
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "c0",
+     "style": "beetle:#ec4899",
+     "at": [
+      2.0,
+      2.2,
+      -20
+     ],
+     "scale": 0.3
+    },
+    {
+     "id": "c1",
+     "style": "beetle:#a855f7",
+     "at": [
+      2.6,
+      2.2,
+      -20
+     ],
+     "scale": 0.3
+    },
+    {
+     "id": "c2",
+     "style": "beetle:#14b8a6",
+     "at": [
+      3.2,
+      2.2,
+      -20
+     ],
+     "scale": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ivy",
+      "prop:jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every beetle turned back into a kid.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     -3.6,
+     0.5,
+     0
+    ],
+    "zoe": [
+     0.0,
+     0.5,
+     0
+    ],
+    "dex": [
+     3.6,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "unturkey",
+     "at": "w3",
+     "id": "ulily"
+    },
+    {
+     "who": "zoe",
+     "do": "unturkey",
+     "at": "w3",
+     "id": "uzoe"
+    },
+    {
+     "who": "dex",
+     "do": "unturkey",
+     "at": "w3",
+     "id": "udex"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ulily",
+     "style": "beetle:#ec4899",
+     "at": [
+      -3.6,
+      0.5,
+      0
+     ],
+     "scale": 0.8,
+     "hide": "w3"
+    },
+    {
+     "id": "uzoe",
+     "style": "beetle:#a855f7",
+     "at": [
+      0.0,
+      0.5,
+      0
+     ],
+     "scale": 0.8,
+     "hide": "w3"
+    },
+    {
+     "id": "udex",
+     "style": "beetle:#14b8a6",
+     "at": [
+      3.6,
+      0.5,
+      0
+     ],
+     "scale": 0.8,
+     "hide": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ],
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w3",
+     [
+      -3.6,
+      0.5,
+      1.5
+     ],
+     4
+    ],
+    [
+     "sparkle",
+     "w3",
+     [
+      0.0,
+      0.5,
+      1.5
+     ],
+     4
+    ],
+    [
+     "sparkle",
+     "w3",
+     [
+      3.6,
+      0.5,
+      1.5
+     ],
+     4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "zoe",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Thirty kids tumbled out.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     -5.6,
+     0.5,
+     0
+    ],
+    "kai": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     5.6,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.16999999999999998,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.29,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "30 KIDS!",
+     "color": "#22c55e",
+     "show": "w0",
+     "z": 8.6,
+     "pos": [
+      0,
+      0,
+      7.6
+     ],
+     "size": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.3,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "tumbled": "kids bounce up all over the cafeteria"
+   }
+  },
+  {
+   "text": "Hugging.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     -2.5,
+     0.5,
+     20
+    ],
+    "zoe": [
+     2.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "hugging": "two friends throw their arms up to each other"
+   }
+  },
+  {
+   "text": "Cheering.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     -2.6,
+     0.5,
+     15
+    ],
+    "jax": [
+     2.6,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.1,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Brushing off bug legs.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": 0,
+     "pose": "scrub",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "legs": "he scrubs himself off",
+    "brushing": "he scrubs himself off",
+    "bug": "he scrubs himself off"
+   }
+  },
+  {
+   "text": "Miss Slop was furious.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.1,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Her face turned purple.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "purple": "her furious face fills the screen"
+   }
+  },
+  {
+   "text": "So I handed her a spoon.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.0,
+     0.5,
+     30
+    ],
+    "lady": [
+     2.4,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "mug"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hold_forward"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "lady"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "spoon": "he holds out a cup of her own goop",
+    "handed": "he holds out a cup of her own goop"
+   }
+  },
+  {
+   "text": "\"Try your own food.\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      6
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TRY IT!",
+     "color": "#facc15",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She took one big bite.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "eat",
+     "at": 0,
+     "item": "mug"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "bite": "she gulps from the cup"
+   }
+  },
+  {
+   "text": "\"EW!\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EW!",
+     "color": "#84cc16",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "lady",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lady",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "L65"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "L65",
+     "style": "beetle:#ffffff",
+     "at": "lady",
+     "scale": 1.0,
+     "show": 0.05,
+     "z_keys": [
+      [
+       0.05,
+       0
+      ],
+      [
+       0.4,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The biggest beetle you've ever seen.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -5.2,
+     1.6,
+     25
+    ],
+    "ivy": [
+     5.2,
+     1.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "L66",
+     "style": "beetle:#ffffff",
+     "at": [
+      0,
+      -2.5,
+      0
+     ],
+     "scale": 2.4,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 2.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now lunch is pizza every day.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "lily": [
+     -3.6,
+     0.5,
+     15
+    ],
+    "kai": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     3.6,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "eat",
+     "at": 0.0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "kai",
+     "do": "eat",
+     "at": 0.1,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "zoe",
+     "do": "eat",
+     "at": 0.2,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "PIZZA DAY",
+     "color": "#f97316",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      7.6
+     ],
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "kai",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Nobody's said \"ew\" since.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.0,
+     0.8,
+     15
+    ],
+    "ivy": [
+     2.0,
+     0.8,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "ivy",
+     "do": "eat",
+     "at": 0.1,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "L68",
+     "style": "beetle:#ffffff",
+     "at": [
+      0,
+      -5.0,
+      0
+     ],
+     "scale": 1.6,
+     "pecks": [
+      0.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "ivy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}
