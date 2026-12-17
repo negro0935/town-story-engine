@@ -387,7 +387,7 @@ def bug_to(a, t, stage, dur=0.6):
 def wrap_to(a, t, v, dur=0.8):
     """Wrapping paper (presents video): 0 none .. 0.35 the left arm .. 0.6 both arms .. 1 arms, body and legs."""
     if not hasattr(a, "wrap_keys"):
-        a.wrap_keys = [(0.0, 0.0, 0.0)]
+        a.wrap_keys = [(0.0, getattr(a, "wrap_start", 0.0), 0.0)]
     a.wrap_keys.append((t, max(0.0, min(1.0, v)), dur))
 
 
@@ -503,6 +503,10 @@ def build_beat(plan, i):
         if name in actors:
             actors[name].bug_start = float(st)
             bug_to(actors[name], 0.0, float(st), 0.0)
+    for name, st in (b.get("wraps") or {}).items():     # "wraps": {"andy": 0.6} = starts the beat that wrapped
+        if name in actors:
+            actors[name].wrap_start = float(st)
+            wrap_to(actors[name], 0.0, float(st), 0.0)
     if plan.p.get("holes") is False:                   # plan "holes": false = no floor pits under dips/bows
         S.no_holes = True
     if plan.p.get("flames") is not None:                # plan "flames": 1.0 = everyone has a head flame this size

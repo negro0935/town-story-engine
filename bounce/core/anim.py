@@ -703,7 +703,7 @@ class Scene:
                             break
                     fr["actors"][a.name]["bug"] = round(g, 4)
                 if getattr(a, "wrap_keys", None):                     # wrapping paper 0..1 (plan_story wrap)
-                    g = 0.0
+                    g = getattr(a, "wrap_start", 0.0)                 # (frames before t 0 keep the start value)
                     for (t0, val, dur) in sorted(a.wrap_keys):
                         if t >= t0 + dur:
                             g = val

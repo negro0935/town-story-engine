@@ -931,6 +931,9 @@
     0,
     0
    ],
+   "wraps": {
+    "andy": 0.15
+   },
    "place": {
     "andy": [
      0,
@@ -944,14 +947,6 @@
      "do": "face",
      "at": 0,
      "face": "shock"
-    },
-    {
-     "who": "andy",
-     "do": "wrap",
-     "at": 0,
-     "to": 0.15,
-     "dur": 0,
-     "sfx": "hit_soft_light"
     },
     {
      "who": "andy",
@@ -988,6 +983,9 @@
     0,
     0
    ],
+   "wraps": {
+    "andy": 0.35
+   },
    "place": {
     "andy": [
      0,
@@ -1001,14 +999,6 @@
      "do": "face",
      "at": 0,
      "face": "scream"
-    },
-    {
-     "who": "andy",
-     "do": "wrap",
-     "at": 0,
-     "to": 0.35,
-     "dur": 0,
-     "sfx": "hit_soft_light"
     },
     {
      "who": "andy",
@@ -1058,6 +1048,9 @@
     0,
     0
    ],
+   "wraps": {
+    "andy": 0.6
+   },
    "place": {
     "andy": [
      0,
@@ -1071,14 +1064,6 @@
      "do": "face",
      "at": 0,
      "face": "teary"
-    },
-    {
-     "who": "andy",
-     "do": "wrap",
-     "at": 0,
-     "to": 0.6,
-     "dur": 0,
-     "sfx": "hit_soft_light"
     },
     {
      "who": "andy",
@@ -1105,6 +1090,9 @@
     0,
     0
    ],
+   "wraps": {
+    "andy": 1.0
+   },
    "place": {
     "andy": [
      -8.0,
@@ -1113,14 +1101,6 @@
     ]
    },
    "do": [
-    {
-     "who": "andy",
-     "do": "wrap",
-     "at": 0,
-     "to": 1.0,
-     "dur": 0,
-     "sfx": "hit_soft_light"
-    },
     {
      "who": "andy",
      "do": "turkey",
