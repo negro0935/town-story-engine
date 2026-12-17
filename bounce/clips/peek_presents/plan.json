@@ -128,7 +128,7 @@
    }
   },
   {
-   "text": "Tyler peeked.",
+   "text": "Tyler peeked last year.",
    "set": "driveway",
    "life": [
     0,
@@ -163,7 +163,7 @@
    ],
    "signs": [
     {
-     "text": "TYLER",
+     "text": "LAST YEAR",
      "color": "#3b82f6",
      "show": 0.02,
      "z": 8.6,
@@ -243,6 +243,55 @@
      },
      "size": "medium",
      "height": 2.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He still lives on our stairs.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "stairs",
+     "name": "stairs",
+     "pos": [
+      6.0,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "t3",
+     "style": "bow_kid:#dc2626:#2563eb",
+     "at": [
+      6.0,
+      -1.5,
+      0
+     ],
+     "scale": 0.6,
+     "z_keys": [
+      [
+       0,
+       1.5
+      ]
+     ],
+     "pecks": [
+      0.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:stairs",
+     "size": "medium",
+     "height": 2.6,
      "az": 0
     }
    ]
@@ -470,13 +519,6 @@
    "shots": [
     {
      "at": 0,
-     "on": "prop:tag",
-     "size": "close",
-     "height": 1.2,
-     "az": 0
-    },
-    {
-     "at": "w2",
      "on": [
       "andy",
       "prop:tag"
@@ -491,7 +533,7 @@
    }
   },
   {
-   "text": "Then Mom said, \"Can you hold this for me?\"",
+   "text": "Then Mom said, \"Can you hold this for me real quick?\"",
    "set": "living_room",
    "life": [
     0,
@@ -499,31 +541,22 @@
    ],
    "place": {
     "mom": [
-     2.4,
-     -5.0,
-     0
+     2.6,
+     0.3,
+     -15
     ],
     "andy": [
-     -2.2,
+     -2.4,
      0.8,
-     0
+     15
     ]
    },
    "do": [
     {
      "who": "mom",
-     "do": "walk",
+     "do": "pose",
      "at": 0,
-     "to": [
-      2.4,
-      0.8
-     ]
-    },
-    {
-     "who": "mom",
-     "do": "hold",
-     "at": 0,
-     "item": "present_big"
+     "pose": "hold_forward"
     },
     {
      "who": "mom",
@@ -536,6 +569,19 @@
      "do": "face",
      "at": 0,
      "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "present_big",
+     "name": "box",
+     "pos": [
+      2.95,
+      1.6,
+      1.9
+     ],
+     "yaw": -15,
+     "scale": 0.75
     }
    ],
    "shots": [
@@ -551,11 +597,12 @@
     }
    ],
    "not_shown": {
-    "said": "Mom talks as she brings the box"
+    "said": "Mom talks",
+    "hold": "Mom holds the big box out to him"
    }
   },
   {
-   "text": "\u2026It had a hole in the side.",
+   "text": "It was huge.",
    "set": "living_room",
    "life": [
     0,
@@ -563,7 +610,120 @@
    ],
    "place": {
     "andy": [
-     -1.6,
+     -2.0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up"
+    }
+   ],
+   "props": [
+    {
+     "prop": "present_big",
+     "name": "box",
+     "pos": [
+      2.0,
+      1.0,
+      0
+     ],
+     "scale": 1.5
+    }
+   ],
+   "signs": [
+    {
+     "text": "HUGE",
+     "color": "#a855f7",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      2.0,
+      1.0,
+      6.4
+     ],
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:box"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "huge": "a box taller than Andy"
+   }
+  },
+  {
+   "text": "It had my name on it.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "present_big",
+     "name": "name",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 1.5
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANDY",
+     "color": "#ef4444",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      0,
+      2.4,
+      3.4
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:name",
+     "size": "medium",
+     "height": 2.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And it had a tiny hole in the side.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.8,
      0.8,
      0
     ]
@@ -581,18 +741,18 @@
      "prop": "present_big",
      "name": "hole",
      "pos": [
-      1.4,
-      1.4,
+      1.6,
+      1.2,
       0
      ],
-     "yaw": 0
+     "yaw": 90
     }
    ],
    "signs": [
     {
-     "text": "HOLE",
+     "text": "TINY HOLE",
      "color": "#facc15",
-     "show": "w3",
+     "show": "w5",
      "z": 8.6,
      "pos": [
       3.4,
@@ -605,10 +765,13 @@
    "shots": [
     {
      "at": 0,
-     "on": "prop:hole",
-     "size": "close",
-     "height": 1.4,
-     "az": 35
+     "on": [
+      "andy",
+      "prop:hole"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
     }
    ]
   },
@@ -672,7 +835,7 @@
    ],
    "place": {
     "andy": [
-     -1.4,
+     -1.6,
      0.8,
      15
     ]
@@ -686,16 +849,9 @@
     },
     {
      "who": "andy",
-     "do": "wrap",
-     "at": "w2",
-     "to": 0.35,
-     "dur": 0.6
-    },
-    {
-     "who": "andy",
      "do": "face",
      "at": "w2",
-     "face": "shock"
+     "face": "grin"
     }
    ],
    "props": [
@@ -717,6 +873,162 @@
       "andy",
       "prop:it"
      ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then my arm went shiny.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "andy",
+     "do": "wrap",
+     "at": "w4",
+     "to": 0.15,
+     "dur": 0.4
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then stripy.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "wrap",
+     "at": 0.05,
+     "to": 0.35,
+     "dur": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "STRIPY",
+     "color": "#e11d48",
+     "show": 0.05,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Then crinkly.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "andy",
+     "do": "wrap",
+     "at": 0.05,
+     "to": 0.6,
+     "dur": 0.4
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CRINKLE!",
+     "color": "#facc15",
+     "show": 0.05,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.1,
+     0.3
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
      "size": "medium",
      "height": "chest",
      "az": 0
@@ -750,45 +1062,14 @@
      "at": 0,
      "to": 1.0,
      "dur": 0.3
-    },
-    {
-     "who": "andy",
-     "do": "turkey",
-     "at": 0.35,
-     "id": "a11"
     }
-   ],
-   "turkeys": [
-    {
-     "id": "a11",
-     "style": "gift_kid:#e11d48:#facc15:#b91c1c",
-     "at": "andy",
-     "scale": 0.8,
-     "show": 0.35
-    }
-   ],
-   "sfx": [
-    [
-     "sparkle",
-     0.35,
-     0.7
-    ],
-    [
-     "boing",
-     0.35,
-     0.5
-    ]
    ],
    "shots": [
     {
      "at": 0,
-     "on": {
-      "x": 0,
-      "y": 0.5,
-      "yaw": 0
-     },
+     "on": "andy",
      "size": "medium",
-     "height": 2.4,
+     "height": "chest",
      "az": 0
     }
    ]
@@ -800,30 +1081,44 @@
     0,
     0
    ],
+   "place": {
+    "andy": [
+     -8.0,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "a18"
+    }
+   ],
    "turkeys": [
     {
-     "id": "a12",
+     "id": "a18",
      "style": "gift_kid:#e11d48:#facc15:#b91c1c",
-     "at": [
-      -9.6,
-      -3.4,
-      10
-     ],
+     "at": "andy",
      "scale": 0.7,
+     "show": 0.05,
      "pecks": [
-      0.4
+      0.8
      ]
-    },
-    {
-     "id": "t12",
-     "style": "bow_kid:#dc2626:#2563eb",
-     "at": [
-      -6.4,
-      -3.2,
-      -10
-     ],
-     "scale": 0.7
     }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
    ],
    "signs": [
     {
@@ -854,6 +1149,70 @@
    ],
    "not_shown": {
     "christmas": "the tree, presents, stockings and lights"
+   }
+  },
+  {
+   "text": "Tyler says hi.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a19",
+     "style": "gift_kid:#e11d48:#facc15:#b91c1c",
+     "at": [
+      -9.4,
+      -3.2,
+      10
+     ],
+     "scale": 0.7
+    },
+    {
+     "id": "t19",
+     "style": "bow_kid:#dc2626:#2563eb",
+     "at": [
+      -6.6,
+      -3.0,
+      -10
+     ],
+     "scale": 0.7,
+     "pecks": [
+      0.2,
+      0.6
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "HI!",
+     "color": "#3b82f6",
+     "show": 0.1,
+     "z": 8.6,
+     "pos": [
+      -6.6,
+      -3.0,
+      5.6
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -8,
+      "y": -3.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.4,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "says": "the bow bobs with a HI! sign"
    }
   }
  ]

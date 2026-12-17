@@ -874,10 +874,10 @@ def _wrapped(k, w, d, h, paper, stripe, ribbon, z0=0.0, stripes=True, hole=False
     rw = max(0.12, 0.12 * w)
     k.box((rw, d + 0.06, h + 0.06), (0, 0, z0 + h / 2), ribbon, rough=0.3, emit=0.15, bevel=0.0)
     k.box((w + 0.06, rw, h + 0.06), (0, 0, z0 + h / 2), ribbon, rough=0.3, emit=0.15, bevel=0.0)
-    bs = 0.32 * min(w, d) + 0.1
+    bs = 0.13 * min(w, d) + 0.04
     for sx in (-1, 1):                                                               # bow loops
-        k.sphere(bs, (sx * bs * 0.95, 0, z0 + h + bs * 0.45), ribbon, scale=(1.25, 0.55, 0.75), rough=0.3, emit=0.15)
-    k.sphere(bs * 0.45, (0, 0, z0 + h + bs * 0.4), ribbon, rough=0.3, emit=0.15)
+        k.sphere(bs, (sx * bs * 1.1, 0, z0 + h + bs * 0.55), ribbon, scale=(1.3, 0.6, 0.8), rough=0.3, emit=0.15)
+    k.sphere(bs * 0.5, (0, 0, z0 + h + bs * 0.4), ribbon, rough=0.3, emit=0.15)
     if tag:                                                                          # the gift tag (front)
         k.box((0.42 * min(1.0, w / 1.2) + 0.1, 0.04, 0.3), (w * 0.28, d / 2 + 0.05, z0 + h * 0.72), "#fff8e1",
               rot=(0, 12, 0), bevel=0.02)
@@ -926,7 +926,7 @@ def _wrapped_at(k, x, y, w, d, h, paper, stripe, ribbon):
     for i in (-1, 1):
         k.box((w * 0.12, d + 0.03, h + 0.02), (x + i * w * 0.3, y, h / 2), stripe, bevel=0.0)
     for sx in (-1, 1):
-        k.sphere(0.25, (x + sx * 0.24, y, h + 0.12), ribbon, scale=(1.25, 0.55, 0.75), emit=0.15)
+        k.sphere(0.14, (x + sx * 0.16, y, h + 0.08), ribbon, scale=(1.25, 0.6, 0.8), emit=0.15)
 
 
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
