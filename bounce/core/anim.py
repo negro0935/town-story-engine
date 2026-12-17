@@ -702,6 +702,17 @@ class Scene:
                         else:
                             break
                     fr["actors"][a.name]["bug"] = round(g, 4)
+                if getattr(a, "wrap_keys", None):                     # wrapping paper 0..1 (plan_story wrap)
+                    g = 0.0
+                    for (t0, val, dur) in sorted(a.wrap_keys):
+                        if t >= t0 + dur:
+                            g = val
+                        elif t > t0:
+                            g = g + (val - g) * (t - t0) / dur
+                            break
+                        else:
+                            break
+                    fr["actors"][a.name]["wrap"] = round(g, 4)
                 if getattr(a, "flame_keys", None):                    # head flame size (plan_story flame/flicker)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.flame_keys, key=lambda k: k[0]):

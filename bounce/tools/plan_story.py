@@ -384,6 +384,13 @@ def bug_to(a, t, stage, dur=0.6):
     a.bug_keys.append((t, max(0.0, min(3.0, stage)), dur))
 
 
+def wrap_to(a, t, v, dur=0.8):
+    """Wrapping paper (presents video): 0 none .. 0.35 the left arm .. 0.6 both arms .. 1 arms, body and legs."""
+    if not hasattr(a, "wrap_keys"):
+        a.wrap_keys = [(0.0, 0.0, 0.0)]
+    a.wrap_keys.append((t, max(0.0, min(1.0, v)), dur))
+
+
 def flame_to(a, t, v, dur=0.4):
     """Head flame size (flame video): 0 out, ~0.15 a spark, 0.5 low, 1 normal, 1.6 bright, 10+ higher than a house."""
     if not hasattr(a, "flame_keys"):
@@ -751,6 +758,13 @@ def build_beat(plan, i):
             else:
                 S.effect(t, "sfx", name="boing" if st_ < 3 else "whoosh", gain=0.6)
                 S.effect(t, "sparkle", pos=(px, py, 5.2 if st_ < 3 else 3.5), n=2, area=0.8)
+            reactions.append((t, a))
+        elif verb == "wrap":                         # {"to": 0.35 left arm | 0.6 arms | 1 all, "dur"}: shiny paper stripes
+            v = float(d.get("to", 0.35))
+            wrap_to(a, t, v, d.get("dur", 0.8))
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            S.effect(t, "sfx", name=d.get("sfx", "sparkle"), gain=0.6)
+            S.effect(t, "sparkle", pos=(px, py, 3.5), n=4, area=1.4)
             reactions.append((t, a))
         elif verb == "flame":                        # {"to": size, "dur"}: the head flame grows / shrinks
             v = float(d.get("to", 1.0))

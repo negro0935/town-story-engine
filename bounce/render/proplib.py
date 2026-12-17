@@ -861,12 +861,80 @@ def xmas_lights(k):
         k.box((0.12, 0.12, 0.12), (x, y, z), wire, bevel=0.0)
 
 
+def _wrapped(k, w, d, h, paper, stripe, ribbon, z0=0.0, stripes=True, hole=False, tag=True):
+    """A wrapped present w x d x h (base at z0): striped paper, a ribbon cross, a bow on top, a gift tag."""
+    k.box((w, d, h), (0, 0, z0 + h / 2), paper, rough=0.35, bevel=0.04)
+    if stripes:                                                                      # diagonal-look stripes
+        n = max(3, int(w / 0.45))
+        for i in range(n):
+            x = -w / 2 + (i + 0.5) * w / n
+            if abs(x) < 0.18 * w:
+                continue
+            k.box((w / n * 0.35, d + 0.03, h + 0.02), (x, 0, z0 + h / 2), stripe, rough=0.3, bevel=0.0)
+    rw = max(0.12, 0.12 * w)
+    k.box((rw, d + 0.06, h + 0.06), (0, 0, z0 + h / 2), ribbon, rough=0.3, emit=0.15, bevel=0.0)
+    k.box((w + 0.06, rw, h + 0.06), (0, 0, z0 + h / 2), ribbon, rough=0.3, emit=0.15, bevel=0.0)
+    bs = 0.32 * min(w, d) + 0.1
+    for sx in (-1, 1):                                                               # bow loops
+        k.sphere(bs, (sx * bs * 0.95, 0, z0 + h + bs * 0.45), ribbon, scale=(1.25, 0.55, 0.75), rough=0.3, emit=0.15)
+    k.sphere(bs * 0.45, (0, 0, z0 + h + bs * 0.4), ribbon, rough=0.3, emit=0.15)
+    if tag:                                                                          # the gift tag (front)
+        k.box((0.42 * min(1.0, w / 1.2) + 0.1, 0.04, 0.3), (w * 0.28, d / 2 + 0.05, z0 + h * 0.72), "#fff8e1",
+              rot=(0, 12, 0), bevel=0.02)
+        k.box((0.06, 0.05, 0.06), (w * 0.2, d / 2 + 0.06, z0 + h * 0.8), ribbon, bevel=0.0)
+    if hole:                                                                         # a torn hole in the side (+x)
+        k.box((0.05, d * 0.42, h * 0.36), (w / 2 + 0.01, -d * 0.12, z0 + h * 0.45), "#111111", rough=0.9, bevel=0.0)
+        for j, (dy, dz) in enumerate(((-0.25, 0.22), (0.22, -0.2), (0.25, 0.18), (-0.2, -0.22))):
+            k.box((0.06, 0.25, 0.18), (w / 2 + 0.04, -d * 0.12 + dy * d * 0.8, z0 + h * 0.45 + dz * h * 0.8), paper,
+                  rot=(j * 35, 0, 0), bevel=0.0)
+
+
+def present(k):
+    """A wrapped Christmas present, held (in hand, ~1 stud) or placed under the tree."""
+    _wrapped(k, 1.1, 1.0, 0.95, "#dc2626", "#fef2f2", "#facc15")
+
+
+def present_green(k):
+    _wrapped(k, 1.3, 1.1, 0.8, "#16a34a", "#dcfce7", "#ef4444")
+
+
+def present_blue(k):
+    _wrapped(k, 0.9, 0.9, 1.2, "#2563eb", "#dbeafe", "#f8fafc")
+
+
+def present_big(k):
+    """Mom's huge present with Andy's name tag and a hole torn in its side (+x side). Held in front with both arms
+    ('hand'), or placed on the floor."""
+    _wrapped(k, 2.6, 2.2, 2.2, "#7c3aed", "#facc15", "#ef4444", hole=True)
+
+
+def present_pile(k):
+    """Presents piled under the tree (place at the tree's foot)."""
+    for (x, y, w, d, h, c, st, rb) in ((-1.6, 0.6, 1.2, 1.0, 0.9, "#dc2626", "#fef2f2", "#facc15"),
+                                       (0.0, 1.0, 1.5, 1.2, 1.1, "#2563eb", "#dbeafe", "#f8fafc"),
+                                       (1.6, 0.5, 1.0, 1.0, 0.8, "#16a34a", "#dcfce7", "#ef4444"),
+                                       (-0.6, -0.6, 1.0, 0.9, 0.7, "#f59e0b", "#fff7ed", "#7c3aed"),
+                                       (0.9, -0.5, 0.9, 0.8, 1.0, "#db2777", "#fce7f3", "#facc15")):
+        _wrapped_at(k, x, y, w, d, h, c, st, rb)
+
+
+def _wrapped_at(k, x, y, w, d, h, paper, stripe, ribbon):
+    k.box((w, d, h), (x, y, h / 2), paper, rough=0.35, bevel=0.04)
+    rw = 0.14
+    k.box((rw, d + 0.06, h + 0.06), (x, y, h / 2), ribbon, emit=0.15, bevel=0.0)
+    k.box((w + 0.06, rw, h + 0.06), (x, y, h / 2), ribbon, emit=0.15, bevel=0.0)
+    for i in (-1, 1):
+        k.box((w * 0.12, d + 0.03, h + 0.02), (x + i * w * 0.3, y, h / 2), stripe, bevel=0.0)
+    for sx in (-1, 1):
+        k.sphere(0.25, (x + sx * 0.24, y, h + 0.12), ribbon, scale=(1.25, 0.55, 0.75), emit=0.15)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile").split()}
 
 
 def build(name, parent=None):

@@ -20,6 +20,9 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   ghost       a kid turned into a glowing white sheet ghost (ghost video), kid-sized at scale 1, floats (use "hover").
               "ghost:sad" = sad mouth, "ghost:cap:#hex" / "ghost:bow:#hex" / "ghost:beanie:#hex" a hat so you can
               tell who it is (they combine)
+  gift_kid    a kid wrapped up as a present (presents video), kid-sized at scale 1: striped paper, ribbon, bow, worried
+              eyes in front. "gift_kid:#paper:#ribbon[:#hair]"
+  bow_kid     a kid turned into a giant striped bow with a face. "bow_kid:#ribbon[:#cap]"
   roof_snow   a snow blanket for the driveway garage roof (place at [0, -26, 0], yaw 0); hide it to "melt" it
   pixel       a kid turned into a glitchy low-res video-game sprite of big cubes (cheat video).
               "pixel:#shirt:#pants:#skin[:#hair]" sets the colours (default red shirt, dark jeans). Scale 1 is kid-sized
@@ -31,7 +34,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel", "pigeon_kid", "cat", "snowman", "roof_snow", "ghost")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel", "pigeon_kid", "cat", "snowman", "roof_snow", "ghost", "gift_kid", "bow_kid")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -445,6 +448,56 @@ def ghost(k, hat=None, color=None, sad=False):
         k.sphere(0.16, (0, 0.25, 4.25), c)
 
 
+def gift_kid(k, paper="#dc2626", ribbon="#facc15", stripe="#fef2f2", hair=None):
+    """A kid wrapped up as a present (presents video): a kid-tall box in striped paper with a ribbon cross and a big
+    bow on top, worried cartoon eyes peeking out of the front. ~4.8 studs tall, faces +y."""
+    w, d, h = 2.4, 1.8, 4.0
+    k.box((w, d, h), (0, 0, h / 2), paper, rough=0.3, bevel=0.06)
+    for i in range(6):                                                               # candy stripes
+        z = 0.35 + i * 0.68
+        k.box((w + 0.03, d + 0.03, 0.22), (0, 0, z), stripe, rot=(0, 18, 0), rough=0.3, bevel=0.0)
+    k.box((0.32, d + 0.08, h + 0.08), (0, 0, h / 2), ribbon, rough=0.25, emit=0.2, bevel=0.0)
+    k.box((w + 0.08, 0.32, h + 0.08), (0, 0, h / 2), ribbon, rough=0.25, emit=0.2, bevel=0.0)
+    for sx in (-1, 1):
+        k.sphere(0.62, (sx * 0.62, 0, h + 0.32), ribbon, scale=(1.3, 0.55, 0.8), rough=0.25, emit=0.2)
+        k.box((0.3, 0.1, 0.9), (sx * 0.35, 0.15, h - 0.2), ribbon, rot=(0, sx * 25, 0), emit=0.2, bevel=0.0)
+    k.sphere(0.3, (0, 0, h + 0.3), ribbon, rough=0.25, emit=0.2)
+    if hair:                                                                         # a tuft of the kid's hair
+        k.sphere(0.4, (0.75, -0.1, h + 0.15), hair, scale=(1.2, 1, 0.6))
+    fz = h * 0.72                                                                    # face in a paper "window"
+    k.box((1.6, 0.06, 0.95), (-0.62, d / 2 + 0.02, fz), "#f5c89a", rot=(0, 0, 0), bevel=0.03)
+    for sx in (-1, 1):
+        x = -0.62 + sx * 0.38
+        k.sphere(0.27, (x, d / 2 + 0.08, fz + 0.05), "#ffffff", scale=(1, 0.4, 1.1), rough=0.2)
+        k.sphere(0.13, (x + 0.03, d / 2 + 0.17, fz + 0.02), "#111111", scale=(1, 0.4, 1.1), rough=0.2)
+        k.sphere(0.04, (x + 0.07, d / 2 + 0.22, fz + 0.09), "#ffffff", rough=0.2)
+        k.box((0.36, 0.05, 0.07), (x, d / 2 + 0.08, fz + 0.4), "#3b2414", rot=(0, sx * -14, 0), bevel=0.0)  # worried brows
+    k.box((0.3, 0.05, 0.08), (-0.62, d / 2 + 0.08, fz - 0.33), "#7f1d1d", bevel=0.02)  # small "o" mouth
+    k.box((0.7, 0.05, 0.5), (0.65, d / 2 + 0.06, h * 0.62), "#fff8e1", rot=(0, 10, 0), bevel=0.02)  # gift tag
+
+
+def bow_kid(k, ribbon="#dc2626", stripe="#f8fafc", hat=None):
+    """A kid turned into a giant striped bow (presents video): two big loops, two tails, a knot with a face.
+    Kid-sized at scale 1 (~4 studs tall), faces +y, stands on its tails."""
+    zc = 2.8
+    for sx in (-1, 1):
+        k.sphere(1.0, (sx * 1.15, 0, zc + 0.25), ribbon, scale=(1.25, 0.45, 0.85), rough=0.25, emit=0.15)
+        for j in range(3):                                                           # stripes on the loops
+            k.box((0.16, 0.92, 1.4), (sx * (0.55 + j * 0.55), 0, zc + 0.25), stripe, rot=(0, sx * 18, 0), rough=0.25,
+                  bevel=0.0)
+        k.box((0.55, 0.3, 2.3), (sx * 0.6, 0, zc - 1.45), ribbon, rot=(0, sx * -18, 0), rough=0.25, emit=0.15)  # tails
+        k.box((0.16, 0.33, 2.2), (sx * 0.6, 0, zc - 1.45), stripe, rot=(0, sx * -18, 0), rough=0.25, bevel=0.0)
+        k.box((0.6, 0.32, 0.35), (sx * 0.98, 0, 0.18), ribbon, rot=(0, sx * -18, 0), rough=0.25)   # notched feet
+    k.sphere(0.72, (0, 0.05, zc), ribbon, scale=(1, 0.7, 1.05), rough=0.25, emit=0.15)                    # knot
+    for sx in (-1, 1):
+        k.sphere(0.2, (sx * 0.24, 0.5, zc + 0.12), "#ffffff", scale=(1, 0.4, 1.15), rough=0.2)
+        k.sphere(0.1, (sx * 0.24 + 0.02, 0.57, zc + 0.1), "#111111", scale=(1, 0.4, 1.1), rough=0.2)
+    k.sphere(0.11, (0, 0.53, zc - 0.25), "#111111", scale=(1.2, 0.4, 0.8), rough=0.2)                     # "o" mouth
+    if hat:
+        k.cyl(0.55, 0.35, (0, 0, zc + 0.85), hat, sides=20)
+        k.box((0.8, 0.55, 0.08), (0, 0.5, zc + 0.72), hat, rot=(-8, 0, 0), bevel=0.03)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -486,6 +539,13 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         cols = [o for o in (arg.split(":") if arg else []) if o.startswith("#")]
         dflt = ["#dc2626", "#1f2a44", "#f5c89a"]
         pixel(k, *(cols + dflt[len(cols):])[:3], hair=cols[3] if len(cols) > 3 else None)
+    elif style == "gift_kid":                        # "gift_kid", "gift_kid:#paper:#ribbon[:#hair]"
+        cols = [o for o in (arg.split(":") if arg else []) if o.startswith("#")]
+        gift_kid(k, paper=cols[0] if cols else "#dc2626", ribbon=cols[1] if len(cols) > 1 else "#facc15",
+                 hair=cols[2] if len(cols) > 2 else None)
+    elif style == "bow_kid":                         # "bow_kid", "bow_kid:#ribbon[:#cap]"
+        cols = [o for o in (arg.split(":") if arg else []) if o.startswith("#")]
+        bow_kid(k, ribbon=cols[0] if cols else "#dc2626", hat=cols[1] if len(cols) > 1 else None)
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)

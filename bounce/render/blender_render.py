@@ -312,6 +312,52 @@ for aname, rig in rigs.items():
         _bug_kit(aname, rig)
 
 
+# wrapping paper (presents video, 2026-12-17): baked "wrap" 0..1; shiny striped bands climb the arms, body, legs
+WRAPS = {}
+
+
+def _wrap_kit(aname, rig):
+    from mathutils import Vector as _V
+    red = bsets.mat("wrap_red", "#e11d48", 0.15)
+    wht = bsets.mat("wrap_white", "#fff7f7", 0.15)
+    gold = bsets.emit_mat("wrap_gold", "#facc15", 0.6)
+    bands = []
+    plan = [("Left Arm", 0.0, 0.35), ("Right Arm", 0.3, 0.6), ("Torso", 0.5, 0.8), ("Left Leg", 0.7, 1.0),
+            ("Right Leg", 0.72, 1.0)]
+    for part, u0, u1 in plan:
+        ob = rig["parts"].get(part)
+        if ob is None:
+            continue
+        bb = [_V(c) for c in ob.bound_box]
+        lo = _V((min(c.x for c in bb), min(c.y for c in bb), min(c.z for c in bb)))
+        hi = _V((max(c.x for c in bb), max(c.y for c in bb), max(c.z for c in bb)))
+        n = 8
+        hz = (hi.z - lo.z) / n
+        for j in range(n):
+            bpy.ops.mesh.primitive_cube_add(size=1.0)
+            b = bpy.context.active_object
+            b.name = "%s_wrap" % aname
+            b.data.materials.append((red, wht)[j % 2] if j != n // 2 else gold)
+            b.parent = ob
+            b.scale = (hi.x - lo.x + 0.06, hi.y - lo.y + 0.06, hz * 1.02)
+            b.location = ((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, lo.z + hz * (j + 0.5))
+            b.rotation_euler = (0, math.radians(8 if j % 2 else -8), 0)
+            b.hide_render = True
+            bands.append((b, u0 + (u1 - u0) * (j + 0.5) / n))
+    WRAPS[aname] = bands
+
+
+for aname, rig in rigs.items():
+    if any(fr["actors"].get(aname, {}).get("wrap", 0) > 0 for fr in frames):
+        _wrap_kit(aname, rig)
+
+
+def _wrap_update(name, st, vis):
+    g = st.get("wrap", 0.0)
+    for b, thr in WRAPS[name]:
+        b.hide_render = (not vis) or g <= 0.0 or g < thr
+
+
 # head flames (flame video, 2026-12-12): baked "flame" size per actor (default data["flames"]); "hat" 0 hides hats
 FLAMES = {}
 HAT_WORDS = ("beanie", "hat", "cap", "helmet", "hood", "crown")
@@ -703,6 +749,8 @@ def _apply_frame(scn, *_):
                 root.scale = (rad, rad, 1.0)
         if name in BUGS:
             _bug_update(name, st, vis, t_now)
+        if name in WRAPS:
+            _wrap_update(name, st, vis)
         if name in FLAMES:
             _flame_update(name, dict(st, flame=0.0) if name in data.get("_noflame", ()) else st, vis, t_now)
         if name in BELLY:

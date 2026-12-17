@@ -1,0 +1,860 @@
+{
+ "cast": {
+  "andy": "red",
+  "mom": "mom",
+  "tyler": "jax",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "text": "In my town, if you peek at your presents\u2026 you turn into wrapping paper.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "present"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hold_forward"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": "w12",
+     "id": "k0"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "k0",
+     "style": "gift_kid:#16a34a:#ef4444",
+     "at": "kai",
+     "scale": 0.8,
+     "show": "w12"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO PEEKING!",
+     "color": "#ef4444",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      0,
+      0.8,
+      7.4
+     ],
+     "size": 0.75
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w12",
+     0.7
+    ],
+    [
+     "boing",
+     "w12",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w10",
+     "on": {
+      "x": 0,
+      "y": 0.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.6,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "presents": "Kai holds a present and peeks at it"
+   }
+  },
+  {
+   "text": "Tyler peeked.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tyler": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tyler",
+     "do": "hold",
+     "at": 0,
+     "item": "present"
+    },
+    {
+     "who": "tyler",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward"
+    },
+    {
+     "who": "tyler",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TYLER",
+     "color": "#3b82f6",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "tyler",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tyler",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "peeked": "Tyler grins into the present he is holding"
+   }
+  },
+  {
+   "text": "Tyler is now a bow.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "tyler": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tyler",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "tyler",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "t2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "t2",
+     "style": "bow_kid:#dc2626:#2563eb",
+     "at": "tyler",
+     "scale": 0.8,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So this year I'm being SO good.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SO GOOD",
+     "color": "#facc15",
+     "show": "w6",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "No shaking.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "props": [
+    {
+     "prop": "present",
+     "name": "present",
+     "pos": [
+      1.6,
+      0.8,
+      0
+     ],
+     "scale": 1.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO SHAKING",
+     "color": "#ef4444",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:present"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "shaking": "arms crossed, NOT shaking the present"
+   }
+  },
+  {
+   "text": "No sniffing.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "prop": "present_green",
+     "name": "present",
+     "pos": [
+      1.6,
+      0.8,
+      0
+     ],
+     "scale": 1.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO SNIFFING",
+     "color": "#ef4444",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:present"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "not_shown": {
+    "sniffing": "hands over his face, NOT sniffing"
+   }
+  },
+  {
+   "text": "Not even looking at the tag.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    }
+   ],
+   "props": [
+    {
+     "prop": "present",
+     "name": "tag",
+     "pos": [
+      1.4,
+      1.2,
+      0
+     ],
+     "scale": 1.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:tag",
+     "size": "close",
+     "height": 1.2,
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": [
+      "andy",
+      "prop:tag"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "looking": "hands over his eyes"
+   }
+  },
+  {
+   "text": "Then Mom said, \"Can you hold this for me?\"",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     2.4,
+     -5.0,
+     0
+    ],
+    "andy": [
+     -2.2,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.4,
+      0.8
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "present_big"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "said": "Mom talks as she brings the box"
+   }
+  },
+  {
+   "text": "\u2026It had a hole in the side.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.6,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "present_big",
+     "name": "hole",
+     "pos": [
+      1.4,
+      1.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "HOLE",
+     "color": "#facc15",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      3.4,
+      1.6,
+      4.6
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hole",
+     "size": "close",
+     "height": 1.4,
+     "az": 35
+    }
+   ]
+  },
+  {
+   "text": "I did NOT peek.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "DID NOT PEEK",
+     "color": "#ef4444",
+     "show": "w3",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "peek": "eyes sideways, arms crossed"
+   }
+  },
+  {
+   "text": "I just\u2026 looked near it.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.4,
+     0.8,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "wrap",
+     "at": "w2",
+     "to": 0.35,
+     "dur": 0.6
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "present_big",
+     "name": "it",
+     "pos": [
+      1.8,
+      1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:it"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Anyway.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "andy",
+     "do": "wrap",
+     "at": 0,
+     "to": 1.0,
+     "dur": 0.3
+    },
+    {
+     "who": "andy",
+     "do": "turkey",
+     "at": 0.35,
+     "id": "a11"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a11",
+     "style": "gift_kid:#e11d48:#facc15:#b91c1c",
+     "at": "andy",
+     "scale": 0.8,
+     "show": 0.35
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.35,
+     0.7
+    ],
+    [
+     "boing",
+     0.35,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Merry Christmas from under the tree.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a12",
+     "style": "gift_kid:#e11d48:#facc15:#b91c1c",
+     "at": [
+      -9.6,
+      -3.4,
+      10
+     ],
+     "scale": 0.7,
+     "pecks": [
+      0.4
+     ]
+    },
+    {
+     "id": "t12",
+     "style": "bow_kid:#dc2626:#2563eb",
+     "at": [
+      -6.4,
+      -3.2,
+      -10
+     ],
+     "scale": 0.7
+    }
+   ],
+   "signs": [
+    {
+     "text": "MERRY CHRISTMAS",
+     "color": "#22c55e",
+     "show": "w0",
+     "z": 8.6,
+     "pos": [
+      -8,
+      -3,
+      8.2
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -8,
+      "y": -4.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "christmas": "the tree, presents, stockings and lights"
+   }
+  }
+ ]
+}
