@@ -1115,6 +1115,14 @@
    "do": [
     {
      "who": "andy",
+     "do": "wrap",
+     "at": 0,
+     "to": 1.0,
+     "dur": 0,
+     "sfx": "hit_soft_light"
+    },
+    {
+     "who": "andy",
      "do": "turkey",
      "at": 0.05,
      "id": "a18"
