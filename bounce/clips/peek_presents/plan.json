@@ -948,6 +948,14 @@
     {
      "who": "andy",
      "do": "wrap",
+     "at": 0,
+     "to": 0.15,
+     "dur": 0,
+     "sfx": "hit_soft_light"
+    },
+    {
+     "who": "andy",
+     "do": "wrap",
      "at": 0.05,
      "to": 0.35,
      "dur": 0.4
@@ -993,6 +1001,14 @@
      "do": "face",
      "at": 0,
      "face": "scream"
+    },
+    {
+     "who": "andy",
+     "do": "wrap",
+     "at": 0,
+     "to": 0.35,
+     "dur": 0,
+     "sfx": "hit_soft_light"
     },
     {
      "who": "andy",
@@ -1060,6 +1076,14 @@
      "who": "andy",
      "do": "wrap",
      "at": 0,
+     "to": 0.6,
+     "dur": 0,
+     "sfx": "hit_soft_light"
+    },
+    {
+     "who": "andy",
+     "do": "wrap",
+     "at": 0.02,
      "to": 1.0,
      "dur": 0.3
     }
