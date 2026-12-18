@@ -265,16 +265,6 @@
      "face": "sleep"
     }
    ],
-   "signs": [
-    {
-     "text": "8:00 PM",
-     "color": "#facc15",
-     "show": "w7",
-     "z": 8.6,
-     "over": "andy",
-     "size": 0.5
-    }
-   ],
    "shots": [
     {
      "at": 0,
@@ -353,7 +343,7 @@
      "text": "NO PEEKING",
      "color": "#ef4444",
      "show": 0.02,
-     "z": 8.6,
+     "z": 6.5,
      "over": "andy",
      "size": 0.55
     }
@@ -607,7 +597,7 @@
      "text": "DON'T EAT HIM!",
      "color": "#ef4444",
      "show": "w2",
-     "z": 8.6,
+     "z": 6.5,
      "over": "andy",
      "size": 0.6
     }
@@ -741,7 +731,7 @@
      "text": "SPRINKLES!",
      "color": "#ec4899",
      "show": "w4",
-     "z": 8.6,
+     "z": 6.5,
      "over": "andy",
      "size": 0.55
     }
