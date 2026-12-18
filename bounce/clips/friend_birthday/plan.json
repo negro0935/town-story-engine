@@ -1,0 +1,1189 @@
+{
+ "cast": {
+  "andy": "red",
+  "milo": "milo",
+  "mom": "mom",
+  "lily": "lily",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "My best friend skipped my birthday.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -4.5,
+     0
+    ],
+    "lily": [
+     -4.2,
+     0.2,
+     20
+    ],
+    "zoe": [
+     4.2,
+     0.2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "cake"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "lily",
+     "do": "jump",
+     "at": 0,
+     "height": 1.6
+    },
+    {
+     "who": "zoe",
+     "do": "jump",
+     "at": 0.15,
+     "height": 1.6
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.0,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "HAPPY BIRTHDAY ANDY",
+     "color": "#ec4899",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      0,
+      0.8,
+      7.6
+     ],
+     "size": 0.6
+    },
+    {
+     "text": "BEST FRIEND?",
+     "color": "#94a3b8",
+     "show": "w3",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.0,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "andy",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "skipped": "the party with no best friend there"
+   }
+  },
+  {
+   "text": "Three years in a row.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "cake"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 YEARS",
+     "color": "#ef4444",
+     "show": "w0",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "row": "3 YEARS sign"
+   }
+  },
+  {
+   "text": "Every time, same excuse.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EVERY TIME",
+     "color": "#facc15",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "milo",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "excuse": "Milo on the phone"
+   }
+  },
+  {
+   "text": "\"Sorry, I'm busy.\"",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SORRY, I'M BUSY",
+     "color": "#94a3b8",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "milo",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "This year, I didn't even invite him.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "ticket"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w5",
+     "pose": "arms_crossed"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO INVITE",
+     "color": "#ef4444",
+     "show": "w5",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "invite": "Andy holds the invitation, then crosses his arms"
+   }
+  },
+  {
+   "text": "Then my mom handed me a box.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     2.6,
+     0.3,
+     -15
+    ],
+    "andy": [
+     -2.4,
+     0.8,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "props": [
+    {
+     "prop": "present_big",
+     "name": "box",
+     "pos": [
+      2.95,
+      1.6,
+      1.9
+     ],
+     "yaw": -15,
+     "scale": 0.75
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "handed": "Mom holds the box out to him"
+   }
+  },
+  {
+   "text": "\"This came for you.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    }
+   ],
+   "props": [
+    {
+     "prop": "present_big",
+     "name": "box",
+     "pos": [
+      0.3,
+      1.6,
+      1.9
+     ],
+     "yaw": 0,
+     "scale": 0.75
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "came": "Mom holds the box"
+   }
+  },
+  {
+   "text": "It's from him.\"",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "present_big",
+     "name": "box",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 1.2
+    }
+   ],
+   "signs": [
+    {
+     "text": "FROM: MILO",
+     "color": "#3b82f6",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      0,
+      0.8,
+      4.4
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:box",
+     "size": "medium",
+     "height": 2.0,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "from": "FROM: MILO on the box"
+   }
+  },
+  {
+   "text": "Inside were three presents.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face"
+    }
+   ],
+   "props": [
+    {
+     "prop": "present",
+     "name": "presents",
+     "pos": [
+      -1.8,
+      2.0,
+      0
+     ],
+     "scale": 1.2
+    },
+    {
+     "prop": "present_green",
+     "name": "p2",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "scale": 1.2
+    },
+    {
+     "prop": "present_blue",
+     "name": "p3",
+     "pos": [
+      1.8,
+      2.0,
+      0
+     ],
+     "scale": 1.2
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:presents",
+      "prop:p3"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "One for every birthday he missed.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "present",
+     "name": "presents",
+     "pos": [
+      -1.8,
+      2.0,
+      0
+     ],
+     "scale": 1.2
+    },
+    {
+     "prop": "present_green",
+     "name": "p2",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "scale": 1.2
+    },
+    {
+     "prop": "present_blue",
+     "name": "p3",
+     "pos": [
+      1.8,
+      2.0,
+      0
+     ],
+     "scale": 1.2
+    }
+   ],
+   "signs": [
+    {
+     "text": "YEAR 1",
+     "color": "#ef4444",
+     "show": "w0",
+     "z": 8.6,
+     "pos": [
+      -1.8,
+      2.0,
+      2.4
+     ],
+     "size": 0.4
+    },
+    {
+     "text": "YEAR 2",
+     "color": "#22c55e",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      0,
+      2.4,
+      2.4
+     ],
+     "size": 0.4
+    },
+    {
+     "text": "YEAR 3",
+     "color": "#3b82f6",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      1.8,
+      2.0,
+      2.4
+     ],
+     "size": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 2.2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 1.6,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "missed": "a present for each missed year"
+   }
+  },
+  {
+   "text": "And a note.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "A NOTE",
+     "color": "#facc15",
+     "show": "w2",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"I didn't skip your parties.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "signs": [
+    {
+     "text": "I DIDN'T SKIP...",
+     "color": "#f8fafc",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "skip": "reading the note",
+    "parties": "reading the note"
+   }
+  },
+  {
+   "text": "I couldn't afford a gift.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$0",
+     "color": "#94a3b8",
+     "show": "w2",
+     "z": 8.6,
+     "over": "milo",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "afford": "empty-handed shrug, $0",
+    "gift": "no gift in his hands"
+   }
+  },
+  {
+   "text": "So I saved up.\"",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     -1.2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hold_forward"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "pos": [
+      1.6,
+      0.8,
+      0
+     ],
+     "scale": 1.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "SAVINGS",
+     "color": "#22c55e",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      1.6,
+      0.8,
+      4.4
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "prop:jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "saved": "dropping money in his savings jar"
+   }
+  },
+  {
+   "text": "I ran to his house.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -6.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "He opened the door holding a fourth present.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     -1.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "hold",
+     "at": 0,
+     "item": "present"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -3.0,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -1.8,
+       -3.0,
+       0
+      ],
+      [
+       0.6,
+       -1.8,
+       -3.0,
+       -100
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "#4",
+     "color": "#facc15",
+     "show": "w6",
+     "z": 8.6,
+     "over": "milo",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"I was gonna bring it myself,\" he said.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "hold",
+     "at": 0,
+     "item": "present"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w7",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Happy birthday.\"",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.8,
+     0.5,
+     15
+    ],
+    "milo": [
+     2.8,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "milo",
+     "do": "hold",
+     "at": 0,
+     "item": "present"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "HAPPY BIRTHDAY!",
+     "color": "#ec4899",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      7.2
+     ],
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}
