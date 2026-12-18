@@ -15,14 +15,14 @@
    ],
    "place": {
     "kai": [
-     1.5,
+     1.8,
      -4.5,
      0
     ],
     "santa": [
-     -3.2,
-     -3.0,
-     20
+     -2.2,
+     -1.6,
+     15
     ]
    },
    "do": [
@@ -31,7 +31,7 @@
      "do": "run",
      "at": 0,
      "to": [
-      1.5,
+      1.8,
       0.8
      ]
     },
@@ -82,7 +82,7 @@
      "show": "w9",
      "z": 8.6,
      "pos": [
-      1.5,
+      0,
       0.8,
       7.2
      ],
@@ -104,16 +104,18 @@
    "shots": [
     {
      "at": 0,
-     "on": "kai",
+     "on": [
+      "kai",
+      "santa"
+     ],
      "size": "medium",
      "height": "chest",
-     "az": 0,
-     "follow": true
+     "az": 0
     },
     {
      "at": "w11",
      "on": {
-      "x": 1.5,
+      "x": 1.8,
       "y": 0.8,
       "yaw": 0
      },
@@ -246,8 +248,8 @@
    "do": [
     {
      "who": "andy",
-     "do": "sleep",
-     "at": "w6",
+     "do": "sit",
+     "at": 0.05,
      "on": "bed"
     },
     {
@@ -255,6 +257,12 @@
      "do": "face",
      "at": 0,
      "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w7",
+     "face": "sleep"
     }
    ],
    "signs": [
@@ -263,11 +271,7 @@
      "color": "#facc15",
      "show": "w7",
      "z": 8.6,
-     "pos": [
-      0,
-      0,
-      7.6
-     ],
+     "over": "andy",
      "size": 0.5
     }
    ],
@@ -277,7 +281,7 @@
      "on": "andy",
      "size": "medium",
      "height": "chest",
-     "az": 0
+     "az": -80
     }
    ]
   },
@@ -501,7 +505,7 @@
     {
      "at": 0,
      "on": "andy",
-     "size": "xclose",
+     "size": "close",
      "height": "chest",
      "az": 0
     }
