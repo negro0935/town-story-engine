@@ -352,6 +352,65 @@ for aname, rig in rigs.items():
         _wrap_kit(aname, rig)
 
 
+SPRINKLES = {}
+
+
+def _sprinkle_kit(aname, rig):
+    import random as _r
+    from mathutils import Vector as _V
+    rng = _r.Random(sum(map(ord, aname)) * 31)
+    mats = [bsets.mat("spr%d" % i, c, 0.3) for i, c in enumerate(("#ef4444", "#facc15", "#22c55e", "#3b82f6", "#ec4899",
+                                                                    "#f97316", "#a855f7", "#ffffff"))]
+    bits = []
+    plan = [("Left Leg", 0.0, 0.3, 14), ("Right Leg", 0.0, 0.3, 14), ("Torso", 0.25, 0.7, 30), ("Left Arm", 0.4, 0.8, 14),
+            ("Right Arm", 0.4, 0.8, 14), ("Head", 0.7, 1.0, 16)]
+    for part, u0, u1, n in plan:
+        ob = rig["parts"].get(part)
+        if ob is None:
+            continue
+        bb = [_V(c) for c in ob.bound_box]
+        lo = _V((min(c.x for c in bb), min(c.y for c in bb), min(c.z for c in bb)))
+        hi = _V((max(c.x for c in bb), max(c.y for c in bb), max(c.z for c in bb)))
+        for j in range(n):
+            fz = (j + rng.uniform(0.1, 0.9)) / n
+            z = lo.z + (hi.z - lo.z) * (0.06 + 0.88 * fz)
+            face = rng.choice(("front", "front", "front", "left", "right"))
+            if part == "Head":
+                face = rng.choice(("left", "right", "front_edge"))
+            x = lo.x + (hi.x - lo.x) * rng.uniform(0.12, 0.88)
+            y = lo.y + (hi.y - lo.y) * rng.uniform(0.12, 0.88)
+            if face == "front":
+                y = hi.y + 0.03
+            elif face == "front_edge":
+                y, x = hi.y + 0.03, lo.x + (hi.x - lo.x) * rng.choice((0.1, 0.9))
+                z = lo.z + (hi.z - lo.z) * rng.uniform(0.6, 0.95)
+            elif face == "left":
+                x = lo.x - 0.03
+            else:
+                x = hi.x + 0.03
+            bpy.ops.mesh.primitive_cylinder_add(vertices=8, radius=0.045, depth=0.24)
+            b = bpy.context.active_object
+            b.name = "%s_spr" % aname
+            b.data.materials.append(mats[j % len(mats)])
+            b.parent = ob
+            b.location = (x, y, z)
+            b.rotation_euler = (math.radians(rng.uniform(0, 180)), math.radians(rng.uniform(0, 180)), 0)
+            b.hide_render = True
+            bits.append((b, u0 + (u1 - u0) * fz))
+    SPRINKLES[aname] = bits
+
+
+for aname, rig in rigs.items():
+    if any(fr["actors"].get(aname, {}).get("sprinkle", 0) > 0 for fr in frames):
+        _sprinkle_kit(aname, rig)
+
+
+def _sprinkle_update(name, st, vis):
+    g = st.get("sprinkle", 0.0)
+    for b, thr in SPRINKLES[name]:
+        b.hide_render = (not vis) or g <= 0.0 or g < thr
+
+
 def _wrap_update(name, st, vis):
     g = st.get("wrap", 0.0)
     for b, thr in WRAPS[name]:
@@ -751,6 +810,8 @@ def _apply_frame(scn, *_):
             _bug_update(name, st, vis, t_now)
         if name in WRAPS:
             _wrap_update(name, st, vis)
+        if name in SPRINKLES:
+            _sprinkle_update(name, st, vis)
         if name in FLAMES:
             _flame_update(name, dict(st, flame=0.0) if name in data.get("_noflame", ()) else st, vis, t_now)
         if name in BELLY:

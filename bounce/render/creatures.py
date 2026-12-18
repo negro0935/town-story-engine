@@ -23,6 +23,7 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   gift_kid    a kid wrapped up as a present (presents video), kid-sized at scale 1: striped paper, ribbon, bow, worried
               eyes in front. "gift_kid:#paper:#ribbon[:#hair]"
   bow_kid     a kid turned into a giant striped bow with a face. "bow_kid:#ribbon[:#cap]"
+  cookie_kid  a kid turned into a giant snickerdoodle cookie with a face. "cookie_kid:cap:#hex" adds a cap
   roof_snow   a snow blanket for the driveway garage roof (place at [0, -26, 0], yaw 0); hide it to "melt" it
   pixel       a kid turned into a glitchy low-res video-game sprite of big cubes (cheat video).
               "pixel:#shirt:#pants:#skin[:#hair]" sets the colours (default red shirt, dark jeans). Scale 1 is kid-sized
@@ -34,7 +35,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel", "pigeon_kid", "cat", "snowman", "roof_snow", "ghost", "gift_kid", "bow_kid")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "backpack", "pixel", "pigeon_kid", "cat", "snowman", "roof_snow", "ghost", "gift_kid", "bow_kid", "cookie_kid")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -498,6 +499,36 @@ def bow_kid(k, ribbon="#dc2626", stripe="#f8fafc", hat=None):
         k.box((0.8, 0.55, 0.08), (0, 0.5, zc + 0.72), hat, rot=(-8, 0, 0), bevel=0.03)
 
 
+def cookie_kid(k, hat=None, color=None):
+    """A kid turned into a giant snickerdoodle cookie (Santa video): a thick round cookie standing on edge, cinnamon
+    specks, big worried cartoon eyes, stubby arms and legs. Kid-sized at scale 1 (~4.4 studs), faces +y."""
+    dough, edge = "#e8c48a", "#c9954f"
+    k.cyl(1.9, 0.9, (0, 0, 2.3), dough, rot=(90, 0, 0), sides=36, rough=0.8)                # the cookie (on edge)
+    k.torus(1.86, 0.22, (0, 0, 2.3), edge, rot=(90, 0, 0), seg=36)                          # baked rim
+    import random as _r
+    rng = _r.Random(5)
+    for i in range(26):                                                                      # cinnamon sugar specks
+        a, r = rng.uniform(0, 6.283), 1.6 * math.sqrt(rng.random())
+        x, z = r * math.cos(a), 2.3 + r * math.sin(a)
+        if abs(x) < 1.0 and 2.1 < z < 3.2:
+            continue
+        k.box((0.14, 0.05, 0.1), (x, 0.47, z), ("#8b4513", "#a0522d", "#6b3410")[i % 3], rot=(0, rng.uniform(0, 90), 0),
+              bevel=0.0)
+    for sx in (-1, 1):
+        k.sphere(0.3, (sx * 0.5, 0.48, 2.75), "#ffffff", scale=(1, 0.35, 1.15), rough=0.2)
+        k.sphere(0.15, (sx * 0.5 + 0.03, 0.56, 2.72), "#111111", scale=(1, 0.4, 1.1), rough=0.2)
+        k.sphere(0.05, (sx * 0.5 + 0.08, 0.62, 2.82), "#ffffff", rough=0.2)
+        k.box((0.4, 0.05, 0.08), (sx * 0.5, 0.5, 3.2), "#5b3410", rot=(0, sx * -15, 0), bevel=0.0)   # worried brows
+        k.sphere(0.24, (sx * 2.05, 0, 2.1), edge, scale=(1.2, 0.9, 0.8))                   # stubby arms
+        k.cyl(0.22, 0.55, (sx * 0.6, 0, 0.3), edge, sides=12)                              # legs
+        k.box((0.5, 0.7, 0.2), (sx * 0.6, 0.12, 0.1), "#7c2d12", bevel=0.05)              # shoes
+    k.sphere(0.13, (0, 0.5, 2.25), "#7f1d1d", scale=(1.3, 0.4, 0.9), rough=0.2)           # small "o" mouth
+    c = color or "#2563eb"
+    if hat == "cap":
+        k.cyl(0.8, 0.45, (0, 0, 4.25), c, sides=24)
+        k.box((1.1, 0.8, 0.1), (0, 0.75, 4.05), c, rot=(-8, 0, 0), bevel=0.03)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -546,6 +577,9 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "bow_kid":                         # "bow_kid", "bow_kid:#ribbon[:#cap]"
         cols = [o for o in (arg.split(":") if arg else []) if o.startswith("#")]
         bow_kid(k, ribbon=cols[0] if cols else "#dc2626", hat=cols[1] if len(cols) > 1 else None)
+    elif style == "cookie_kid":                      # "cookie_kid", "cookie_kid:cap:#2563eb"
+        opts = arg.split(":") if arg else []
+        cookie_kid(k, hat="cap" if "cap" in opts else None, color=next((o for o in opts if o.startswith("#")), None))
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)

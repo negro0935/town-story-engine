@@ -391,6 +391,13 @@ def wrap_to(a, t, v, dur=0.8):
     a.wrap_keys.append((t, max(0.0, min(1.0, v)), dur))
 
 
+def sprinkle_to(a, t, v, dur=0.8):
+    """Sprinkles (Santa video): 0 none .. 1 covered head to toe in rainbow sprinkles, climbing from the feet."""
+    if not hasattr(a, "sprinkle_keys"):
+        a.sprinkle_keys = [(0.0, getattr(a, "sprinkle_start", 0.0), 0.0)]
+    a.sprinkle_keys.append((t, max(0.0, min(1.0, v)), dur))
+
+
 def flame_to(a, t, v, dur=0.4):
     """Head flame size (flame video): 0 out, ~0.15 a spark, 0.5 low, 1 normal, 1.6 bright, 10+ higher than a house."""
     if not hasattr(a, "flame_keys"):
@@ -503,6 +510,10 @@ def build_beat(plan, i):
         if name in actors:
             actors[name].bug_start = float(st)
             bug_to(actors[name], 0.0, float(st), 0.0)
+    for name, st in (b.get("sprinkles") or {}).items():  # "sprinkles": {"andy": 1} = starts the beat covered
+        if name in actors:
+            actors[name].sprinkle_start = float(st)
+            sprinkle_to(actors[name], 0.0, float(st), 0.0)
     for name, st in (b.get("wraps") or {}).items():     # "wraps": {"andy": 0.6} = starts the beat that wrapped
         if name in actors:
             actors[name].wrap_start = float(st)
@@ -766,6 +777,13 @@ def build_beat(plan, i):
         elif verb == "wrap":                         # {"to": 0.35 left arm | 0.6 arms | 1 all, "dur"}: shiny paper stripes
             v = float(d.get("to", 0.35))
             wrap_to(a, t, v, d.get("dur", 0.8))
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            S.effect(t, "sfx", name=d.get("sfx", "sparkle"), gain=0.6)
+            S.effect(t, "sparkle", pos=(px, py, 3.5), n=4, area=1.4)
+            reactions.append((t, a))
+        elif verb == "sprinkle":                     # {"to": 0..1, "dur"}: rainbow sprinkles climb the body
+            v = float(d.get("to", 1.0))
+            sprinkle_to(a, t, v, d.get("dur", 0.8))
             px, py = a.value("root.x", t), a.value("root.y", t)
             S.effect(t, "sfx", name=d.get("sfx", "sparkle"), gain=0.6)
             S.effect(t, "sparkle", pos=(px, py, 3.5), n=4, area=1.4)

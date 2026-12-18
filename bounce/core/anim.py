@@ -702,6 +702,17 @@ class Scene:
                         else:
                             break
                     fr["actors"][a.name]["bug"] = round(g, 4)
+                if getattr(a, "sprinkle_keys", None):                 # sprinkles 0..1 (plan_story sprinkle)
+                    g = getattr(a, "sprinkle_start", 0.0)
+                    for (t0, val, dur) in sorted(a.sprinkle_keys):
+                        if t >= t0 + dur:
+                            g = val
+                        elif t > t0:
+                            g = g + (val - g) * (t - t0) / dur
+                            break
+                        else:
+                            break
+                    fr["actors"][a.name]["sprinkle"] = round(g, 4)
                 if getattr(a, "wrap_keys", None):                     # wrapping paper 0..1 (plan_story wrap)
                     g = getattr(a, "wrap_start", 0.0)                 # (frames before t 0 keep the start value)
                     for (t0, val, dur) in sorted(a.wrap_keys):
