@@ -1045,12 +1045,72 @@ def side_table(k):
     k.cyl(0.8, 0.15, (0, 0, 0.08), "#78350f", sides=20)
 
 
+
+def _elf(k, suit="#dc2626", hat="#dc2626", hair="#3b2416", freckles=False, bear=False, look=0.08, sit=True):
+    """Elf on the Shelf doll (about 2.1 tall), sitting with its legs over the front edge (+y), sneaky side-eye.
+    Origin = the seat (put pos z at the shelf board top, y a little behind the board's front edge)."""
+    skin, white = "#f7d2b0", "#f8fafc"
+    # legs: thighs forward, shins hanging down over the edge, little pointed shoes
+    for sx in (-0.17, 0.17):
+        if sit:
+            k.box((0.2, 0.62, 0.2), (sx, 0.32, 0.12), suit, bevel=0.03)
+            k.box((0.2, 0.2, 0.6), (sx, 0.6, -0.2), suit, bevel=0.03)
+            k.box((0.22, 0.36, 0.16), (sx, 0.72, -0.52), "#111827", bevel=0.03)
+        else:
+            k.box((0.2, 0.2, 0.62), (sx, 0, -0.3), suit, bevel=0.03)
+            k.box((0.22, 0.36, 0.16), (sx, 0.08, -0.62), "#111827", bevel=0.03)
+    k.box((0.78, 0.5, 0.72), (0, 0, 0.42), suit, bevel=0.06)                                   # body
+    k.box((0.8, 0.52, 0.08), (0, 0, 0.12), white, bevel=0.02)                                  # white belt trim
+    k.cyl(0.46, 0.1, (0, 0, 0.8), white, sides=8, bevel=0.02)                                  # pointy collar
+    for sx in (-1, 1):                                                                          # arms + mittens
+        k.box((0.18, 0.2, 0.6), (sx * 0.5, 0.05, 0.42), suit, bevel=0.03)
+        k.box((0.2, 0.22, 0.18), (sx * 0.5, 0.07, 0.06), white, bevel=0.04)
+    k.box((0.72, 0.64, 0.66), (0, 0, 1.18), skin, bevel=0.08)                                  # head
+    for sx in (-1, 1):
+        k.box((0.12, 0.14, 0.3), (sx * 0.42, 0, 1.3), skin, rot=(0, sx * 30, 0), bevel=0.02)    # pointy ears
+        k.box((0.13, 0.03, 0.13), (sx * 0.17, 0.33, 1.27), white, bevel=0.0)                   # eye whites
+        k.box((0.07, 0.03, 0.08), (sx * 0.17 + look, 0.345, 1.26), "#111111", bevel=0.0)        # pupils, side-eye
+        k.box((0.16, 0.03, 0.035), (sx * 0.17, 0.34, 1.37), "#3b2416", rot=(0, sx * -10, 0), bevel=0.0)  # brows
+        k.box((0.12, 0.03, 0.07), (sx * 0.24, 0.335, 1.12), "#fb7185", bevel=0.0)              # rosy cheeks
+    k.box((0.2, 0.03, 0.04), (0.04, 0.34, 1.04), "#7f1d1d", rot=(0, -12, 0), bevel=0.0)        # smirk
+    if freckles:
+        for fx, fz in ((-0.24, 1.18), (-0.19, 1.15), (0.2, 1.18), (0.25, 1.15)):
+            k.box((0.03, 0.03, 0.03), (fx, 0.35, fz), "#b45309", bevel=0.0)
+    k.box((0.76, 0.66, 0.14), (0, -0.02, 1.47), hair, bevel=0.03)                              # hair fringe
+    k.cyl(0.42, 0.14, (0, -0.02, 1.58), white, sides=16, bevel=0.03)                           # hat band
+    k.cyl(0.38, 0.9, (0.06, -0.08, 2.08), hat, r2=0.03, sides=14, rot=(-12, 14, 0), bevel=0.0)  # cone hat
+    k.sphere(0.12, (0.2, -0.2, 2.5), white)                                                    # pompom
+    if bear:                                                                                    # Andy's bear ears
+        for sx in (-1, 1):
+            k.sphere(0.13, (sx * 0.33, -0.02, 1.68), hat)
+
+
+def elf_doll(k):
+    """The Elf on the Shelf: red suit and hat, sitting, side-eye (hand-holdable too)."""
+    _elf(k)
+
+
+def elf_doll_jake(k):
+    """Cousin Jake turned into an elf: green suit and hat, orange hair, freckles."""
+    _elf(k, suit="#16a34a", hat="#15803d", hair="#c2410c", freckles=True, look=-0.08)
+
+
+def elf_doll_andy(k):
+    """Andy turned into an elf: red suit, red hat with bear ears, brown hair."""
+    _elf(k, suit="#b91c1c", hat="#dc2626", hair="#5b3a1e", bear=True, look=0.0)
+
+
+def elf_doll_falling(k):
+    """The elf mid-fall: legs straight (use a moving-prop path with pitch to tumble)."""
+    _elf(k, sit=False)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling").split()}
 
 
 def build(name, parent=None):

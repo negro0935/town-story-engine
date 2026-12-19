@@ -1,0 +1,1389 @@
+{
+ "cast": {
+  "andy": "red",
+  "mia": "mia",
+  "holly": "holly",
+  "kai": "kai",
+  "mom": "mom"
+ },
+ "beats": [
+  {
+   "text": "In my town, if you touch the Elf on the Shelf, you become the elf.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     -0.8,
+     -9.2,
+     15
+    ],
+    "holly": [
+     -0.8,
+     -9.2,
+     15
+    ]
+   },
+   "scale": {
+    "holly": 0.5
+   },
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      2.5,
+      -12.3,
+      5.6
+     ]
+    },
+    {
+     "prop": "elf_doll",
+     "name": "elf",
+     "pos": [
+      1.2,
+      -11.95,
+      8.71
+     ],
+     "scale": 1.2,
+     "path": [
+      [
+       0,
+       1.2,
+       -10.45,
+       0,
+       8.71,
+       0
+      ],
+      [
+       0.3,
+       1.2,
+       -11.35,
+       200,
+       7.91,
+       0
+      ],
+      [
+       0.6,
+       1.2,
+       -11.95,
+       360,
+       5.71,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "holly",
+     "do": "show",
+     "at": "w12"
+    },
+    {
+     "who": "holly",
+     "do": "face",
+     "at": "w12",
+     "face": "shock"
+    },
+    {
+     "who": "holly",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_face",
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      1.2,
+      -11.95
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "mia",
+     "do": "vanish",
+     "at": "w12"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w5",
+     [
+      1.2,
+      -11.95,
+      6.6
+     ],
+     3
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w12",
+     0.7
+    ],
+    [
+     "boing",
+     "w12",
+     0.5
+    ],
+    [
+     "boing",
+     0.55,
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "DON'T TOUCH!",
+     "color": "#ef4444",
+     "show": 0,
+     "z": 8.6,
+     "pos": [
+      2.5,
+      -11.6,
+      8.6
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w12",
+     "on": "holly",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My cousin Jake touched ours last year.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     -0.8,
+     -9.2,
+     15
+    ]
+   },
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      2.5,
+      -12.3,
+      5.6
+     ]
+    },
+    {
+     "prop": "elf_doll",
+     "name": "elf",
+     "pos": [
+      1.2,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    },
+    {
+     "prop": "elf_doll_jake",
+     "name": "jake",
+     "pos": [
+      3.8,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2,
+     "show": "w6"
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      1.2,
+      -11.95
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "vanish",
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.7
+    ],
+    [
+     "boing",
+     "w6",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w6",
+     [
+      3.8,
+      -11.95,
+      6.6
+     ],
+     4
+    ]
+   ],
+   "signs": [
+    {
+     "text": "LAST YEAR",
+     "color": "#3b82f6",
+     "show": "w5",
+     "z": 7.4,
+     "over": "kai",
+     "size": 0.55
+    }
+   ],
+   "frames": [
+    {
+     "name": "shelf_frame",
+     "pos": [
+      1.6,
+      -11.649999999999999,
+      4.6
+     ],
+     "size": [
+      7.0,
+      1.4,
+      4.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "prop:shelf_frame",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ]
+  },
+  {
+   "text": "Jake is now a very small elf.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      2.5,
+      -12.3,
+      5.6
+     ]
+    },
+    {
+     "prop": "elf_doll_jake",
+     "name": "jake",
+     "pos": [
+      3.8,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "jf",
+     "pos": [
+      3.8,
+      -11.649999999999999,
+      5.9
+     ],
+     "size": [
+      1.8,
+      1.4,
+      2.4
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAKE",
+     "color": "#16a34a",
+     "show": "w0",
+     "z": 8.6,
+     "pos": [
+      3.8,
+      -11.4,
+      8.0
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:jf",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    },
+    {
+     "at": "w5",
+     "on": "prop:jf",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ]
+  },
+  {
+   "text": "He watches us brush our teeth.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.3,
+     0.5,
+     0
+    ],
+    "mom": [
+     2.3,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      2.5,
+      -12.3,
+      5.6
+     ]
+    },
+    {
+     "prop": "elf_doll_jake",
+     "name": "jake",
+     "pos": [
+      3.8,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "jf",
+     "pos": [
+      3.8,
+      -11.649999999999999,
+      5.9
+     ],
+     "size": [
+      1.8,
+      1.4,
+      2.4
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "toothbrush"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "toothbrush"
+    },
+    {
+     "who": "andy",
+     "do": "loop",
+     "at": "w3",
+     "kind": "scrub"
+    },
+    {
+     "who": "mom",
+     "do": "loop",
+     "at": "w3",
+     "kind": "scrub"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:jf",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "andy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "watches": "Jake's elf has side-eyes, cut with the brushing"
+   }
+  },
+  {
+   "text": "So this December, I've been perfect.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w5",
+     "pose": "arms_crossed",
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "DECEMBER",
+     "color": "#3b82f6",
+     "show": "w2",
+     "z": 7.0,
+     "hide": "w5",
+     "over": "andy",
+     "size": 0.55
+    },
+    {
+     "text": "PERFECT",
+     "color": "#22c55e",
+     "show": "w5",
+     "z": 7.0,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w5",
+     [
+      0,
+      0.5,
+      5
+     ],
+     4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "No poking, no breathing on him, not even blinking near the shelf.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.4,
+     -9.0,
+     15
+    ]
+   },
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      2.5,
+      -12.3,
+      5.6
+     ]
+    },
+    {
+     "prop": "elf_doll",
+     "name": "elf",
+     "pos": [
+      1.2,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    },
+    {
+     "prop": "elf_doll_jake",
+     "name": "jake",
+     "pos": [
+      3.8,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      1.2,
+      -11.95
+     ],
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w9",
+     "pose": "arms_crossed",
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO POKING",
+     "color": "#ef4444",
+     "show": 0,
+     "z": 7.2,
+     "hide": "w3",
+     "over": "andy",
+     "size": 0.5
+    },
+    {
+     "text": "NO BREATHING",
+     "color": "#ef4444",
+     "show": "w3",
+     "z": 7.2,
+     "hide": "w6",
+     "over": "andy",
+     "size": 0.5
+    }
+   ],
+   "frames": [
+    {
+     "name": "shelf_frame",
+     "pos": [
+      1.0,
+      -11.649999999999999,
+      4.0
+     ],
+     "size": [
+      8.0,
+      1.4,
+      5.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "prop:shelf_frame",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ],
+   "not_shown": {
+    "blinking": "close-up of his wide, unblinking eyes",
+    "breathing": "hands over his mouth"
+   }
+  },
+  {
+   "text": "Then the cat jumped up.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      2.5,
+      -12.3,
+      5.6
+     ]
+    },
+    {
+     "prop": "elf_doll",
+     "name": "elf",
+     "pos": [
+      1.2,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    },
+    {
+     "prop": "elf_doll_jake",
+     "name": "jake",
+     "pos": [
+      3.8,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat",
+     "at": [
+      -6.0,
+      -10.4,
+      -90
+     ],
+     "scale": 0.8,
+     "walk": [
+      [
+       "w1",
+       -0.6,
+       -10.4
+      ],
+      [
+       "w4",
+       -0.2,
+       -11.9
+      ]
+     ],
+     "speed": 7,
+     "z_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w3",
+       0
+      ],
+      [
+       "w4",
+       5.71
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "cat_frame",
+     "pos": [
+      0.0,
+      -11.649999999999999,
+      3.4
+     ],
+     "size": [
+      7.0,
+      1.4,
+      6.0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:cat_frame",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ],
+   "not_shown": {
+    "jumped": "the cat leaps from the floor onto the shelf"
+   }
+  },
+  {
+   "text": "The elf started falling.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.6,
+     -7.8,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      2.5,
+      -12.3,
+      5.6
+     ]
+    },
+    {
+     "prop": "elf_doll_jake",
+     "name": "jake",
+     "pos": [
+      3.8,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    },
+    {
+     "prop": "elf_doll_falling",
+     "name": "elf",
+     "pos": [
+      1.2,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2,
+     "path": [
+      [
+       0,
+       1.2,
+       -11.95,
+       0,
+       5.71,
+       0
+      ],
+      [
+       "w2",
+       1.2,
+       -11.75,
+       0,
+       5.71,
+       25
+      ],
+      [
+       "w3",
+       1.2,
+       -11.0,
+       0,
+       3.0,
+       110
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cat",
+     "style": "cat",
+     "at": [
+      -0.2,
+      -11.9,
+      -90
+     ],
+     "scale": 0.8,
+     "z_keys": [
+      [
+       0,
+       5.71
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "fall",
+     "at": "w3",
+     "face": "scream"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "ef",
+     "pos": [
+      1.2,
+      -11.649999999999999,
+      5.0
+     ],
+     "size": [
+      3.0,
+      1.4,
+      4.0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ef",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    },
+    {
+     "at": "w3",
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I caught him.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "elf_doll"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CAUGHT!",
+     "color": "#22c55e",
+     "show": "w1",
+     "z": 7.0,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My hands went red, then fuzzy, then tiny.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "elf_doll"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    },
+    {
+     "who": "andy",
+     "do": "shrink",
+     "at": "w7",
+     "to": 0.35
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w3",
+     [
+      0,
+      1.5,
+      3
+     ],
+     4
+    ],
+    [
+     "sparkle",
+     "w5",
+     [
+      0,
+      1.5,
+      3
+     ],
+     5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "RED",
+     "color": "#ef4444",
+     "show": "w3",
+     "z": 7.0,
+     "hide": "w5",
+     "over": "andy",
+     "size": 0.55
+    },
+    {
+     "text": "FUZZY",
+     "color": "#f59e0b",
+     "show": "w5",
+     "z": 7.0,
+     "hide": "w7",
+     "over": "andy",
+     "size": 0.55
+    },
+    {
+     "text": "TINY",
+     "color": "#a855f7",
+     "show": "w7",
+     "z": 7.0,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.7
+    ],
+    [
+     "boing",
+     "w7",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "hands": "he is holding the elf; the signs say red and fuzzy",
+    "red": "RED sign",
+    "fuzzy": "FUZZY sign"
+   }
+  },
+  {
+   "text": "Anyway, I live on the shelf now.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      2.5,
+      -12.3,
+      5.6
+     ]
+    },
+    {
+     "prop": "elf_doll_andy",
+     "name": "my elf",
+     "pos": [
+      1.2,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    },
+    {
+     "prop": "elf_doll_jake",
+     "name": "jake",
+     "pos": [
+      3.8,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "shelf_frame",
+     "pos": [
+      2.5,
+      -11.649999999999999,
+      5.0
+     ],
+     "size": [
+      6.6,
+      1.4,
+      3.6
+     ]
+    },
+    {
+     "name": "af",
+     "pos": [
+      1.2,
+      -11.649999999999999,
+      5.9
+     ],
+     "size": [
+      1.8,
+      1.4,
+      2.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:shelf_frame",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    },
+    {
+     "at": "w2",
+     "on": "prop:af",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ]
+  },
+  {
+   "text": "Jake and I take turns watching you.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      2.5,
+      -12.3,
+      5.6
+     ]
+    },
+    {
+     "prop": "elf_doll_andy",
+     "name": "my elf",
+     "pos": [
+      1.2,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    },
+    {
+     "prop": "elf_doll_jake",
+     "name": "jake",
+     "pos": [
+      3.8,
+      -11.95,
+      5.71
+     ],
+     "scale": 1.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "jf",
+     "pos": [
+      3.8,
+      -11.649999999999999,
+      5.9
+     ],
+     "size": [
+      1.8,
+      1.4,
+      2.4
+     ]
+    },
+    {
+     "name": "af",
+     "pos": [
+      1.2,
+      -11.649999999999999,
+      5.9
+     ],
+     "size": [
+      1.8,
+      1.4,
+      2.4
+     ]
+    },
+    {
+     "name": "both",
+     "pos": [
+      2.5,
+      -11.649999999999999,
+      5.9
+     ],
+     "size": [
+      4.6,
+      1.4,
+      3.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "WATCHING YOU",
+     "color": "#ef4444",
+     "show": "w5",
+     "z": 8.6,
+     "pos": [
+      2.5,
+      -11.4,
+      8.3
+     ],
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:jf",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    },
+    {
+     "at": "w2",
+     "on": "prop:af",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    },
+    {
+     "at": "w5",
+     "on": "prop:both",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ],
+   "not_shown": {
+    "turns": "both elves on the shelf, side-eyeing you"
+   }
+  }
+ ]
+}

@@ -72,6 +72,10 @@ PROPS = {
     "snow_globe_shaken": dict(size=(1.1, 1.1, 1.5), hand=True),
     "snow_globe_cousin": dict(size=(1.1, 1.1, 1.5), hand=True),
     "snow_globe_giant": dict(size=(11.4, 11.4, 7.8), clear=True),        # see-through glass: never blocks a shot
+    "elf_doll":     dict(size=(1.1, 1.2, 2.6), hand=True),
+    "elf_doll_jake": dict(size=(1.1, 1.2, 2.6)),
+    "elf_doll_andy": dict(size=(1.1, 1.2, 2.6)),
+    "elf_doll_falling": dict(size=(1.1, 0.6, 3.2)),
     "wall_shelf":   dict(size=(6.0, 1.4, 1.1)),
     "side_table":   dict(size=(2.8, 2.8, 2.6)),
     "school_bell":  dict(size=(1.8, 1.0, 1.8)),
