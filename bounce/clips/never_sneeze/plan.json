@@ -1,0 +1,1648 @@
+{
+ "cast": {
+  "andy": "red",
+  "milo": "milo",
+  "lily": "lily",
+  "gran": "grandma",
+  "theo": "theo",
+  "teach": "teacher",
+  "princ": "principal",
+  "ben": "ben",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you sneeze, you swap bodies with the closest person.",
+   "set": "park",
+   "place": {
+    "milo": [
+     -2,
+     -6,
+     0
+    ],
+    "lily": [
+     3,
+     1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2,
+      1
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w7",
+     "face": "dizzy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w7",
+     "face": "dizzy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.7
+    ],
+    [
+     "boing",
+     "w6",
+     0.5
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "milo",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Achoo!",
+   "set": "park",
+   "place": {
+    "milo": [
+     1.8,
+     1,
+     0
+    ],
+    "lily": [
+     -1.8,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Grandma sneezed next to my brother Theo.",
+   "set": "driveway",
+   "place": {
+    "gran": [
+     -2.4,
+     0.5,
+     15
+    ],
+    "theo": [
+     2.4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "gran",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "gran",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "gran",
+     "do": "face",
+     "at": "w1+0.3",
+     "face": "dizzy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w1+0.3",
+     "face": "dizzy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.7
+    ],
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gran",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Now Grandma runs everywhere, and Theo naps all day.",
+   "set": "park",
+   "place": {
+    "gran": [
+     -9,
+     2,
+     -90
+    ],
+    "theo": [
+     3,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "run",
+     "at": 0,
+     "to": [
+      9,
+      2
+     ]
+    },
+    {
+     "who": "gran",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "sleep",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gran",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I never sneeze near anyone.",
+   "set": "school_front",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w4",
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But today, the classroom was full of dust.",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     -3.5,
+     -1.5,
+     0
+    ],
+    "zoe": [
+     3.5,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w3",
+     "pose": "headscrub",
+     "face": "pain"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w5",
+     "pose": "headscrub",
+     "face": "pain"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "ben",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My nose started to tickle.",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "headscrub",
+     "face": "pain"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then my teacher walked right past me.",
+   "set": "classroom",
+   "place": {
+    "teach": [
+     -7,
+     -1.5,
+     -90
+    ],
+    "andy": [
+     -3.5,
+     3,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "teach",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      5,
+      -1.5
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w2",
+     "face": "pain"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teach",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Achoo!",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     -2.4,
+     0.5,
+     15
+    ],
+    "teach": [
+     2.4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": 0
+    },
+    {
+     "who": "teach",
+     "do": "shock",
+     "at": 0
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "teach",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "teach",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.25,
+     "face": "dizzy"
+    },
+    {
+     "who": "teach",
+     "do": "face",
+     "at": 0.25,
+     "face": "dizzy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.7
+    ],
+    [
+     "boing",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "teach"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Now I was the teacher.",
+   "set": "classroom",
+   "place": {
+    "teach": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teach",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teach",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And the teacher was me.",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "arms_crossed",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The whole class stared at me.",
+   "set": "classroom",
+   "place": {
+    "ben": [
+     -4.8,
+     -1,
+     0
+    ],
+    "lily": [
+     4.8,
+     -1,
+     0
+    ],
+    "milo": [
+     -2.4,
+     1.5,
+     0
+    ],
+    "zoe": [
+     2.4,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.3,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I said, \"No homework.",
+   "set": "classroom",
+   "place": {
+    "teach": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teach",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "teach",
+     "do": "face",
+     "at": "w2",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teach",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Ever again.\"",
+   "set": "classroom",
+   "place": {
+    "teach": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teach",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teach",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "The whole class cheered.",
+   "set": "classroom",
+   "place": {
+    "ben": [
+     -4.8,
+     -1,
+     0
+    ],
+    "lily": [
+     4.8,
+     -1,
+     0
+    ],
+    "milo": [
+     -2.4,
+     1.5,
+     0
+    ],
+    "zoe": [
+     2.4,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.3,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then the principal walked in and said, \"What is going on here?\"",
+   "set": "classroom",
+   "place": {
+    "princ": [
+     8,
+     0.5,
+     90
+    ],
+    "teach": [
+     -2,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "princ",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2,
+      0.5
+     ]
+    },
+    {
+     "who": "princ",
+     "do": "face",
+     "at": "w5",
+     "face": "angry"
+    },
+    {
+     "who": "princ",
+     "do": "pose",
+     "at": "w7",
+     "pose": "arms_crossed",
+     "face": "angry"
+    },
+    {
+     "who": "teach",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "princ",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "princ",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "princ",
+      "teach"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Achoo!",
+   "set": "classroom",
+   "place": {
+    "teach": [
+     -2.4,
+     0.5,
+     15
+    ],
+    "princ": [
+     2.4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "teach",
+     "do": "shock",
+     "at": 0
+    },
+    {
+     "who": "princ",
+     "do": "shock",
+     "at": 0
+    },
+    {
+     "who": "teach",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "princ",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "teach",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "princ",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "teach",
+     "do": "face",
+     "at": 0.25,
+     "face": "dizzy"
+    },
+    {
+     "who": "princ",
+     "do": "face",
+     "at": 0.25,
+     "face": "dizzy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.7
+    ],
+    [
+     "boing",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teach",
+      "princ"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Now I was the principal.",
+   "set": "classroom",
+   "place": {
+    "princ": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "princ",
+     "do": "pose",
+     "at": "w2",
+     "pose": "flex_r",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "princ",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I made every day pizza day.",
+   "set": "cafeteria",
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "place": {
+    "princ": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     -4.6,
+     1.5,
+     15
+    ],
+    "zoe": [
+     4.6,
+     1.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "princ",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "princ",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It was perfect.",
+   "set": "cafeteria",
+   "place": {
+    "princ": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "princ",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "princ",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "princ",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Until I saw my old body at recess.",
+   "set": "park",
+   "props": [
+    {
+     "prop": "swing_set",
+     "name": "swings",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    }
+   ],
+   "place": {
+    "princ": [
+     -3,
+     3,
+     40
+    ],
+    "andy": [
+     2,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "princ",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "princ",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "On the swings.",
+   "set": "park",
+   "props": [
+    {
+     "prop": "swing_set",
+     "name": "swings",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    }
+   ],
+   "place": {
+    "andy": [
+     -2.2,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "sit",
+     "at": 0,
+     "on": "swing1",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:swings"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Laughing.",
+   "set": "park",
+   "props": [
+    {
+     "prop": "swing_set",
+     "name": "swings",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    }
+   ],
+   "place": {
+    "andy": [
+     -2.2,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "sit",
+     "at": 0,
+     "on": "swing1",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:swings"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Holding a bag of dust.",
+   "set": "park",
+   "props": [
+    {
+     "prop": "swing_set",
+     "name": "swings",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    }
+   ],
+   "place": {
+    "andy": [
+     -2.2,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "sit",
+     "at": 0,
+     "on": "swing1",
+     "face": "evil"
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:swings"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized.",
+   "set": "park",
+   "place": {
+    "princ": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "princ",
+     "do": "pose",
+     "at": "w2",
+     "pose": "headscrub",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "princ",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The dust was never an accident.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "evil"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My teacher planned the whole thing.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "think",
+     "face": "evil"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He just wanted to be a kid again.",
+   "set": "park",
+   "place": {
+    "andy": [
+     -3,
+     -8,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "And now?",
+   "set": "park",
+   "place": {
+    "princ": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "princ",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "princ",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He won't sneeze near me.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "andy",
+     "do": "backwards",
+     "at": "w1",
+     "dist": 3,
+     "dur": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Ever.",
+   "set": "park",
+   "place": {
+    "princ": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "princ",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "princ",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ],
+ "belly": false
+}

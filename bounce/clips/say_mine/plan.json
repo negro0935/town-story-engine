@@ -1,0 +1,2221 @@
+{
+ "cast": {
+  "andy": "red",
+  "jax": "jax",
+  "kai": "kai",
+  "teacher": "teacher",
+  "lily": "lily",
+  "zoe": "zoe",
+  "milo": "milo",
+  "ivy": "ivy",
+  "lady": "lunchlady"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you say \"mine,\" it becomes yours forever.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -7,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "ride",
+     "at": 0,
+     "to": [
+      7,
+      0.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      0,
+      6
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.7
+    ],
+    [
+     "ding",
+     "w6",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Kai said \"mine\" to a bike.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -1.5,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      2.5,
+      1
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "prop:bike"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      2.2,
+      0.5,
+      0.06
+     ],
+     "yaw": 90
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ],
+    [
+     "ding",
+     "w2",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Now it follows him everywhere.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "ride",
+     "at": 0,
+     "to": [
+      6,
+      0.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Lily said \"mine\" to a cookie.",
+   "set": "cafeteria",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hold",
+     "at": "w2",
+     "item": "cookie"
+    },
+    {
+     "who": "lily",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      1.5,
+      4
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ],
+    [
+     "ding",
+     "w2",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "It never runs out.",
+   "set": "cafeteria",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "lily",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I'm super careful with that word.",
+   "set": "school_hall",
+   "place": {
+    "andy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w3",
+     "pose": "cover",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But Jax isn't.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Jax is the biggest bully in school.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     0,
+     0
+    ],
+    "milo": [
+     -4.8,
+     0,
+     20
+    ],
+    "zoe": [
+     4.8,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "flex_r",
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "backwards",
+     "at": "w2",
+     "dist": 1.2,
+     "dur": 0.6
+    },
+    {
+     "who": "zoe",
+     "do": "backwards",
+     "at": "w2",
+     "dist": 1.2,
+     "dur": 0.6
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "milo",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He pointed at my phone.",
+   "set": "school_hall",
+   "place": {
+    "andy": [
+     -2,
+     0,
+     20
+    ],
+    "jax": [
+     2,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -2,
+      0
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Mine!\"",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      6
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "ding",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Poof!",
+   "set": "school_hall",
+   "place": {
+    "andy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "until": 0.12
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": 0.12
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.12,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.12,
+     0.7
+    ],
+    [
+     "pop",
+     0.12,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "It flew right into his hand.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "flew": "the phone poofs from Andy's hand into Jax's with sparkles"
+   }
+  },
+  {
+   "text": "He pointed at Milo's pizza.",
+   "set": "cafeteria",
+   "place": {
+    "milo": [
+     -2,
+     0.5,
+     20
+    ],
+    "jax": [
+     2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -2,
+      0
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w1",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Mine!\"",
+   "set": "cafeteria",
+   "place": {
+    "milo": [
+     -2,
+     0.5,
+     20
+    ],
+    "jax": [
+     2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0.1,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": 0.1
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0.1,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.7
+    ],
+    [
+     "pop",
+     0.1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "He pointed at Zoe's skateboard.",
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     -2,
+     0.5,
+     20
+    ],
+    "jax": [
+     2.4,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -2,
+      1.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w1",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "jax",
+      "prop:skateboard"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      -1.0,
+      1.8,
+      0.06
+     ],
+     "yaw": 90
+    }
+   ]
+  },
+  {
+   "text": "\"Mine!\"",
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     -2,
+     0.5,
+     20
+    ],
+    "jax": [
+     2.4,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": 0.2
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": 0.1
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0.1,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "jax",
+      "prop:skateboard"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      3.4,
+      1.8,
+      0.06
+     ],
+     "yaw": 90
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.7
+    ],
+    [
+     "pop",
+     0.1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Soon, nobody brought anything to school.",
+   "set": "school_front",
+   "place": {
+    "milo": [
+     -5.4,
+     0.5,
+     0
+    ],
+    "zoe": [
+     0,
+     0.5,
+     0
+    ],
+    "kai": [
+     5.4,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "sad"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "sad"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "zoe",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Even the teacher hid her coffee.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "mug"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w3",
+     "pose": "cover",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I made a plan.",
+   "set": "school_hall",
+   "place": {
+    "andy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "At lunch, I jumped up on a table.",
+   "set": "cafeteria",
+   "place": {
+    "andy": [
+     21,
+     5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "lift": {
+    "andy": 3.1
+   }
+  },
+  {
+   "text": "\"Who wants the biggest prize in the world?\"",
+   "set": "cafeteria",
+   "place": {
+    "andy": [
+     21,
+     5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w1",
+     "face": "talk"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "lift": {
+    "andy": 3.1
+   }
+  },
+  {
+   "text": "Jax pushed everyone out of the way.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     -9,
+     0.5,
+     -90
+    ],
+    "milo": [
+     -2,
+     -3,
+     0
+    ],
+    "kai": [
+     2.5,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      6,
+      0.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "fall_back",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "fall_back",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "\"Mine!\"",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      6
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "ding",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "he yelled.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Then I showed him the prize.",
+   "set": "cafeteria",
+   "place": {
+    "andy": [
+     21,
+     5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      10,
+      2
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "lift": {
+    "andy": 3.1
+   }
+  },
+  {
+   "text": "Every dirty dish in the cafeteria.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "prop:dish0",
+      "prop:dish1",
+      "prop:dish2",
+      "prop:dish3",
+      "prop:dish4",
+      "prop:dish5",
+      "prop:dish6",
+      "prop:dish7",
+      "prop:dish8",
+      "prop:dish9",
+      "prop:dish10",
+      "prop:dish11",
+      "prop:dish12",
+      "prop:dish13",
+      "prop:dish14",
+      "prop:dish15",
+      "prop:dish16",
+      "prop:dish17"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "dish0",
+     "pos": [
+      -3.6,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish1",
+     "pos": [
+      -3.6,
+      1.6,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish2",
+     "pos": [
+      -3.6,
+      1.6,
+      1.46
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish3",
+     "pos": [
+      -2.2,
+      2.4,
+      0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish4",
+     "pos": [
+      -2.2,
+      2.4,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish5",
+     "pos": [
+      -2.2,
+      2.4,
+      1.46
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish6",
+     "pos": [
+      2.2,
+      2.4,
+      0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish7",
+     "pos": [
+      2.2,
+      2.4,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish8",
+     "pos": [
+      2.2,
+      2.4,
+      1.46
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish9",
+     "pos": [
+      3.6,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish10",
+     "pos": [
+      3.6,
+      1.6,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish11",
+     "pos": [
+      3.6,
+      1.6,
+      1.46
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish12",
+     "pos": [
+      -4.6,
+      0,
+      0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish13",
+     "pos": [
+      -4.6,
+      0,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish14",
+     "pos": [
+      -4.6,
+      0,
+      1.46
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish15",
+     "pos": [
+      4.6,
+      0,
+      0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish16",
+     "pos": [
+      4.6,
+      0,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish17",
+     "pos": [
+      4.6,
+      0,
+      1.46
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Forever.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sad",
+     0.05,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Now Jax washes dishes every single day.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "prop:dish0",
+      "prop:dish3"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "dish0",
+     "pos": [
+      -3.6,
+      1.6,
+      0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish1",
+     "pos": [
+      -3.6,
+      1.6,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish2",
+     "pos": [
+      -3.6,
+      1.6,
+      1.46
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish3",
+     "pos": [
+      -2.2,
+      2.4,
+      0.06
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish4",
+     "pos": [
+      -2.2,
+      2.4,
+      0.76
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dish5",
+     "pos": [
+      -2.2,
+      2.4,
+      1.46
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And he can never give them back.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     -2,
+     0.5,
+     20
+    ],
+    "lady": [
+     2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hold_forward",
+     "face": "sad"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": "w3",
+     "pose": "arms_crossed",
+     "face": "smug"
+    },
+    {
+     "who": "lady",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "lady"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "give": "Jax holds the tray out to the lunch lady, who won't take it"
+   }
+  },
+  {
+   "text": "The whole school cheered.",
+   "set": "school_hall",
+   "place": {
+    "milo": [
+     -7.6,
+     0,
+     0
+    ],
+    "zoe": [
+     -2.3,
+     0,
+     0
+    ],
+    "kai": [
+     2.3,
+     0,
+     0
+    ],
+    "lily": [
+     6.9,
+     0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0.30000000000000004,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "zoe",
+      "kai",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "I felt like a hero.",
+   "set": "school_hall",
+   "place": {
+    "andy": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "flex_r",
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Then I got home.",
+   "set": "driveway",
+   "place": {
+    "andy": [
+     -6,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "wide",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "My baby sister pointed right at me.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     -2,
+     0.5,
+     20
+    ],
+    "ivy": [
+     2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -2,
+      0
+     ]
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "ivy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "scale": {
+    "ivy": 0.6
+   }
+  },
+  {
+   "text": "\"Mine.\"",
+   "set": "bedroom",
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      6
+     ]
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "scale": {
+    "ivy": 0.6
+   },
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "ding",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Uh oh.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now I belong to her.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     -1.2,
+     0.5,
+     20
+    ],
+    "ivy": [
+     1.2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "hug",
+     "at": 0,
+     "to": "andy"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "ivy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 40
+    }
+   ],
+   "scale": {
+    "ivy": 0.6
+   }
+  },
+  {
+   "text": "Forever.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sad",
+     0.05,
+     0.6
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2672 @@
+{
+ "cast": {
+  "andy": "red",
+  "gran": "grandma",
+  "dad": "dad",
+  "milo": "milo",
+  "lily": "lily",
+  "ben": "ben",
+  "zoe": "zoe",
+  "mia": "mia",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you laugh, you float up into the sky.",
+   "set": "park",
+   "place": {
+    "mia": [
+     0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": "w5",
+     "h": 8,
+     "dur": 1.4
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "And the only way down is to cry.",
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "kai",
+     "do": "land",
+     "at": "w4",
+     "dur": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "flying": {
+    "kai": 5
+   }
+  },
+  {
+   "text": "My grandma laughed at a joke twenty years ago.",
+   "set": "park",
+   "place": {
+    "gran": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "gran",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "gran",
+     "do": "fly",
+     "at": "w3",
+     "h": 7,
+     "dur": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gran",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "She's still up there.",
+   "set": "park",
+   "place": {
+    "gran": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gran",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "flying": {
+    "gran": 16
+   }
+  },
+  {
+   "text": "We wave at her every morning.",
+   "set": "driveway",
+   "place": {
+    "andy": [
+     -2.6,
+     0.5,
+     15
+    ],
+    "dad": [
+     2.6,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "wave",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I never laugh.",
+   "set": "school_front",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w4",
+     "pose": "arms_crossed",
+     "face": "neutral"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Ever.",
+   "set": "school_front",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But today was Milo's birthday party.",
+   "set": "park",
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ],
+    "lily": [
+     -4.6,
+     -0.5,
+     15
+    ],
+    "zoe": [
+     4.6,
+     -0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "hold",
+     "at": 0,
+     "item": "cake"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": [
+      "milo",
+      "lily",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "Everyone stood in the park with straight faces, trying so hard to stay serious.",
+   "set": "park",
+   "place": {
+    "andy": [
+     -6,
+     0.5,
+     10
+    ],
+    "lily": [
+     -2,
+     0.5,
+     0
+    ],
+    "ben": [
+     2,
+     0.5,
+     0
+    ],
+    "zoe": [
+     6,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "lily",
+      "ben",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "Then Milo did his famous chicken dance.",
+   "set": "park",
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "loop",
+     "at": 0,
+     "kind": "tantrum"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "Lily snorted.",
+   "set": "park",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "Whoosh!",
+   "set": "park",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "fly",
+     "at": 0,
+     "h": 7,
+     "dur": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "She floated right up into the sky.",
+   "set": "park",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "flying": {
+    "lily": 9
+   }
+  },
+  {
+   "text": "Then Ben giggled.",
+   "set": "park",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "Whoosh!",
+   "set": "park",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": 0,
+     "h": 7,
+     "dur": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Then Zoe.",
+   "set": "park",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "Whoosh!",
+   "set": "park",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "at": 0,
+     "h": 7,
+     "dur": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Even Milo laughed at his own dance.",
+   "set": "park",
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "loop",
+     "at": 0,
+     "kind": "tantrum",
+     "until": "w4"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "fly",
+     "at": "w4",
+     "h": 6,
+     "dur": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "Soon the whole party was floating like balloons.",
+   "set": "park",
+   "place": {
+    "lily": [
+     -7.5,
+     0.5,
+     10
+    ],
+    "ben": [
+     -2.5,
+     0.5,
+     0
+    ],
+    "zoe": [
+     2.5,
+     0.5,
+     0
+    ],
+    "milo": [
+     7.5,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w0",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "ben",
+      "zoe",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "lily": 8,
+    "ben": 8,
+    "zoe": 8,
+    "milo": 8
+   }
+  },
+  {
+   "text": "Only I was left on the ground.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": "w3",
+     "dir": "up"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "My dad walked up to me.",
+   "set": "park",
+   "place": {
+    "dad": [
+     -8,
+     0.5,
+     -90
+    ],
+    "andy": [
+     3,
+     -1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "He said, \"Want to hear the funniest joke in the world?\"",
+   "set": "park",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w4",
+     "pose": "tada",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "I said, \"Dad, no!\"",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "But he told it anyway.",
+   "set": "park",
+   "place": {
+    "dad": [
+     -2.6,
+     0.5,
+     20
+    ],
+    "andy": [
+     2.6,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "face": "talk"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "I held it in.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "blank"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I bit my lip.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "My face turned bright red.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Then he tickled me.",
+   "set": "park",
+   "place": {
+    "dad": [
+     -2.4,
+     0.5,
+     35
+    ],
+    "andy": [
+     2.4,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I laughed so hard, my feet left the ground.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "fly",
+     "at": "w5",
+     "h": 3,
+     "dur": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I floated up, up, up.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "fly",
+     "at": 0,
+     "h": 12,
+     "dur": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "flying": {
+    "andy": 3
+   }
+  },
+  {
+   "text": "Way up in the clouds, I found everyone.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ],
+    "lily": [
+     -3.8,
+     -1,
+     15
+    ],
+    "ben": [
+     3.8,
+     -1,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "wave",
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "lily",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "andy": 12,
+    "lily": 12,
+    "ben": 12
+   }
+  },
+  {
+   "text": "Lily, Ben, Zoe, Milo.",
+   "set": "park",
+   "place": {
+    "lily": [
+     -6,
+     0.5,
+     10
+    ],
+    "ben": [
+     -2,
+     0.5,
+     0
+    ],
+    "zoe": [
+     2,
+     0.5,
+     0
+    ],
+    "milo": [
+     6,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "wave",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "wave",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "wave",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "ben",
+      "zoe",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "lily": 12,
+    "ben": 12,
+    "zoe": 12,
+    "milo": 12
+   }
+  },
+  {
+   "text": "And Grandma.",
+   "set": "park",
+   "place": {
+    "gran": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "gran",
+     "do": "wave",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gran",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "flying": {
+    "gran": 12
+   }
+  },
+  {
+   "text": "She hugged me and said, \"Welcome to the sky, Andy.\"",
+   "set": "park",
+   "place": {
+    "gran": [
+     -1.6,
+     0.5,
+     20
+    ],
+    "andy": [
+     1.6,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "hug",
+     "at": 0,
+     "to": "andy",
+     "face": "love"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gran",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "gran": 12,
+    "andy": 12
+   }
+  },
+  {
+   "text": "Then she whispered a secret.",
+   "set": "park",
+   "place": {
+    "gran": [
+     -1.6,
+     0.5,
+     25
+    ],
+    "andy": [
+     1.6,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "gran",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face",
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gran",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "gran": 12,
+    "andy": 12
+   }
+  },
+  {
+   "text": "\"Your dad told me that same joke.",
+   "set": "park",
+   "place": {
+    "gran": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "gran",
+     "do": "pose",
+     "at": "w3",
+     "pose": "point",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gran",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "flying": {
+    "gran": 12
+   }
+  },
+  {
+   "text": "Twenty years ago.\"",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "flying": {
+    "andy": 12
+   }
+  },
+  {
+   "text": "Dad didn't trick me by accident.",
+   "set": "park",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He sent me up here on purpose.",
+   "set": "park",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So Grandma wouldn't be lonely anymore.",
+   "set": "park",
+   "place": {
+    "gran": [
+     -1.8,
+     0.5,
+     15
+    ],
+    "andy": [
+     1.8,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gran",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "gran": 12,
+    "andy": 12
+   }
+  },
+  {
+   "text": "I looked down.",
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": 0,
+     "dir": "down"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "flying": {
+    "andy": 12
+   }
+  },
+  {
+   "text": "Dad was waving at us.",
+   "set": "park",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "Then he told the joke one more time, to himself.",
+   "set": "park",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "And he laughed.",
+   "set": "park",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ]
+  },
+  {
+   "text": "Whoosh!",
+   "set": "park",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "fly",
+     "at": 0,
+     "h": 7,
+     "dur": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.5,
+      -2.5,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.5,
+      -2.0,
+      0
+     ],
+     "yaw": 40
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Now my whole family lives in the clouds.",
+   "set": "park",
+   "place": {
+    "dad": [
+     -4.4,
+     0.5,
+     10
+    ],
+    "andy": [
+     0,
+     1.5,
+     0
+    ],
+    "gran": [
+     4.4,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "gran",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "andy",
+      "gran"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "dad": 12,
+    "andy": 12,
+    "gran": 12
+   }
+  },
+  {
+   "text": "We have birthday cake every day.",
+   "set": "park",
+   "place": {
+    "dad": [
+     -4.4,
+     0.5,
+     10
+    ],
+    "andy": [
+     0,
+     1.5,
+     0
+    ],
+    "gran": [
+     4.4,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "cake"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie",
+     "face": "joy"
+    },
+    {
+     "who": "gran",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "andy",
+      "gran"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "dad": 12,
+    "andy": 12,
+    "gran": 12
+   }
+  },
+  {
+   "text": "And nobody ever has to stop laughing.",
+   "set": "park",
+   "place": {
+    "dad": [
+     -4.8,
+     0.5,
+     10
+    ],
+    "andy": [
+     0,
+     0.5,
+     0
+    ],
+    "gran": [
+     4.8,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w0",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "gran",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "andy",
+      "gran"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "dad": 12,
+    "andy": 12,
+    "gran": 12
+   },
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.5
+    ]
+   ]
+  }
+ ],
+ "belly": false
+}

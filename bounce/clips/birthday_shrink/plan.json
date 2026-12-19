@@ -1,0 +1,2464 @@
+{
+ "cast": {
+  "andy": "red",
+  "kai": "kai",
+  "lily": "lily",
+  "zoe": "zoe",
+  "ben": "ben",
+  "grandma": "grandma",
+  "fogg": "fogg",
+  "mom": "mom",
+  "dad": "dad",
+  "mia": "mia",
+  "nora": "nora",
+  "jax": "jax",
+  "dex": "dex",
+  "ivy": "ivy"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -8,
+     0.5,
+     -90
+    ],
+    "lily": [
+     2.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.4,
+      0.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w4",
+     "yaw": 30
+    },
+    {
+     "who": "lily",
+     "do": "hold",
+     "at": 0,
+     "item": "cake"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w5",
+     "face": "angry"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "shrink",
+     "at": "w9",
+     "to": 0.2,
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.7
+    ],
+    [
+     "boing",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "kai",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9+0.35",
+     "on": "kai",
+     "size": "medium",
+     "height": 1.3,
+     "az": 0,
+     "world_az": true,
+     "move": "hold"
+    }
+   ],
+   "text": "In this town, if you forget a birthday, you shrink."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "shrink",
+     "at": 0.05,
+     "to": 0.7,
+     "dur": 0.2
+    },
+    {
+     "who": "zoe",
+     "do": "shrink",
+     "at": "w1",
+     "to": 0.4,
+     "dur": 0.2
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "zoe",
+     "do": "vanish",
+     "at": "w4+0.2"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ],
+    [
+     "sparkle",
+     "w1",
+     0.7
+    ],
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": 2.4,
+     "az": 0
+    }
+   ],
+   "text": "Forget three, and you vanish forever."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "ben": [
+     -2.0,
+     0.5,
+     30
+    ],
+    "grandma": [
+     2.0,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "cake"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "shrink",
+     "at": "w2",
+     "to": 0.12,
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ],
+    [
+     "boing",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Ben forgot his grandma's birthday."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "ben": [
+     -0.4,
+     -4.6,
+     0
+    ]
+   },
+   "scale": {
+    "ben": 0.12
+   },
+   "lift": {
+    "ben": 3.05
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie",
+     "name": "cookies",
+     "pos": [
+      0.45,
+      -4.3,
+      3.05
+     ],
+     "scale": 2.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "prop:cookies"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Now he's smaller than a cookie."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag",
+     "until": "w3"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "fogg",
+     "do": "shrink",
+     "at": "w3",
+     "to": 0.22,
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "prop": "mailbag",
+     "name": "mailbag",
+     "pos": [
+      1.0,
+      0.9,
+      0
+     ],
+     "show": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ],
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Mr. Fogg forgot his own birthday."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     -0.9,
+     0.5,
+     -60
+    ]
+   },
+   "scale": {
+    "fogg": 0.22
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "fogg",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -0.2,
+      0.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mailbag",
+     "name": "mailbag",
+     "pos": [
+      0.9,
+      0.5,
+      0
+     ],
+     "scale": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "prop:mailbag"
+     ],
+     "size": "medium",
+     "height": 1.0,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Now his mailbag is bigger than him."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "talk"
+    },
+    {
+     "who": "grandma",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      8
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Grandma says there's one way back."
+  },
+  {
+   "set": "park",
+   "place": {
+    "grandma": [
+     0,
+     0.6,
+     0
+    ],
+    "lily": [
+     -5.2,
+     0.6,
+     15
+    ],
+    "kai": [
+     5.2,
+     0.6,
+     -15
+    ],
+    "mom": [
+     -2.6,
+     -3.6,
+     8
+    ],
+    "dad": [
+     2.6,
+     -3.6,
+     -8
+    ],
+    "mia": [
+     -7.8,
+     -3.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "talk"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "lily",
+      "grandma",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Sing happy birthday so loud the whole town sings along."
+  },
+  {
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "scale": {
+    "kai": 0.2
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "grow",
+     "at": "w2",
+     "to": 1.0,
+     "dur": 0.4
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "pose_at": "w4+0.3"
+    }
+   ],
+   "text": "Then you grow right back."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0.1
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug",
+     "face": "dizzy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "I'm Andy, and I forget everything."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 1.6,
+     "az": 0
+    }
+   ],
+   "text": "My shoes."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "facepalm",
+     "face": "sad"
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework",
+     "name": "homework",
+     "pos": [
+      1.6,
+      1.6,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:homework"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "My homework."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "dizzy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "over": "andy",
+     "color": "#facc15",
+     "show": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "My own name, once."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -2.0,
+     0.5,
+     30
+    ],
+    "andy": [
+     2.0,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "So Mom writes every birthday on a list for me."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 BIRTHDAYS",
+     "over": "andy",
+     "color": "#f472b6",
+     "show": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Today there were three."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -4.4,
+     0.5,
+     15
+    ],
+    "mia": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     4.4,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "mia",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Mom's, Mia's, and my best friend Nora's."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "andy": [
+     -2.0,
+     0.5,
+     30
+    ],
+    "jax": [
+     2.0,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper",
+     "until": "w2"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": "w2",
+     "item": "map_paper"
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Then Jax snatched my list."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper",
+     "until": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "jax",
+     "do": "loop",
+     "at": 0,
+     "until": "w2",
+     "kind": "scrub"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "evil"
+    }
+   ],
+   "props": [
+    {
+     "prop": "map_pile",
+     "name": "scraps",
+     "pos": [
+      0.6,
+      1.8,
+      0
+     ],
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.1,
+     0.7
+    ],
+    [
+     "ui_scratch",
+     "w2",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "He tore it to pieces."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ],
+    "dex": [
+     -2.0,
+     1.4,
+     15
+    ],
+    "ivy": [
+     2.0,
+     1.4,
+     -15
+    ]
+   },
+   "scale": {
+    "dex": 0.3,
+    "ivy": 0.3
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "smug"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax"
+     ],
+     "size": "medium",
+     "height": 1.6,
+     "az": 0
+    }
+   ],
+   "text": "Jax wanted to be the tallest kid in town."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -8,
+     0.5,
+     -90
+    ],
+    "andy": [
+     2.0,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2.0,
+      0.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 30
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mom",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Mom came home and smiled at me."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "shrink",
+     "at": "w2",
+     "to": 0.6,
+     "dur": 0.25
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 / 3",
+     "pos": [
+      0,
+      0.5,
+      5.2
+     ],
+     "color": "#facc15",
+     "show": "w2+0.2"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ],
+    [
+     "boing",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 3.0,
+     "az": 0,
+     "pose_at": "w2+0.3",
+     "move": "hold"
+    }
+   ],
+   "text": "I forgot. Shrink!"
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mia": [
+     -8,
+     0.5,
+     -90
+    ],
+    "andy": [
+     2.0,
+     0.5,
+     -30
+    ]
+   },
+   "scale": {
+    "andy": 0.6
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.8,
+      0.5
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -1.0,
+      -2.2,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    }
+   ],
+   "text": "Then Mia ran in with balloons."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "scale": {
+    "andy": 0.6
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "andy",
+     "do": "shrink",
+     "at": "w3",
+     "to": 0.15,
+     "dur": 0.25
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 / 3",
+     "pos": [
+      0,
+      0.5,
+      4.0
+     ],
+     "color": "#fb923c",
+     "show": "w3+0.2"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ],
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 2.4,
+     "az": 10,
+     "move": "hold"
+    }
+   ],
+   "text": "I forgot again. Shrink!"
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "andy": [
+     -0.4,
+     -4.6,
+     0
+    ]
+   },
+   "scale": {
+    "andy": 0.15
+   },
+   "lift": {
+    "andy": 3.05
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie",
+     "name": "cookies",
+     "pos": [
+      0.45,
+      -4.3,
+      3.05
+     ],
+     "scale": 2.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:cookies"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Now I was the size of a cookie."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "andy": [
+     0,
+     -4.6,
+     0
+    ]
+   },
+   "scale": {
+    "andy": 0.15
+   },
+   "lift": {
+    "andy": 3.05
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 / 3",
+     "pos": [
+      0,
+      -4.6,
+      4.4
+     ],
+     "color": "#ef4444",
+     "size": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "One more, and I'd vanish."
+  },
+  {
+   "set": "park",
+   "place": {
+    "nora": [
+     0,
+     0.6,
+     0
+    ],
+    "lily": [
+     -4.4,
+     0.6,
+     15
+    ],
+    "kai": [
+     4.4,
+     0.6,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hold",
+     "at": 0,
+     "item": "cake"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -2.2,
+      -2.8,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      2.4,
+      -3.0,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "nora",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Nora's party was at the park."
+  },
+  {
+   "set": "park",
+   "place": {
+    "andy": [
+     -5,
+     0.5,
+     -90
+    ]
+   },
+   "scale": {
+    "andy": 0.15
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "wide",
+     "height": 0.9,
+     "az": 40,
+     "follow": true
+    }
+   ],
+   "text": "I ran as fast as my tiny legs could go."
+  },
+  {
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     -1.0,
+     0
+    ],
+    "andy": [
+     0.3,
+     2.0,
+     180
+    ]
+   },
+   "scale": {
+    "andy": 0.15
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2+0.35",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "jax"
+     ],
+     "size": "medium",
+     "height": 0.7,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Jax blocked the way with his giant sneaker."
+  },
+  {
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "scale": {
+    "andy": 0.15
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": 0.6,
+     "az": 0
+    }
+   ],
+   "text": "That's when I remembered Grandma's rule."
+  },
+  {
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.9,
+     0
+    ]
+   },
+   "scale": {
+    "andy": 0.15
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "andy",
+     "do": "fly",
+     "at": "w1",
+     "h": 4.6,
+     "dur": 1.0
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      5.5,
+      -4.0,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:microphone",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "I climbed up the microphone at the party."
+  },
+  {
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.9,
+     0
+    ],
+    "mom": [
+     -3.6,
+     1.2,
+     20
+    ],
+    "mia": [
+     3.4,
+     2.0,
+     -25
+    ],
+    "nora": [
+     7.4,
+     0.4,
+     -30
+    ]
+   },
+   "scale": {
+    "andy": 0.15
+   },
+   "lift": {
+    "andy": 4.6
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "talk"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "hop",
+     "at": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      0,
+      0.0,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": 4.6,
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "mom",
+      "mia",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "I sang happy birthday to Mom, Mia and Nora."
+  },
+  {
+   "set": "park",
+   "place": {
+    "grandma": [
+     0,
+     0.6,
+     0
+    ],
+    "lily": [
+     -5.2,
+     0.6,
+     15
+    ],
+    "kai": [
+     5.2,
+     0.6,
+     -15
+    ],
+    "mom": [
+     -2.6,
+     -3.6,
+     8
+    ],
+    "dad": [
+     2.6,
+     -3.6,
+     -8
+    ],
+    "mia": [
+     -7.8,
+     -3.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "grandma",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "The whole town sang along."
+  },
+  {
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "scale": {
+    "andy": 0.15
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "grow",
+     "at": 0.05,
+     "to": 0.35,
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.05,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 1.4,
+     "az": 0,
+     "move": "hold",
+     "pose_at": 0.4
+    }
+   ],
+   "text": "I grew."
+  },
+  {
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "scale": {
+    "andy": 0.35
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "grow",
+     "at": 0.05,
+     "to": 0.65,
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.05,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 2.4,
+     "az": 0,
+     "move": "hold",
+     "pose_at": 0.4
+    }
+   ],
+   "text": "And grew."
+  },
+  {
+   "set": "park",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     -4.0,
+     0.5,
+     20
+    ],
+    "mia": [
+     4.0,
+     0.5,
+     -20
+    ]
+   },
+   "scale": {
+    "andy": 0.65
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "grow",
+     "at": 0.05,
+     "to": 1.0,
+     "dur": 0.35
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.05,
+     0.6
+    ],
+    [
+     "sparkle",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "andy",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "And grew right back."
+  },
+  {
+   "set": "park",
+   "place": {
+    "jax": [
+     -2.0,
+     0.5,
+     30
+    ],
+    "nora": [
+     2.0,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hold",
+     "at": 0,
+     "item": "cake"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "shrink",
+     "at": "w3",
+     "to": 0.12,
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ],
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Then Jax forgot Nora's birthday."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     0,
+     -4.6,
+     0
+    ]
+   },
+   "scale": {
+    "jax": 0.12
+   },
+   "lift": {
+    "jax": 4.75
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "pos": [
+      0,
+      -4.6,
+      3.05
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "prop:cookie jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Now he lives in the cookie jar."
+  }
+ ],
+ "belly": false
+}
