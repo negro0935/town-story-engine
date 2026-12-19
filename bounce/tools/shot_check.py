@@ -12,6 +12,10 @@ Flags, per shot (sampled just after the cut and at its middle):
   CLIP    bodies overlap a creature, or extras overlap cast/each other (the old check skipped extras)
 """
 import math
+import os as _os
+import sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "core"))
+from propinfo import CLEAR  # noqa: E402
 
 ASPECT = 9 / 16.0
 
@@ -89,6 +93,8 @@ def _prop_boxes(S, t):
             if abs(((yaw + 45) % 180) - 45) > 45:          # turned ~90 deg: swap the footprint
                 sx, sy = sy, sx
             if sz < 0.3:                       # flat things on the floor (mud, paper) never block
+                continue
+            if p.get("prop") in CLEAR:         # glass (the giant snow globe) never blocks
                 continue
             out.append(((p.get("name") or "prop") + "@(%.0f,%.0f)" % (x, y), [x - sx / 2, y - sy / 2, z], [x + sx / 2, y + sy / 2, z + sz]))
     return out

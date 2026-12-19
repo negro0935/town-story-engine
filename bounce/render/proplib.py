@@ -929,12 +929,128 @@ def _wrapped_at(k, x, y, w, d, h, paper, stripe, ribbon):
         k.sphere(0.14, (x + sx * 0.16, y, h + 0.08), ribbon, scale=(1.25, 0.6, 0.8), emit=0.15)
 
 
+
+# ------------------------------------------------------------------ snow globes
+
+def _glass(alpha=0.14):
+    key = ("__glass", alpha)
+    if key not in _MATS:
+        m = S.mat("prop_globe_glass", "#e8f7ff", 0.03, 0.0, 0.9)
+        m.node_tree.nodes["Principled BSDF"].inputs["Alpha"].default_value = alpha
+        for attr, val in (("surface_render_method", "BLENDED"), ("blend_method", "BLEND")):
+            try:
+                setattr(m, attr, val)
+            except Exception:
+                pass
+        _MATS[key] = m
+    return _MATS[key]
+
+
+def _tiny_kid(k, x, y, z, h, shirt, hair, wave=True):
+    """A tiny blocky person (h = total height) standing at (x, y, z), facing +y, one arm waving."""
+    u = h / 5.0
+    k.box((1.6 * u, 0.8 * u, 2.0 * u), (x, y, z + 2.0 * u), "#1e3a8a", bevel=0.0)            # legs
+    k.box((2.0 * u, 1.0 * u, 2.0 * u), (x, y, z + 3.4 * u), shirt, bevel=0.0)                # torso
+    k.box((1.1 * u, 1.1 * u, 1.1 * u), (x, y, z + 4.5 * u), "#f5c89a", bevel=0.0)            # head
+    k.box((1.25 * u, 1.2 * u, 0.4 * u), (x, y - 0.05 * u, z + 5.1 * u), hair, bevel=0.0)      # hair
+    k.box((0.6 * u, 0.7 * u, 1.9 * u), (x - 1.3 * u, y, z + 3.3 * u), shirt, bevel=0.0)       # arm down
+    if wave:
+        k.box((0.6 * u, 0.7 * u, 1.9 * u), (x + 1.45 * u, y, z + 4.6 * u), shirt, rot=(0, -25, 0), bevel=0.0)
+    for ex in (-0.25, 0.25):                                                                  # eyes
+        k.box((0.16 * u, 0.05 * u, 0.22 * u), (x + ex * u, y + 0.56 * u, z + 4.6 * u), "#111111", bevel=0.0)
+
+
+def _globe(k, R, inside="tree", flakes=18, seed=5, base="#7c2d12", trim="#facc15"):
+    """Snow globe of glass radius R standing on its base (bottom at z 0)."""
+    r = random.Random(seed)
+    bh = 0.62 * R
+    k.cyl(0.92 * R, bh, (0, 0, bh / 2), base, r2=0.78 * R, rough=0.5, bevel=0.04 * R)
+    k.torus(0.86 * R, 0.07 * R, (0, 0, 0.22 * R), trim, rough=0.3)
+    cz = bh + 0.72 * R
+    k.cyl(0.74 * R, 0.08 * R, (0, 0, bh + 0.04 * R), "#ffffff", rough=0.9, bevel=0.0)       # snow floor
+    for _ in range(4):
+        k.sphere(0.22 * R, (r.uniform(-0.45, 0.45) * R, r.uniform(-0.45, 0.45) * R, bh + 0.08 * R), "#f8fafc",
+                 scale=(1, 1, 0.35), rough=0.9)
+    fz = bh + 0.08 * R
+    if inside in ("tree", "girl"):
+        tx = -0.32 * R if inside == "girl" else 0.0
+        k.cyl(0.07 * R, 0.25 * R, (tx, -0.15 * R, fz + 0.12 * R), "#78350f", sides=8)
+        for i, (rr, zz) in enumerate(((0.36, 0.38), (0.27, 0.66), (0.17, 0.9))):
+            k.cyl(rr * R, 0.4 * R, (tx, -0.15 * R, fz + zz * R), "#15803d", r2=0.02 * R, sides=12, bevel=0.0)
+        k.sphere(0.06 * R, (tx, -0.15 * R, fz + 1.12 * R), "#facc15", emit=1.5)
+    if inside == "tree":
+        k.sphere(0.2 * R, (0.42 * R, 0.2 * R, fz + 0.18 * R), "#ffffff", rough=0.9)          # tiny snowman
+        k.sphere(0.14 * R, (0.42 * R, 0.2 * R, fz + 0.48 * R), "#ffffff", rough=0.9)
+        k.box((0.04 * R, 0.12 * R, 0.04 * R), (0.42 * R, 0.33 * R, fz + 0.5 * R), "#f97316", bevel=0.0)
+    if inside == "girl":
+        _tiny_kid(k, 0.22 * R, 0.1 * R, fz, 1.05 * R, "#ec4899", "#7c2d12")
+    for _ in range(flakes):                                                                   # snow in the water
+        a, e, d = r.uniform(0, 6.283), r.uniform(-0.2, 1.2), r.uniform(0.15, 0.9) * R
+        z = cz + (e - 0.45) * 0.95 * R
+        rad = math.sqrt(max(0.0, R * R * 0.8 - (z - cz) ** 2))
+        d = min(d, rad)
+        if z < fz + 0.1 * R:
+            continue
+        k.sphere(0.035 * R, (d * math.cos(a), d * math.sin(a), z), "#ffffff", emit=0.6)
+    g = k.sphere(R, (0, 0, cz), "#e8f7ff", rough=0.03)
+    g.data.materials[0] = _glass()
+    return g
+
+
+def snow_globe(k):
+    """Snow globe held in hand (~1.1 wide): a tiny tree and snowman, snow settled."""
+    _globe(k, 0.55, "tree", flakes=10)
+
+
+def snow_globe_shaken(k):
+    """The same snow globe just after a shake: a blizzard inside."""
+    _globe(k, 0.55, "tree", flakes=70, seed=8)
+
+
+def snow_globe_cousin(k):
+    """A snow globe with a tiny waving girl inside (the cousin), sits on a shelf."""
+    _globe(k, 0.55, "girl", flakes=14, seed=3, base="#1e3a8a", trim="#e5e7eb")
+
+
+def snow_globe_giant(k):
+    """Life-size snow globe around a standing person (put the actor at its center). Glass radius 5.6."""
+    R = 5.6
+    k.cyl(5.7, 0.9, (0, 0, 0.45), "#7c2d12", rough=0.5, bevel=0.1)                         # base ring (low)
+    k.torus(5.75, 0.22, (0, 0, 0.6), "#facc15", rough=0.3)
+    k.cyl(5.2, 0.14, (0, 0, 0.07), "#ffffff", rough=0.9, bevel=0.0)                         # snow floor
+    r = random.Random(4)
+    for i in range(3):                                                                       # tiny pines inside
+        a = math.radians(205 + i * 22)
+        x, y = 3.6 * math.cos(a), 3.6 * math.sin(a)
+        for rr, zz in ((1.0, 1.0), (0.75, 1.8), (0.45, 2.5)):
+            k.cyl(rr, 1.1, (x, y, zz), "#15803d", r2=0.05, sides=12, bevel=0.0)
+    for _ in range(60):
+        a, d, z = r.uniform(0, 6.283), r.uniform(1.0, 4.6), r.uniform(1.0, 8.5)
+        k.sphere(0.09, (d * math.cos(a), d * math.sin(a), z), "#ffffff", emit=0.6)
+    g = k.sphere(R, (0, 0, 2.2), "#e8f7ff", rough=0.03)
+    g.data.materials[0] = _glass(0.1)
+
+
+def wall_shelf(k):
+    """A wooden wall shelf (6 wide); place its pos z at the board height, against a back wall."""
+    k.box((6.0, 1.4, 0.22), (0, 0, 0), "#7c4a22", bevel=0.05)
+    for x in (-2.4, 2.4):
+        k.box((0.25, 1.0, 0.9), (x, -0.2, -0.55), "#5b3a1e", bevel=0.05)
+
+
+def side_table(k):
+    """Small round side table (top at z 2.6)."""
+    k.cyl(1.4, 0.2, (0, 0, 2.5), "#92400e", sides=28, bevel=0.05)
+    k.cyl(0.18, 2.4, (0, 0, 1.2), "#78350f", sides=12)
+    k.cyl(0.8, 0.15, (0, 0, 0.08), "#78350f", sides=20)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table").split()}
 
 
 def build(name, parent=None):

@@ -1,0 +1,1427 @@
+{
+ "cast": {
+  "andy": "red",
+  "mia": "mia",
+  "zoe": "zoe",
+  "grandma": "grandma"
+ },
+ "beats": [
+  {
+   "text": "In my town, if you shake a snow globe\u2026 you end up inside it.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     0,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "snow_globe"
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": "w5",
+     "item": "snow_globe_shaken"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w12",
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "props": [
+    {
+     "prop": "snow_globe_giant",
+     "name": "giant globe",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "show": "w12"
+    }
+   ],
+   "snow": [
+    {
+     "pos": [
+      0,
+      0.5
+     ],
+     "area": 6.5,
+     "n": 90,
+     "height": 7.5,
+     "size": 0.14,
+     "from": "w12"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w12",
+     0.7
+    ],
+    [
+     "boing",
+     "w12",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w12",
+     [
+      0,
+      0.5,
+      3
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w12",
+     "on": "mia",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My cousin shook one last winter.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": 0,
+     "item": "snow_globe"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": "w2",
+     "item": "snow_globe_shaken"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LAST WINTER",
+     "color": "#3b82f6",
+     "show": "w4",
+     "z": 7.0,
+     "over": "zoe",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She's still waving at us from the shelf.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      3.0,
+      -12.3,
+      9.4
+     ]
+    },
+    {
+     "prop": "snow_globe_cousin",
+     "name": "cousin globe",
+     "pos": [
+      1.4,
+      -12.3,
+      9.51
+     ],
+     "scale": 1.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:cousin globe",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "prop:shelf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "waving": "the tiny girl in the globe has her arm up, waving"
+   }
+  },
+  {
+   "text": "So when Grandma gave me a snow globe for Christmas, I didn't touch it.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     2.6,
+     0.5,
+     -30
+    ],
+    "andy": [
+     -2.6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "snow_globe"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hold_forward",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w11",
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w12",
+     "pose": "arms_crossed"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "gave": "Grandma holds the snow globe out to Andy",
+    "christmas": "the Christmas living room: tree, lights, stockings"
+   }
+  },
+  {
+   "text": "Not once.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": 0.1,
+     "turn": -25
+    }
+   ],
+   "signs": [
+    {
+     "text": "NOT ONCE",
+     "color": "#ef4444",
+     "show": 0.02,
+     "z": 6.5,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I put it on the highest shelf.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     4.6,
+     -8.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "smug"
+    }
+   ],
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      3.0,
+      -12.3,
+      9.4
+     ]
+    },
+    {
+     "prop": "snow_globe_cousin",
+     "name": "cousin globe",
+     "pos": [
+      1.4,
+      -12.3,
+      9.51
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "snow_globe",
+     "name": "snow globe",
+     "pos": [
+      4.6,
+      -12.3,
+      9.51
+     ],
+     "scale": 1.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "prop:snow globe",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "put": "the globe up on the high shelf"
+   }
+  },
+  {
+   "text": "I walked past it very carefully.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     4.6,
+     -8.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      4.6,
+      -3.0
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      3.0,
+      -12.3,
+      9.4
+     ]
+    },
+    {
+     "prop": "snow_globe_cousin",
+     "name": "cousin globe",
+     "pos": [
+      1.4,
+      -12.3,
+      9.51
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "snow_globe",
+     "name": "snow globe",
+     "pos": [
+      4.6,
+      -12.3,
+      9.51
+     ],
+     "scale": 1.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Then the dog ran by.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "side_table",
+     "name": "table",
+     "pos": [
+      -2.4,
+      -9.6,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dog7",
+     "style": "dog:#c58a50",
+     "at": [
+      9.0,
+      -6.0,
+      -90
+     ],
+     "scale": 1.0,
+     "walk": [
+      [
+       0.05,
+       -9.0,
+       -6.0
+      ]
+     ],
+     "speed": 9.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -6.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 1.5,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "His tail hit the table.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "side_table",
+     "name": "table",
+     "pos": [
+      -2.4,
+      -9.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -2.4,
+       -9.6,
+       0
+      ],
+      [
+       "w2",
+       -2.4,
+       -9.6,
+       0
+      ],
+      [
+       "w2+0.12",
+       -2.4,
+       -9.6,
+       9
+      ],
+      [
+       "w2+0.3",
+       -2.4,
+       -9.6,
+       -7
+      ],
+      [
+       "w2+0.5",
+       -2.4,
+       -9.6,
+       3
+      ],
+      [
+       "w4",
+       -2.4,
+       -9.6,
+       0
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dog8",
+     "style": "dog:#c58a50",
+     "at": [
+      -0.2,
+      -8.0,
+      -90
+     ],
+     "scale": 1.0,
+     "walk": [
+      [
+       0.05,
+       -6.0,
+       -8.0
+      ]
+     ],
+     "speed": 6.0
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     "w2",
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "BONK!",
+     "color": "#f97316",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      -2.4,
+      -9.6,
+      5.0
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -2.4,
+      "y": -9.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 1.8,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "tail": "the dog brushes past the table"
+   }
+  },
+  {
+   "text": "The snow globe wobbled.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "wall_shelf",
+     "name": "shelf",
+     "pos": [
+      3.0,
+      -12.3,
+      9.4
+     ]
+    },
+    {
+     "prop": "snow_globe",
+     "name": "snow globe",
+     "pos": [
+      4.6,
+      -12.3,
+      9.51
+     ],
+     "scale": 1.3,
+     "path": [
+      [
+       0,
+       4.6,
+       -12.3,
+       0,
+       9.51,
+       0
+      ],
+      [
+       "w2",
+       4.6,
+       -12.3,
+       0,
+       9.51,
+       0
+      ],
+      [
+       "w2+0.15",
+       4.6,
+       -12.3,
+       0,
+       9.51,
+       13
+      ],
+      [
+       "w2+0.35",
+       4.6,
+       -12.3,
+       0,
+       9.51,
+       -12
+      ],
+      [
+       "w3+0.1",
+       4.6,
+       -12.3,
+       0,
+       9.51,
+       15
+      ],
+      [
+       "w3+0.35",
+       4.6,
+       -12.3,
+       0,
+       9.51,
+       -14
+      ],
+      [
+       "w3+0.6",
+       4.6,
+       -12.3,
+       0,
+       9.51,
+       16
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "plate",
+     "w3",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:snow globe",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I dove.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     1.0,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "fall",
+     "at": "w1+0.35",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I caught it.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "snow_globe"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CAUGHT IT!",
+     "color": "#22c55e",
+     "show": "w1",
+     "z": 6.5,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "It was perfectly still.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "snow_globe"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "PERFECTLY STILL",
+     "color": "#93c5fd",
+     "show": "w2",
+     "z": 6.5,
+     "over": "andy",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "I saved it.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "snow_globe"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SAVED!",
+     "color": "#22c55e",
+     "show": "w1",
+     "z": 6.5,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I let out a huge breath.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "snow_globe"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w4",
+     "face": "sleep"
+    }
+   ],
+   "signs": [
+    {
+     "text": "PHEW...",
+     "color": "#e5e7eb",
+     "show": "w4",
+     "z": 6.5,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "not_shown": {
+    "breath": "the PHEW sign and a big sigh"
+   }
+  },
+  {
+   "text": "Then Grandma said, \"Ooh, let me see it!\"",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     2.4,
+     0.5,
+     -30
+    ],
+    "andy": [
+     -2.4,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hold_forward",
+     "face": "talk"
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "snow_globe"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "OOH!",
+     "color": "#f472b6",
+     "show": "w3",
+     "z": 7.0,
+     "over": "grandma",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And she shook it.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     2.4,
+     0.5,
+     -20
+    ],
+    "andy": [
+     -2.4,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "snow_globe"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": "w2",
+     "item": "snow_globe_shaken"
+    },
+    {
+     "who": "grandma",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "grandma",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "face": "scream"
+    },
+    {
+     "who": "andy",
+     "do": "hide",
+     "at": "w3+0.2"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3+0.2",
+     0.7
+    ],
+    [
+     "boing",
+     "w3+0.2",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w3+0.2",
+     [
+      -2.4,
+      0.5,
+      3
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Hi.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     -13.0,
+     0.5,
+     -10
+    ]
+   },
+   "props": [
+    {
+     "prop": "snow_globe_giant",
+     "name": "giant globe",
+     "pos": [
+      0,
+      0.5,
+      0
+     ]
+    },
+    {
+     "prop": "snow_globe_giant",
+     "name": "cousin's globe",
+     "pos": [
+      -13.0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "snow": [
+    {
+     "pos": [
+      0,
+      0.5
+     ],
+     "area": 6.5,
+     "n": 90,
+     "height": 7.5,
+     "size": 0.14
+    },
+    {
+     "pos": [
+      -13.0,
+      0.5
+     ],
+     "area": 6.5,
+     "n": 90,
+     "height": 7.5,
+     "size": 0.14
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "wave",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "It's cold in here.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     -13.0,
+     0.5,
+     -10
+    ]
+   },
+   "props": [
+    {
+     "prop": "snow_globe_giant",
+     "name": "giant globe",
+     "pos": [
+      0,
+      0.5,
+      0
+     ]
+    },
+    {
+     "prop": "snow_globe_giant",
+     "name": "cousin's globe",
+     "pos": [
+      -13.0,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "snow": [
+    {
+     "pos": [
+      0,
+      0.5
+     ],
+     "area": 6.5,
+     "n": 90,
+     "height": 7.5,
+     "size": 0.14
+    },
+    {
+     "pos": [
+      -13.0,
+      0.5
+     ],
+     "area": 6.5,
+     "n": 90,
+     "height": 7.5,
+     "size": 0.14
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "sad"
+    },
+    {
+     "who": "zoe",
+     "do": "wave",
+     "at": 0.2
+    }
+   ],
+   "signs": [
+    {
+     "text": "BRRR!",
+     "color": "#93c5fd",
+     "show": "w1",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": [
+      "andy",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ]
+}

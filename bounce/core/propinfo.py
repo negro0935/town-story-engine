@@ -68,6 +68,12 @@ PROPS = {
     "present_blue": dict(size=(0.9, 0.9, 1.6)),
     "present_big":  dict(size=(2.6, 2.2, 2.9), hand=True),
     "present_pile": dict(size=(4.4, 3.0, 1.6)),
+    "snow_globe":   dict(size=(1.1, 1.1, 1.5), hand=True),
+    "snow_globe_shaken": dict(size=(1.1, 1.1, 1.5), hand=True),
+    "snow_globe_cousin": dict(size=(1.1, 1.1, 1.5), hand=True),
+    "snow_globe_giant": dict(size=(11.4, 11.4, 7.8), clear=True),        # see-through glass: never blocks a shot
+    "wall_shelf":   dict(size=(6.0, 1.4, 1.1)),
+    "side_table":   dict(size=(2.8, 2.8, 2.6)),
     "school_bell":  dict(size=(1.8, 1.0, 1.8)),
     "car_keys":     dict(size=(1.2, 1.6, 0.3), hand=True),
     "alarm_clock":  dict(size=(1.2, 0.6, 0.8)),
@@ -101,6 +107,7 @@ PROPS = {
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
+CLEAR = {k for k, v in PROPS.items() if v.get("clear")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.
 SURFACES = {
