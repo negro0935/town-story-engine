@@ -1163,11 +1163,11 @@ def chimney(k):
     brick, cap, snow = "#b4532a", "#9ca3af", "#ffffff"
     k.box((14.0, 9.0, 0.6), (0, -2.0, 0.6), "#374151", rot=(-14, 0, 0), rough=0.8, bevel=0.05)    # roof slab
     k.box((14.2, 9.1, 0.12), (0, -2.0, 0.98), snow, rot=(-14, 0, 0), rough=0.9, bevel=0.03)
-    O, T, H = 3.4, 0.45, 3.3
+    O, T, H = 3.4, 0.45, 2.3
     for sx in (-1, 1):
         k.box((T, O, H), (sx * (O - T) / 2, 0, H / 2), brick, rough=0.85, bevel=0.03)
         k.box((O, T, H), (0, sx * (O - T) / 2, H / 2), brick, rough=0.85, bevel=0.03)
-    for z in (0.8, 1.6, 2.4):                                                                      # mortar lines
+    for z in (0.75, 1.5):                                                                          # mortar lines
         k.box((O + 0.02, 0.06, 0.06), (0, O / 2, z), "#e7c7b2", rough=0.9, bevel=0.0)
     for sx in (-1, 1):                                                                             # cap rim
         k.box((0.6, O + 0.5, 0.3), (sx * (O + 0.5 - 0.6) / 2, 0, H + 0.15), cap, bevel=0.03)

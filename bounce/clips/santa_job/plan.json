@@ -361,12 +361,12 @@
     {
      "name": "duo",
      "pos": [
-      -1.6,
+      -1.2,
       -0.1,
       2.0
      ],
      "size": [
-      6.5,
+      7.6,
       2.0,
       4.5
      ]
@@ -435,16 +435,16 @@
    ],
    "frames": [
     {
-     "name": "pf",
+     "name": "duo",
      "pos": [
-      -3.4,
-      -0.4,
-      1.6
+      -1.2,
+      -0.1,
+      2.0
      ],
      "size": [
-      2.6,
+      7.6,
       2.0,
-      1.6
+      4.5
      ]
     }
    ],
@@ -466,8 +466,8 @@
    "shots": [
     {
      "at": 0,
-     "on": "prop:pf",
-     "size": "close",
+     "on": "prop:duo",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "el": 0
@@ -610,16 +610,16 @@
    ],
    "frames": [
     {
-     "name": "pf",
+     "name": "duo",
      "pos": [
-      -3.4,
-      -0.4,
-      1.6
+      -1.2,
+      -0.1,
+      2.0
      ],
      "size": [
-      2.6,
+      7.6,
       2.0,
-      1.6
+      4.5
      ]
     }
    ],
@@ -640,8 +640,8 @@
    "shots": [
     {
      "at": 0,
-     "on": "prop:pf",
-     "size": "close",
+     "on": "prop:duo",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "el": 0
@@ -691,11 +691,27 @@
     },
     {
      "prop": "crumbs_floor",
-     "name": "crumbs",
+     "name": "floor mess",
      "pos": [
       -0.4,
-      1.0,
+      1.6,
       0
+     ],
+     "scale": 1.5
+    }
+   ],
+   "frames": [
+    {
+     "name": "cf",
+     "pos": [
+      -0.4,
+      2.2,
+      0.5
+     ],
+     "size": [
+      7.0,
+      4.0,
+      1.0
      ]
     }
    ],
@@ -727,11 +743,14 @@
     {
      "at": 0,
      "on": "andy",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 0
     }
-   ]
+   ],
+   "not_shown": {
+    "crumbs": "crumbs all over the floor around his feet"
+   }
   },
   {
    "text": "Then I looked down.",
@@ -1253,9 +1272,6 @@
      0
     ]
    },
-   "scale": {
-    "santa": 0.85
-   },
    "props": [
     {
      "prop": "chimney",
@@ -1331,9 +1347,6 @@
      0
     ]
    },
-   "scale": {
-    "santa": 0.85
-   },
    "props": [
     {
      "prop": "chimney",
@@ -1383,16 +1396,16 @@
      "text": "4,000,000 TO GO",
      "color": "#ef4444",
      "show": "w0",
-     "z": 6.8,
+     "z": 6.6,
      "over": "santa",
-     "size": 0.5
+     "size": 0.38
     }
    ],
    "shots": [
     {
      "at": 0,
      "on": "santa",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 0
     },
