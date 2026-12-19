@@ -642,7 +642,7 @@
      "who": "andy",
      "do": "pose",
      "at": "w3",
-     "pose": "hands_on_face",
+     "pose": "arms_crossed",
      "face": "worried"
     },
     {
@@ -720,7 +720,7 @@
    ],
    "not_shown": {
     "blinking": "close-up of his wide, unblinking eyes",
-    "breathing": "hands over his mouth"
+    "breathing": "NO BREATHING sign, worried face"
    }
   },
   {
