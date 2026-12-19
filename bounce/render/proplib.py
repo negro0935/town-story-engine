@@ -1105,12 +1105,81 @@ def elf_doll_falling(k):
     _elf(k, sit=False)
 
 
+
+# ------------------------------------------------------------------ santa's job props (2026-12-19)
+
+def _plate(k):
+    k.cyl(0.8, 0.07, (0, 0, 0.035), "#f8fafc", r2=0.62, sides=28, rough=0.3, bevel=0.02)
+    k.torus(0.7, 0.04, (0, 0, 0.07), "#3b82f6", rough=0.3)
+
+
+def _choc_cookie(k, x, y, z, r=0.3, tilt=(0, 0, 0), seed=1):
+    k.cyl(r, 0.1, (x, y, z), "#c98a4b", rot=tilt, sides=20, bevel=0.03)
+    rng = random.Random(seed)
+    for _ in range(6):
+        k.box((0.07, 0.07, 0.05), (x + rng.uniform(-0.6, 0.6) * r, y + rng.uniform(-0.6, 0.6) * r, z + 0.06),
+              "#3b2314", bevel=0.01)
+
+
+def _milk(k, x, y, full=True):
+    g = k.cyl(0.22, 0.75, (x, y, 0.375), "#e8f7ff", sides=18, rough=0.05, bevel=0.01)
+    g.data.materials[0] = _glass(0.25)
+    if full:
+        k.cyl(0.2, 0.6, (x, y, 0.31), "#fbfbf7", sides=18, rough=0.4, bevel=0.0)
+
+
+def cookie_plate(k):
+    """Santa's plate: a stack of chocolate chip cookies and a glass of milk (put it on a side_table)."""
+    _plate(k)
+    for i, (x, y) in enumerate(((-0.25, 0.1), (0.2, -0.15), (0.15, 0.25), (-0.15, -0.25))):
+        _choc_cookie(k, x, y, 0.12, seed=i + 2)
+    _choc_cookie(k, 0.0, 0.0, 0.24, r=0.32, seed=9)
+    _milk(k, 1.05, 0.0)
+
+
+def cookie_plate_empty(k):
+    """The same plate, every cookie gone: just crumbs and an empty glass."""
+    _plate(k)
+    rng = random.Random(11)
+    for _ in range(14):
+        k.box((0.07, 0.07, 0.05), (rng.uniform(-0.5, 0.5), rng.uniform(-0.5, 0.5), 0.1), "#c98a4b", bevel=0.01)
+    _milk(k, 1.05, 0.0, full=False)
+
+
+def crumbs_floor(k):
+    """Cookie crumbs all over the floor (about 7 x 6), with two bitten cookie halves."""
+    rng = random.Random(21)
+    for _ in range(90):
+        sz = rng.uniform(0.08, 0.2)
+        k.box((sz, sz, sz * 0.6), (rng.uniform(-3.4, 3.4), rng.uniform(-3.0, 3.0), sz * 0.3),
+              rng.choice(("#c98a4b", "#b77a3f", "#3b2314")), rot=(0, 0, rng.uniform(0, 90)), bevel=0.01)
+    _choc_cookie(k, -1.2, 0.8, 0.05, r=0.3, seed=4)
+    _choc_cookie(k, 1.5, -0.6, 0.05, r=0.3, seed=5)
+
+
+def chimney(k):
+    """A rooftop chimney with snow (open top, walls 3.3 high): stand a person at its centre so only their head
+    and shoulders poke out. A slab of dark shingle roof slopes away behind it."""
+    brick, cap, snow = "#b4532a", "#9ca3af", "#ffffff"
+    k.box((14.0, 9.0, 0.6), (0, -2.0, 0.6), "#374151", rot=(-14, 0, 0), rough=0.8, bevel=0.05)    # roof slab
+    k.box((14.2, 9.1, 0.12), (0, -2.0, 0.98), snow, rot=(-14, 0, 0), rough=0.9, bevel=0.03)
+    O, T, H = 3.4, 0.45, 3.3
+    for sx in (-1, 1):
+        k.box((T, O, H), (sx * (O - T) / 2, 0, H / 2), brick, rough=0.85, bevel=0.03)
+        k.box((O, T, H), (0, sx * (O - T) / 2, H / 2), brick, rough=0.85, bevel=0.03)
+    for z in (0.8, 1.6, 2.4):                                                                      # mortar lines
+        k.box((O + 0.02, 0.06, 0.06), (0, O / 2, z), "#e7c7b2", rough=0.9, bevel=0.0)
+    for sx in (-1, 1):                                                                             # cap rim
+        k.box((0.6, O + 0.5, 0.3), (sx * (O + 0.5 - 0.6) / 2, 0, H + 0.15), cap, bevel=0.03)
+        k.box((O + 0.5, 0.6, 0.3), (0, sx * (O + 0.5 - 0.6) / 2, H + 0.15), cap, bevel=0.03)
+        k.box((O + 0.6, 0.7, 0.14), (0, sx * (O + 0.5 - 0.6) / 2, H + 0.36), snow, rough=0.9, bevel=0.04)
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney").split()}
 
 
 def build(name, parent=None):
