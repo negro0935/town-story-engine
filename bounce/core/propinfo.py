@@ -80,6 +80,8 @@ PROPS = {
     "cookie_plate_empty": dict(size=(2.4, 1.7, 0.8)),
     "crumbs_floor": dict(size=(7.0, 6.0, 0.2), clear=True),
     "chimney":      dict(size=(3.9, 3.9, 2.8), clear=True),
+    "fries_mountain": dict(size=(9.0, 7.5, 6.5), clear=True),
+    "pizza_plate":  dict(size=(1.4, 1.4, 0.2), hand=True),
     "wall_shelf":   dict(size=(6.0, 1.4, 1.1)),
     "side_table":   dict(size=(2.8, 2.8, 2.6)),
     "school_bell":  dict(size=(1.8, 1.0, 1.8)),

@@ -1174,12 +1174,45 @@ def chimney(k):
         k.box((O + 0.5, 0.6, 0.3), (0, sx * (O + 0.5 - 0.6) / 2, H + 0.15), cap, bevel=0.03)
         k.box((O + 0.6, 0.7, 0.14), (0, sx * (O + 0.5 - 0.6) / 2, H + 0.36), snow, rough=0.9, bevel=0.04)
 
+
+# ------------------------------------------------------------------ lunch lady props (2026-12-21)
+
+def fries_mountain(k):
+    """A TON of fries: a huge golden heap (about 9 wide, 6 tall) with a kid's hand poking out of the top, waving."""
+    rng = random.Random(31)
+    cols = ("#fbbf24", "#f59e0b", "#fcd34d", "#eab308")
+    for _ in range(420):
+        r = rng.random() ** 0.6 * 4.4
+        a = rng.uniform(0, 6.283)
+        x, y = r * math.cos(a), r * math.sin(a) * 0.8
+        zmax = 6.0 * (1 - (r / 4.6) ** 1.6)
+        z = rng.uniform(0.15, max(0.3, zmax))
+        k.box((0.22, 0.22, 1.5), (x, y, z), rng.choice(cols),
+              rot=(rng.uniform(-80, 80), rng.uniform(-80, 80), rng.uniform(0, 180)), rough=0.6, bevel=0.03)
+    k.sphere(3.6, (0, 0, 1.2), "#f59e0b", scale=(1.15, 0.95, 1.0), rough=0.7)                    # dense core
+    for i, (x, y) in enumerate(((-3.2, 2.2), (3.4, 1.8))):                                        # spilled fry boxes
+        k.box((0.9, 0.7, 1.0), (x, y, 0.5), "#dc2626", rot=(0, 0, 15 * (i * 2 - 1)), bevel=0.05)
+    k.box((0.5, 0.5, 1.4), (0.6, 0.3, 6.1), "#2563eb", rot=(0, -15, 0), bevel=0.05)               # sleeve
+    k.box((0.5, 0.5, 0.55), (0.8, 0.3, 7.0), "#f5c89a", rot=(0, -15, 0), bevel=0.08)              # hand
+
+
+def pizza_plate(k):
+    """A paper plate with one big slice of pepperoni pizza (hand-holdable)."""
+    k.cyl(0.7, 0.06, (0, 0, 0.03), "#f8fafc", r2=0.55, sides=24, rough=0.6, bevel=0.02)
+    me_pts = ((-0.45, 0.5), (0.45, 0.5), (0.0, -0.55))
+    k.box((0.95, 0.2, 0.12), (0, 0.48, 0.12), "#d97706", bevel=0.05)                             # crust
+    for i in range(5):
+        w = 0.85 * (1 - i / 5.2)
+        k.box((w, 0.2, 0.06), (0, 0.33 - i * 0.2, 0.09), "#fcd34d", bevel=0.01)                  # cheese wedge
+    for x, y in ((-0.18, 0.25), (0.17, 0.18), (0.0, -0.1), (-0.05, 0.35)):
+        k.cyl(0.08, 0.03, (x, y, 0.13), "#b91c1c", sides=12, bevel=0.0)
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney fries_mountain pizza_plate").split()}
 
 
 def build(name, parent=None):
