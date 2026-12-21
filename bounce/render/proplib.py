@@ -1181,7 +1181,7 @@ def fries_mountain(k):
     """A TON of fries: a huge golden heap (about 9 wide, 6 tall) with a kid's hand poking out of the top, waving."""
     rng = random.Random(31)
     cols = ("#fbbf24", "#f59e0b", "#fcd34d", "#eab308")
-    for _ in range(420):
+    for _ in range(900):
         r = rng.random() ** 0.6 * 4.4
         a = rng.uniform(0, 6.283)
         x, y = r * math.cos(a), r * math.sin(a) * 0.8
@@ -1189,7 +1189,7 @@ def fries_mountain(k):
         z = rng.uniform(0.15, max(0.3, zmax))
         k.box((0.22, 0.22, 1.5), (x, y, z), rng.choice(cols),
               rot=(rng.uniform(-80, 80), rng.uniform(-80, 80), rng.uniform(0, 180)), rough=0.6, bevel=0.03)
-    k.sphere(3.6, (0, 0, 1.2), "#f59e0b", scale=(1.15, 0.95, 1.0), rough=0.7)                    # dense core
+    k.sphere(3.0, (0, 0, 0.6), "#eab308", scale=(1.15, 0.95, 1.2), rough=0.8)                    # dense core
     for i, (x, y) in enumerate(((-3.2, 2.2), (3.4, 1.8))):                                        # spilled fry boxes
         k.box((0.9, 0.7, 1.0), (x, y, 0.5), "#dc2626", rot=(0, 0, 15 * (i * 2 - 1)), bevel=0.05)
     k.box((0.5, 0.5, 1.4), (0.6, 0.3, 6.1), "#2563eb", rot=(0, -15, 0), bevel=0.05)               # sleeve
