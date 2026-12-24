@@ -425,7 +425,8 @@ def bedroom(rng, lk):
         out += fr.build()
         wb = Batch("window")
         wb.box((7.0, -Y + 0.3, 5.6), (5.0, 0.1, 4.4), (
-            emit_mat("bedroom_sky_night", "#101a44", 0.8) if lk.get("night") else emit_mat("bedroom_sky", "#bfe6ff", 1.8)))
+            emit_mat("bedroom_sky_night", "#101a44", 0.8) if lk.get("night") else
+            emit_mat("bedroom_sky_am", "#7cc4ff", 0.75) if lk.get("morning") else emit_mat("bedroom_sky", "#bfe6ff", 1.8)))
         wb.box((7.0, -Y + 0.35, 5.6), (5.4, 0.2, 0.25), trim)
         wb.box((7.0, -Y + 0.35, 5.6), (0.25, 0.2, 4.8), trim)
         wb.box((4.1, -Y + 0.5, 5.4), (1.0, 0.4, 6.0), mat("curtain", "#ff5d73", 0.8))
@@ -489,10 +490,10 @@ def bedroom(rng, lk):
     tb.build()
     C = Batch("room_ceiling")
     C.box((0, 0, H + 0.2), (2 * X + 40, 2 * Y + 40, 0.4), mat("ceiling", "#fbfbfb", 0.8))
-    C.cone((0.0, 0.0, H - 0.25), 1.6, 1.4, 0.25, emit_mat("ceil_lamp", "#fff7e8", 2.5), sides=20)
+    C.cone((0.0, 0.0, H - 0.25), 1.6, 1.4, 0.25, emit_mat("ceil_lamp_off", "#3a4270", 0.12) if lk.get("lights", 1.0) < 0.2 else emit_mat("ceil_lamp", "#fff7e8", 2.5), sides=20)
     cutaway(C.build(shadows=False), (0, 0, H), (0, 0, -1))
-    area_light((0.0, 0.0, H - 0.4), (5.0, 5.0), 900.0, "#fff1e0", shadow=True, square=True)
-    area_light((7.0, -Y + 1.0, 5.6), (5.0, 4.4), 500.0, "#d9efff", shadow=False, rot=(math.radians(90), 0, 0))
+    area_light((0.0, 0.0, H - 0.4), (5.0, 5.0), 60.0 if lk.get("lights", 1.0) < 0.2 else 900.0, "#fff1e0", shadow=True, square=True)
+    area_light((7.0, -Y + 1.0, 5.6), (5.0, 4.4), 40.0 if lk.get("night") else 500.0, "#d9efff", shadow=False, rot=(math.radians(90), 0, 0))
 
 
 # ------------------------------------------------------------------ park
