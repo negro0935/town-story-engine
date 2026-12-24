@@ -85,7 +85,7 @@ LOOKS["room"] = dict(          # bedroom: warm lamp + window daylight
     dof=((16.0, 0.0), (10.0, 3.0), (5.5, 5.5)),
     sun=dict(energy=0.0, elev=40.0, az=-30.0, color="#fff1dc", angle=4.0, shadow=False),
     ambient=dict(color="#f6ecf0", strength=0.6), lights=1.0)
-LOOKS["room_lamp"] = dict(LOOKS["room"], exposure=0.35, contrast=0.04, bloom=0.4,        # bedroom at night, lamp on
+LOOKS["room_lamp"] = dict(LOOKS["room"], exposure=0.16, contrast=0.06, bloom=0.4,        # bedroom at night, lamp on
                           ambient=dict(color="#c9bdf0", strength=0.8), night=True)
 LOOKS["room_morning"] = dict(LOOKS["room"], exposure=0.05, bloom=0.3, morning=True)          # sunrise in the bedroom window
 LOOKS["room_black"] = dict(LOOKS["room_dark"], exposure=-0.9)                             # lights just went out
