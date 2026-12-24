@@ -819,6 +819,8 @@ def _apply_frame(scn, *_):
             BELLY[name].hide_render = (not vis) or g < 0.03
             BELLY[name].scale = (1.0 + 0.22 * g, 1.0 + 1.25 * g, 0.92 - 0.05 * g)   # x wide, y = belly out
         fn = st.get("face")
+        if str(data["actors"].get(name, "")).startswith("shadow_"):    # living shadows keep their own glowing smile
+            fn = None
         if name in face_nodes:
             node, orig = face_nodes[name]
             node.image = (face_image(fn) if fn else None) or orig   # None = the avatar's own face

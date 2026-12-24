@@ -1207,12 +1207,50 @@ def pizza_plate(k):
     for x, y in ((-0.18, 0.25), (0.17, 0.18), (0.0, -0.1), (-0.05, 0.35)):
         k.cyl(0.08, 0.03, (x, y, 0.13), "#b91c1c", sides=12, bevel=0.0)
 
+def _switch(k, on):
+    """Wall light switch, bigger than life, facing +y (put it against a back wall; z = its centre)."""
+    k.box((1.1, 0.12, 1.6), (0, 0, 0), "#f8fafc", bevel=0.06)
+    k.box((0.36, 0.1, 0.66), (0, 0.06, 0), "#cbd5e1", bevel=0.02)
+    k.box((0.24, 0.42, 0.3), (0, 0.2, 0.16 if on else -0.16), "#facc15" if on else "#94a3b8",
+          rot=(28 if on else -28, 0, 0), bevel=0.03)
+    for z in (-0.6, 0.6):
+        k.cyl(0.06, 0.04, (0, 0.07, z), "#94a3b8", rot=(90, 0, 0), sides=10, bevel=0.0)
+
+
+def light_switch(k):
+    """A light switch, ON (toggle up)."""
+    _switch(k, True)
+
+
+def light_switch_off(k):
+    """The same light switch, OFF (toggle down)."""
+    _switch(k, False)
+
+
+def shadow_pool(k):
+    """A kid-shaped shadow lying flat on the floor: feet at the origin, head toward the camera (+y), about 4 long."""
+    c = "#0c0918"
+    for sx in (-1, 1):
+        k.box((0.72, 1.5, 0.03), (sx * 0.4, 0.7, 0.03), c, bevel=0.0)
+        k.box((0.55, 1.5, 0.03), (sx * 1.1, 2.1, 0.03), c, bevel=0.0)
+    k.box((1.6, 1.7, 0.03), (0, 2.1, 0.03), c, bevel=0.0)
+    k.cyl(0.72, 0.03, (0, 3.5, 0.03), c, sides=28, bevel=0.0)
+
+
+def window_sun(k):
+    """A smiling-bright morning sun disc for a window (faces +y)."""
+    k.cyl(1.0, 0.06, (0, 0, 0), "#fde047", rot=(90, 0, 0), sides=32, emit=2.2, bevel=0.0)
+    for i in range(10):
+        a = math.radians(i * 36)
+        k.box((0.5, 0.05, 0.16), (1.4 * math.cos(a), 0, 1.4 * math.sin(a)), "#fbbf24", rot=(0, -i * 36, 0), emit=2.0, bevel=0.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney fries_mountain pizza_plate").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney fries_mountain pizza_plate light_switch light_switch_off shadow_pool window_sun").split()}
 
 
 def build(name, parent=None):

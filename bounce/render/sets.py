@@ -85,6 +85,9 @@ LOOKS["room"] = dict(          # bedroom: warm lamp + window daylight
     dof=((16.0, 0.0), (10.0, 3.0), (5.5, 5.5)),
     sun=dict(energy=0.0, elev=40.0, az=-30.0, color="#fff1dc", angle=4.0, shadow=False),
     ambient=dict(color="#f6ecf0", strength=0.6), lights=1.0)
+LOOKS["room_lamp"] = dict(LOOKS["room"], exposure=0.12, contrast=0.08, bloom=0.5,        # bedroom at night, lamp on
+                          ambient=dict(color="#a79bd8", strength=0.42), night=True)
+LOOKS["room_black"] = dict(LOOKS["room_dark"], exposure=-1.7)                             # lights just went out
 LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long shadows (the maze gates closing)
     exposure=0.05, sat=1.15, contrast=0.06, lift=(0.01, 0.0, 0.0),
     bloom=0.45, bloom_threshold=0.85, bloom_size=0.6,
