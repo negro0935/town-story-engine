@@ -1286,9 +1286,9 @@ def apple_cursed(k):
     """A cursed apple: glowing purple skin, evil green slit eyes, floating skull-black thorns."""
     _apple(k, skin="#7c3aed", r=1.0, emit=0.7)
     for sx in (-1, 1):
-        k.box((0.5, 0.12, 0.2), (sx * 0.36, 1.03, 1.25), "#86efac", rot=(0, sx * 24, 0), emit=3.0, bevel=0.04)
+        k.box((0.5, 0.12, 0.2), (sx * 0.36, 1.03, 1.25), "#4ade80", rot=(0, -sx * 24, 0), emit=1.1, bevel=0.04)
     for i in range(6):
-        k.box((0.16, 0.1, 0.26), (-0.4 + i * 0.16, 1.02, 0.72 + (0.07 if i % 2 else -0.07)), "#86efac", rot=(0, 45, 0), emit=3.0, bevel=0.0)
+        k.box((0.07, 0.1, 0.27), (-0.4 + i * 0.16, 1.02, 0.72), "#4ade80", rot=(0, 38 if i % 2 else -38, 0), emit=1.1, bevel=0.0)
     for i in range(9):
         a = math.radians(i * 40)
         k.cyl(0.13, 0.5, (1.35 * math.cos(a), 0, 1.0 + 1.35 * math.sin(a)), "#1e1033", rot=(0, 90 - i * 40, 0), r2=0.0, sides=8, bevel=0.0)
