@@ -1245,12 +1245,110 @@ def window_sun(k):
         k.box((0.5, 0.05, 0.16), (1.4 * math.cos(a), 0, 1.4 * math.sin(a)), "#fbbf24", rot=(0, -i * 36, 0), emit=2.0, bevel=0.0)
 
 
+def _apple(k, skin="#dc2626", r=0.5, emit=0.0):
+    """Apple standing on z = 0, facing +y."""
+    k.sphere(r, (0, 0, r * 0.95), skin, scale=(1.05, 1.05, 0.95), rough=0.25, emit=emit)
+    for sx in (-1, 1):
+        k.sphere(r * 0.62, (sx * r * 0.4, 0, r * 1.32), skin, rough=0.25, emit=emit)                # shoulders
+    k.cyl(0.05 * r * 2, 0.5 * r * 1.3, (0, 0, r * 2.05), "#6b3f1d", rot=(0, 12, 0), sides=10, bevel=0.0)   # stem
+    k.sphere(r * 0.34, (r * 0.36, 0, r * 2.15), "#4ade80", scale=(1.2, 0.5, 0.35))                  # leaf
+
+
+def apple(k):
+    """One completely normal red apple (hand-holdable)."""
+    _apple(k)
+
+
+def apple_bitten(k):
+    """The same apple with one bite out of the front."""
+    _apple(k)
+    for x, z, r in ((0.0, 0.52, 0.25), (-0.19, 0.6, 0.18), (0.19, 0.6, 0.18), (0.0, 0.7, 0.18)):
+        k.sphere(r, (x, 0.42, z), "#fff3c4", scale=(1, 0.62, 1), rough=0.6)
+    for sx in (-1, 1):
+        k.sphere(0.045, (sx * 0.06, 0.6, 0.55), "#5b3417", scale=(0.7, 0.5, 1.2))
+
+
+def apple_alive(k):
+    """An apple that is very much alive: big eyes, huge grin, little arms and legs."""
+    _apple(k, r=1.0)
+    for sx in (-1, 1):
+        k.sphere(0.3, (sx * 0.36, 0.92, 1.3), "#ffffff", scale=(1, 0.5, 1.15), rough=0.2)
+        k.sphere(0.13, (sx * 0.3, 1.08, 1.3), "#0b0b12", scale=(1, 0.5, 1))
+        k.box((0.55, 0.1, 0.12), (sx * 0.38, 1.02, 1.72), "#3b0a0a", rot=(0, sx * 18, 0), bevel=0.02)
+        k.cyl(0.09, 1.0, (sx * 1.35, 0.1, 1.35), "#3b2314", rot=(0, sx * 50, 0), sides=10)           # arms up
+        k.sphere(0.2, (sx * 1.75, 0.1, 1.68), "#ffffff")
+    k.box((0.95, 0.12, 0.34), (0, 1.0, 0.72), "#2a0505", bevel=0.1)
+    for i in range(5):
+        k.box((0.14, 0.1, 0.14), (-0.32 + i * 0.16, 1.06, 0.82), "#ffffff", bevel=0.02)
+
+
+def apple_cursed(k):
+    """A cursed apple: glowing purple skin, evil green slit eyes, floating skull-black thorns."""
+    _apple(k, skin="#7c3aed", r=1.0, emit=0.7)
+    for sx in (-1, 1):
+        k.box((0.5, 0.12, 0.2), (sx * 0.36, 1.03, 1.25), "#86efac", rot=(0, sx * 24, 0), emit=3.0, bevel=0.04)
+    for i in range(6):
+        k.box((0.16, 0.1, 0.26), (-0.4 + i * 0.16, 1.02, 0.72 + (0.07 if i % 2 else -0.07)), "#86efac", rot=(0, 45, 0), emit=3.0, bevel=0.0)
+    for i in range(9):
+        a = math.radians(i * 40)
+        k.cyl(0.13, 0.5, (1.35 * math.cos(a), 0, 1.0 + 1.35 * math.sin(a)), "#1e1033", rot=(0, 90 - i * 40, 0), r2=0.0, sides=8, bevel=0.0)
+
+
+def _sheet(k, x, z, rot, n, y=0.0):
+    k.box((1.35, 0.04, 1.9), (x, y, z), "#fffdf5", rot=(0, rot, 0), rough=0.85, bevel=0.0)
+    for side in (1, -1):
+        for i in range(7):
+            w = 1.0 if i % 3 else 0.7
+            k.box((w, 0.02, 0.07), (x + math.sin(math.radians(rot)) * (0.62 - i * 0.2), y + side * 0.03, z + 0.62 - i * 0.2),
+                  "#1d4ed8" if i else "#dc2626", rot=(0, rot, 0), bevel=0.0)
+
+
+def order_pages(k):
+    """Three fanned sheets of handwriting, held up in the fist (reads from both sides)."""
+    for i, (x, r) in enumerate(((-0.45, -14), (0.45, 14), (0, 0))):
+        _sheet(k, x, 1.0, r, i, y=0.05 * i)
+
+
+def order_three(k):
+    """The whole order: three big sheets side by side with red page marks, facing +y (z = the bottom edge)."""
+    for i in range(3):
+        _sheet(k, (1 - i) * 1.6, 1.0, (4, -3, 5)[i], i)
+
+
+def cookie_giant(k):
+    """A cookie taller than a kid, standing on its edge and facing +y."""
+    k.cyl(3.4, 0.8, (0, 0, 3.4), "#c98a4b", rot=(90, 0, 0), sides=36, bevel=0.2)
+    rng = random.Random(5)
+    for i in range(17):
+        a, d = i * 2.4, 3.0 * math.sqrt((i + 0.5) / 17)
+        k.sphere(rng.uniform(0.28, 0.42), (d * math.cos(a), 0.42, 3.4 + d * math.sin(a)), "#3b2314", scale=(1, 0.5, 1))
+
+
+def hairnet(k):
+    """An empty hairnet, held up by its elastic band (hand-holdable)."""
+    c = "#eaf2ff"
+    k.torus(0.85, 0.07, (0, 0, 0.25), c)
+    for i in range(1, 4):
+        a = math.radians(i * 22)
+        k.torus(0.85 * math.cos(a), 0.022, (0, 0, 0.25 + 0.8 * math.sin(a)), c, ring=6)
+    for i in range(9):
+        a = math.pi * i / 9
+        for j in range(12):
+            e0, e1 = math.pi * j / 12, math.pi * (j + 1) / 12
+            p0 = (0.85 * math.cos(e0), 0.25 + 0.8 * math.sin(e0))
+            p1 = (0.85 * math.cos(e1), 0.25 + 0.8 * math.sin(e1))
+            mx, mz = (p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2
+            L = math.hypot(p1[0] - p0[0], p1[1] - p0[1])
+            tilt = math.degrees(math.atan2(p1[0] - p0[0], p1[1] - p0[1]))
+            k.cyl(0.022, L * 1.05, (mx * math.cos(a), mx * math.sin(a), mz), c, rot=(0, tilt, math.degrees(a)), sides=6, bevel=0.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney fries_mountain pizza_plate light_switch light_switch_off shadow_pool window_sun").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney fries_mountain pizza_plate light_switch light_switch_off shadow_pool window_sun apple apple_bitten apple_alive apple_cursed order_pages order_three cookie_giant hairnet").split()}
 
 
 def build(name, parent=None):

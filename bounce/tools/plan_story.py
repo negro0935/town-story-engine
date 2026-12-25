@@ -627,6 +627,8 @@ def build_beat(plan, i):
             A.look(a, t, turn=d.get("turn", 0.0), nod=d.get("nod", 0.0))
         elif verb == "nod":
             A.nod(a, t)
+        elif verb == "lean":                         # tips sideways/forward and stays: {"roll": deg, "pitch": deg, "dur"}
+            a.move(t, d.get("dur", 0.4), {"torso.roll": d.get("roll", 0.0), "torso.pitch": d.get("pitch", 0.0)}, ease="smooth")
         elif verb == "shock":
             A.shock(a, t)
             reactions.append((t, a))
