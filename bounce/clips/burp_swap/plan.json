@@ -1,0 +1,2388 @@
+{
+ "cast": {
+  "andy": "red",
+  "teacher": "teacher",
+  "jax": "jax",
+  "ben": "ben",
+  "kai": "kai",
+  "grandma": "grandma",
+  "lily": "lily",
+  "zoe": "zoe",
+  "dex": "dex",
+  "ivy": "ivy",
+  "mia": "mia",
+  "principal": "principal"
+ },
+ "beats": [
+  {
+   "set": "classroom",
+   "place": {
+    "jax": [
+     -8.5,
+     0.5,
+     -90
+    ],
+    "teacher": [
+     2.3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2.3,
+      0.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "at": "w2+0.2",
+     "yaw": 30
+    },
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "until": "w5"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "burp",
+     "at": "w3",
+     "size": "big"
+    },
+    {
+     "who": "jax",
+     "do": "swap",
+     "at": "w6",
+     "with": "teacher"
+    },
+    {
+     "who": "teacher",
+     "do": "hop",
+     "at": "w10"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w10",
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w10",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 45,
+     "follow": true
+    },
+    {
+     "at": "w3-0.15",
+     "on": [
+      "jax",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "jax",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": 4.5,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "In this town, if you burp, you swap bodies with your teacher."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "until": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "burp",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "text": "Jax burped during math."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     -9,
+     0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "skate",
+     "at": 0,
+     "to": [
+      8,
+      0
+     ]
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    }
+   ],
+   "text": "Now Miss Crabtree skateboards down the hall."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "text": "And Jax grades homework."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -2.2,
+     0.5,
+     30
+    ],
+    "teacher": [
+     2.3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "tray",
+     "until": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "burp",
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "swap",
+     "at": "w2+0.1",
+     "with": "teacher",
+     "dur": 0.45
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Ben burped at lunch."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "pudding",
+     "until": "w5"
+    },
+    {
+     "who": "teacher",
+     "do": "eat",
+     "at": 0,
+     "item": "pudding",
+     "until": "w5"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "teacher",
+     "do": "fall_back",
+     "at": "w6"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w8",
+     "face": "sleep"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pudding_cups",
+     "name": "puddings",
+     "pos": [
+      2.4,
+      1.2,
+      0
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": "teacher",
+     "size": "wide",
+     "height": "high",
+     "az": 20
+    }
+   ],
+   "text": "Miss Crabtree ate six puddings and fell asleep on the tray."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "talk"
+    },
+    {
+     "who": "grandma",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      8
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Grandma says there's one way back."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "kai": [
+     -2.3,
+     0.5,
+     30
+    ],
+    "teacher": [
+     2.3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "kai",
+     "do": "burp",
+     "at": "w1",
+     "size": "big"
+    },
+    {
+     "who": "kai",
+     "do": "swap",
+     "at": "w5",
+     "with": "teacher",
+     "dur": 0.4,
+     "cols": [
+      "#f472b6",
+      "#38bdf8"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "A burp twice as big swaps you back."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "lily": [
+     -2,
+     0.5,
+     20
+    ],
+    "zoe": [
+     2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "at": "w3",
+     "turn": 60
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": "w3",
+     "turn": -60
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_bell",
+     "name": "bell",
+     "pos": [
+      0,
+      -3.5,
+      7.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     "w3",
+     0.35
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": 3.6,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "But only before the last bell."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "sob"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "pos": [
+      0,
+      0.5,
+      7.6
+     ],
+     "show": "w2",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": 3.6,
+     "az": 0
+    }
+   ],
+   "text": "After that, it's forever."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "andy": [
+     0,
+     0.6,
+     0
+    ],
+    "lily": [
+     -4.4,
+     -0.4,
+     20
+    ],
+    "kai": [
+     4.4,
+     -0.4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "andy",
+     "do": "burp",
+     "at": "w6",
+     "size": "big"
+    },
+    {
+     "who": "lily",
+     "do": "fall_back",
+     "at": "w7"
+    },
+    {
+     "who": "kai",
+     "do": "fall_back",
+     "at": "w7+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "andy",
+      "lily",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "I'm Andy, and I have the loudest burps in town."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "soda"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": "w2",
+     "turn": 35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "text": "So I never drink soda."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "sus"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soda",
+     "name": "soda",
+     "on": "dining_table",
+     "x": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "text": "Not one sip."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     -1.2,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w2",
+     "pose": "facepalm",
+     "face": "angry"
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework_stack",
+     "name": "homework",
+     "pos": [
+      1.8,
+      0.2,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "text": "Then Miss Crabtree got tired of teaching."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "teacher",
+     "do": "hop",
+     "at": 0.1
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "text": "She wanted recess forever."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     -2.0,
+     0.5,
+     40
+    ],
+    "andy": [
+     2.0,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "soda"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "teacher",
+     "do": "loop",
+     "at": "w2",
+     "until": "w5",
+     "kind": "scrub"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hold_forward",
+     "face": "evil"
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w6",
+     0.7
+    ],
+    [
+     "whoosh",
+     "w7",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "So she shook a soda and opened it in my face."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "andy": [
+     2.0,
+     0.5,
+     -40
+    ],
+    "teacher": [
+     -2.0,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "burp",
+     "at": 0.05,
+     "size": "big"
+    },
+    {
+     "who": "andy",
+     "do": "swap",
+     "at": "w2",
+     "with": "teacher",
+     "dur": 0.45
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": 4.0,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "I burped. Flash!"
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANDY",
+     "over": "teacher",
+     "color": "#38bdf8",
+     "show": 0,
+     "size": 0.8,
+     "z": 7.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Now I was the teacher."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hips",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MISS C",
+     "over": "andy",
+     "color": "#f472b6",
+     "show": 0,
+     "size": 0.8,
+     "z": 6.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "And Miss Crabtree was me."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "andy": [
+     -8,
+     0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "andy",
+     "do": "skate",
+     "at": "w2",
+     "to": [
+      9,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    }
+   ],
+   "text": "She grabbed my skateboard and rolled out the door."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "principal": [
+     -2.3,
+     0.5,
+     30
+    ],
+    "teacher": [
+     2.3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "principal",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "until": "w3"
+    },
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": "w3",
+     "item": "homework"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework_stack",
+     "name": "homework",
+     "pos": [
+      0.2,
+      -2.2,
+      0
+     ],
+     "scale": 1.15
+    }
+   ],
+   "not_shown": {
+    "gave": "the principal holds the homework out, then it is in the teacher's hand"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "principal",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "The principal gave me a giant stack of homework."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      3,
+      6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "\"Grade these, Miss Crabtree.\""
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "lily": [
+     -4.4,
+     0.6,
+     15
+    ],
+    "kai": [
+     0,
+     0.6,
+     0
+    ],
+    "zoe": [
+     4.4,
+     0.6,
+     -15
+    ],
+    "dex": [
+     -2.2,
+     -3.4,
+     8
+    ],
+    "ivy": [
+     2.2,
+     -3.4,
+     -8
+    ],
+    "jax": [
+     6.6,
+     -3.4,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "kai",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "The whole class laughed at me."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      0,
+      9
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Even my little sister Mia."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": 0,
+     "turn": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_bell",
+     "name": "bell",
+     "pos": [
+      0,
+      -3.5,
+      7.4
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 MIN",
+     "pos": [
+      2.6,
+      -3.0,
+      7.4
+     ],
+     "show": "w4",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": 4.0,
+     "az": 0
+    }
+   ],
+   "text": "The last bell was ten minutes away."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "teacher",
+     "do": "burp",
+     "at": "w3",
+     "size": "small"
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANDY",
+     "over": "teacher",
+     "color": "#38bdf8",
+     "show": 0,
+     "size": 0.8,
+     "z": 7.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    }
+   ],
+   "text": "I tried a tiny burp."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "Nothing."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "teacher",
+     "do": "burp",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "text": "I tried a medium burp."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "facepalm",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "text": "Still nothing."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "mia": [
+     -2.0,
+     0.5,
+     40
+    ],
+    "teacher": [
+     2.0,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w2",
+     "turn": 15
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "Then Mia looked at me."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "talk"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "\"Andy? Is that you?\""
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "teacher",
+     "do": "nod",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANDY",
+     "over": "teacher",
+     "color": "#38bdf8",
+     "show": 0,
+     "size": 0.8,
+     "z": 7.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "I nodded."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "mia": [
+     -2.0,
+     0.5,
+     30
+    ],
+    "teacher": [
+     2.0,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "soda",
+     "until": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": "w2",
+     "item": "soda"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w2",
+     "face": "happy"
+    }
+   ],
+   "not_shown": {
+    "handed": "Mia holds a soda out, then it is in the teacher's hand"
+   },
+   "props": [
+    {
+     "prop": "soda",
+     "name": "sodas",
+     "pos": [
+      -0.5,
+      2.6,
+      0
+     ]
+    },
+    {
+     "prop": "soda",
+     "name": "soda2",
+     "pos": [
+      0.5,
+      2.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "She handed me three sodas."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "text": "That's when I remembered Grandma's rule."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "flex_r",
+     "face": "evil"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "text": "Twice as big."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "soda"
+    },
+    {
+     "who": "teacher",
+     "do": "eat",
+     "at": 0,
+     "item": "soda"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soda",
+     "name": "soda",
+     "pos": [
+      -1.4,
+      1.6,
+      0
+     ]
+    },
+    {
+     "prop": "soda",
+     "name": "soda2",
+     "pos": [
+      1.5,
+      1.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "I drank all three."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "teacher": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "run",
+     "at": 0,
+     "to": [
+      4,
+      0.5
+     ]
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    }
+   ],
+   "text": "I ran to the playground."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "andy": [
+     3.6,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      4.0,
+      -6.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "MISS C",
+     "over": "andy",
+     "color": "#f472b6",
+     "show": 0,
+     "size": 0.8,
+     "z": 6.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "text": "Miss Crabtree was on the slide."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "teacher": [
+     -2.6,
+     0.5,
+     -60
+    ],
+    "andy": [
+     3.0,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "burp",
+     "at": "w3",
+     "size": "big"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3+0.1",
+     "face": "terror"
+    },
+    {
+     "who": "andy",
+     "do": "backwards",
+     "at": "w4",
+     "dist": 3.0,
+     "dur": 0.4
+    },
+    {
+     "who": "andy",
+     "do": "fall_back",
+     "at": "w5"
+    },
+    {
+     "who": "teacher",
+     "do": "swap",
+     "at": "w8",
+     "with": "andy",
+     "dur": 0.4,
+     "ha": 5.0,
+     "hb": 1.0,
+     "cols": [
+      "#f472b6",
+      "#38bdf8"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      4.0,
+      -6.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "not_shown": {
+    "flew": "she is blown backwards off her feet and lands flat"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w8-0.1",
+     "on": [
+      "teacher",
+      "andy"
+     ],
+     "size": "medium",
+     "height": 3.6,
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "I burped so loud she flew right off. Flash!"
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "I was me again."
+  },
+  {
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     -1.3,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework_stack",
+     "name": "homework",
+     "pos": [
+      1.6,
+      0.2,
+      0
+     ],
+     "scale": 1.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "text": "And Miss Crabtree was stuck with the homework."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "andy": [
+     -2.0,
+     0.6,
+     30
+    ],
+    "teacher": [
+     2.2,
+     0.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "soda"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hold_forward",
+     "face": "evil"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "teacher",
+     "do": "run",
+     "at": "w3",
+     "to": [
+      14,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w8",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3+0.2",
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "text": "Now she runs away every time I open a soda."
+  }
+ ],
+ "belly": false
+}

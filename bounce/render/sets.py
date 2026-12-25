@@ -26,7 +26,8 @@ import random
 import sys
 
 import bpy
-from mathutils import Vector
+import bmesh
+from mathutils import Euler, Matrix, Vector
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -74,12 +75,20 @@ LOOKS["hall_night"] = dict(    # same rooms after hours: lights off, moonlight t
     dof=((16.0, 1.5), (10.0, 5.0), (5.5, 8.0)),
     sun=dict(energy=0.0, elev=40.0, az=40.0, color="#9fb4ff", angle=4.0, shadow=False),
     ambient=dict(color="#5a6cc0", strength=0.9), lights=0.4, night=True)
+LOOKS["night_soft"] = dict(LOOKS["night"], ambient=dict(color="#7b84d6", strength=0.62),
+                           sun=dict(LOOKS["night"]["sun"], az=-20.0), night=True)   # night with faces lit (moon in front)
+LOOKS["room_dark"] = dict(LOOKS["hall_night"], exposure=-0.45, lights=0.08, bloom=0.8, bloom_threshold=0.8,
+                          ambient=dict(color="#4c5cb8", strength=0.75))   # a house with the power out
 LOOKS["room"] = dict(          # bedroom: warm lamp + window daylight
     exposure=0.3, sat=1.05, contrast=0.04, lift=(0.01, 0.0, 0.0),
     bloom=0.4, bloom_threshold=0.9, bloom_size=0.5, haze=None,
     dof=((16.0, 0.0), (10.0, 3.0), (5.5, 5.5)),
     sun=dict(energy=0.0, elev=40.0, az=-30.0, color="#fff1dc", angle=4.0, shadow=False),
     ambient=dict(color="#f6ecf0", strength=0.6), lights=1.0)
+LOOKS["room_lamp"] = dict(LOOKS["room"], exposure=0.16, contrast=0.06, bloom=0.4,        # bedroom at night, lamp on
+                          ambient=dict(color="#c9bdf0", strength=0.8), night=True)
+LOOKS["room_morning"] = dict(LOOKS["room"], exposure=0.05, bloom=0.3, morning=True)          # sunrise in the bedroom window
+LOOKS["room_black"] = dict(LOOKS["room_dark"], exposure=-0.9)                             # lights just went out
 LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long shadows (the maze gates closing)
     exposure=0.05, sat=1.15, contrast=0.06, lift=(0.01, 0.0, 0.0),
     bloom=0.45, bloom_threshold=0.85, bloom_size=0.6,
@@ -1454,6 +1463,211 @@ def build_effects(data):
                     sc = rad * (1.0 + 0.45 * j / max(1, frames - 1))
                     ob.scale = (sc, sc, sc)
                     ob.keyframe_insert("scale", frame=f0 + j)
+
+
+        elif kind == "rain":
+            _rain(e, f0, fps, rng)
+        elif kind == "snow":
+            _snow(e, f0, fps, rng, [fr["cam"]["pos"] for fr in data.get("frames", [])[::6]])
+        elif kind == "orbs":
+            _orbs(e, f0, fps, rng, spark)
+
+
+# ------------------------------------------------------------------ body swap: two glowing souls trade places (2026-12-09)
+
+def _orbs(e, f0, fps, rng, spark):
+    """{"a": (x,y,z), "b": (x,y,z), "dur": 0.6, "cols": [a colour, b colour], "size": 0.5}: a glowing ball leaves
+    each head, they arc past each other (one high, one low) and sink into the other head, shedding star sparks."""
+    a, b = Vector(e["a"]), Vector(e["b"])
+    n = max(4, int(round(e.get("dur", 0.6) * fps)))
+    cols = e.get("cols", ["#38bdf8", "#f472b6"])
+    size = e.get("size", 0.8)
+    star = _star_mesh("swapstar")
+    star.materials.append(spark)
+    for k, (p0, p1, col, lift) in enumerate(((a, b, cols[0], 2.6), (b, a, cols[1], 1.0))):
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=20, ring_count=12, radius=1)
+        ob = bpy.context.object
+        bpy.ops.object.shade_smooth()
+        ob.data.materials.append(emit_mat("soul%d" % k, col, 6.0))
+        ob.visible_shadow = False
+        hold = int(0.12 * fps)
+        _key_life(ob, f0, f0 + hold + n + 2)
+        for j in range(hold + n + 3):
+            if j < hold:                                     # swell out of the head
+                pos, s_ = p0, size * (0.3 + 0.7 * j / hold)
+            else:
+                u = min(1.0, (j - hold) / n)
+                v = u * u * (3 - 2 * u)
+                pos = p0.lerp(p1, v) + Vector((0, 0, lift * math.sin(math.pi * v)))
+                s_ = size * (1.0 + 0.25 * math.sin(math.pi * v)) * (1.0 if u < 1 else 0.4)
+            ob.location = pos
+            ob.scale = (s_, s_, s_)
+            ob.keyframe_insert("location", frame=f0 + j)
+            ob.keyframe_insert("scale", frame=f0 + j)
+            if j >= hold and j % 2 == 0:                     # trail of sparks
+                st = _link(bpy.data.objects.new("swapspark", star))
+                st.visible_shadow = False
+                _billboard(st)
+                st.location = pos + Vector((rng.uniform(-.3, .3), rng.uniform(-.3, .3), rng.uniform(-.3, .3)))
+                sz = size * rng.uniform(0.6, 1.0)
+                seq = [1.0, 0.8, 0.55, 0.3]
+                _key_life(st, f0 + j, f0 + j + len(seq) - 1)
+                for q, sc in enumerate(seq):
+                    st.scale = (sz * sc,) * 3
+                    st.keyframe_insert("scale", frame=f0 + j + q)
+
+
+# ------------------------------------------------------------------ raining items (candy / broccoli, 2026-12-08)
+
+_RAIN_MESHES = {}
+CANDY_COLS = ("#ef4444", "#f472b6", "#facc15", "#22c55e", "#3b82f6", "#a855f7", "#fb923c")
+
+
+def _rain_mesh(item, col):
+    """One mesh per (item, colour): parts with their own materials, about 1 stud across, centred on the origin."""
+    key = (item, col)
+    if key in _RAIN_MESHES:
+        return _RAIN_MESHES[key]
+    bm = bmesh.new()
+    mats = []
+
+    def part(fn, color, rough=0.3, emit=0.15):
+        if color not in mats:
+            mats.append(color)
+        idx = mats.index(color)
+        before = set(bm.faces)
+        fn()
+        for f_ in bm.faces:
+            if f_ not in before:
+                f_.material_index = idx
+                f_.smooth = True
+
+    def sph(r, loc, sc=(1, 1, 1), u=12, v=8):
+        g = bmesh.ops.create_uvsphere(bm, u_segments=u, v_segments=v, radius=r)
+        bmesh.ops.scale(bm, vec=sc, verts=g["verts"])
+        bmesh.ops.translate(bm, vec=loc, verts=g["verts"])
+
+    def cone(r1, r2, h, loc, rot_y=0.0, sides=10):
+        g = bmesh.ops.create_cone(bm, cap_ends=True, segments=sides, radius1=r1, radius2=r2, depth=h)
+        if rot_y:
+            bmesh.ops.rotate(bm, verts=g["verts"], cent=(0, 0, 0), matrix=Matrix.Rotation(rot_y, 3, "Y"))
+        bmesh.ops.translate(bm, vec=loc, verts=g["verts"])
+
+    if item == "candy":           # wrapped sweet: a fat oval with two twisted wrapper ends
+        part(lambda: sph(0.34, (0, 0, 0), (1.25, 0.85, 0.85)), col, 0.2, 0.25)
+        part(lambda: cone(0.05, 0.26, 0.34, (0.55, 0, 0), math.pi / 2, 8), col, 0.2, 0.25)
+        part(lambda: cone(0.05, 0.26, 0.34, (-0.55, 0, 0), -math.pi / 2, 8), col, 0.2, 0.25)
+        part(lambda: sph(0.12, (0.0, -0.27, 0.12), (1.6, 0.3, 0.6), 8, 6), "#ffffff", 0.2, 0.6)      # shine stripe
+    elif item == "lollipop":      # swirl disc on a white stick
+        part(lambda: cone(0.42, 0.42, 0.16, (0, 0, 0.3), math.pi / 2, 20), col, 0.25, 0.25)
+        part(lambda: cone(0.25, 0.25, 0.18, (0, 0, 0.3), math.pi / 2, 16), "#ffffff", 0.25, 0.3)
+        part(lambda: cone(0.12, 0.12, 0.2, (0, 0, 0.3), math.pi / 2, 12), col, 0.25, 0.25)
+        part(lambda: cone(0.05, 0.05, 0.75, (0, 0, -0.32), 0.0, 6), "#f8fafc", 0.4, 0.1)
+    elif item == "gumdrop":
+        part(lambda: cone(0.34, 0.16, 0.42, (0, 0, 0), 0.0, 14), col, 0.15, 0.3)
+        part(lambda: sph(0.16, (0, 0, 0.2), (1, 1, 0.6), 10, 6), col, 0.15, 0.3)
+    else:                          # broccoli: pale stalk + dark green florets
+        part(lambda: cone(0.16, 0.24, 0.7, (0, 0, -0.3), 0.0, 10), "#86c06c", 0.6, 0.05)
+        for (x, y, z, r) in ((0, 0, 0.25, 0.34), (0.3, 0.05, 0.12, 0.26), (-0.3, -0.05, 0.12, 0.26),
+                             (0.05, 0.3, 0.12, 0.25), (-0.05, -0.3, 0.14, 0.25)):
+            part(lambda x=x, y=y, z=z, r=r: sph(r, (x, y, z)), "#2f7a2b", 0.85, 0.0)
+    me = bpy.data.meshes.new("rain_" + item)
+    bm.to_mesh(me)
+    bm.free()
+    for c in mats:
+        me.materials.append(mat("rain_%s" % c.strip("#"), c, rough=0.3, emit=0.15))
+    _RAIN_MESHES[key] = me
+    return me
+
+
+def _snow(e, f0, fps, rng, cams=()):
+    """Snowflakes drift down over a disc and settle: {"pos": (x, y, z_floor), "area", "n", "dur" (landings spread
+    over it), "fall" (seconds in the air), "height", "size", "until" (they lie there until then; default 30 s),
+    "land_z" (a height to land at instead of the floor, e.g. a flame)}."""
+    n, area = e.get("n", 80), e.get("area", 8.0)
+    dur, fall = e.get("dur", 3.0), e.get("fall", 2.5)
+    size, height = e.get("size", 0.18), e.get("height", 12.0)
+    cx, cy, cz = e["pos"]
+    f_end = int(round(e.get("until", e["t"] + 30.0) * fps)) + 1
+    m = mat("snowflake", "#ffffff", rough=0.6, emit=1.2, spec=0.2)
+    m["no_haze"] = True
+    me = bpy.data.meshes.get("snowflake_m")
+    if me is None:
+        bm = bmesh.new()
+        bmesh.ops.create_icosphere(bm, subdivisions=1, radius=1.0)
+        me = bpy.data.meshes.new("snowflake_m")
+        bm.to_mesh(me)
+        bm.free()
+        me.materials.append(m)
+    for i in range(n):
+        ob = _link(bpy.data.objects.new("snowflake", me))
+        ob.visible_shadow = False
+        a, r = rng.uniform(0, 2 * math.pi), area * math.sqrt(rng.uniform(0.0, 1.0))
+        x, y = cx + r * math.cos(a), cy + r * math.sin(a)
+        sz = size * rng.uniform(0.7, 1.3)
+        if i and any((x - c[0]) ** 2 + (y - c[1]) ** 2 < 25.0 for c in cams):
+            continue                          # never right in front of the lens (a flake there is a white blob)
+        rest_z = (e["land_z"] if "land_z" in e and i == 0 else cz) + 0.5 * sz
+        if "land_z" in e and i == 0:
+            x, y = cx, cy
+        land = f0 + int(round((0 if i == 0 else rng.uniform(0, dur)) * fps)) + int(round(fall * fps))
+        start = land - int(round(fall * fps))
+        z0 = rest_z + height * rng.uniform(0.7, 1.2)
+        ph, amp = rng.uniform(0, 6.3), rng.uniform(0.2, 0.6)
+        ob.scale = (sz, sz, sz * 0.6)
+        _key_life(ob, max(1, start), max(land + 2, f_end))
+        nfall = max(1, land - start)
+        for f in range(start, land + 1, 2):
+            u = (f - start) / nfall
+            sw = amp * math.sin(ph + u * 7.0) * (1 - u)
+            ob.location = (x + sw, y + 0.5 * sw, z0 + (rest_z - z0) * u)
+            ob.keyframe_insert("location", frame=f)
+        ob.location = (x, y, rest_z)
+        ob.keyframe_insert("location", frame=land)
+
+
+def _rain(e, f0, fps, rng):
+    """Items pour from the sky over a disc: {"pos": (x, y, z_floor), "area": r, "n", "dur" (landings spread over it),
+    "item": candy|broccoli (candy mixes wrapped sweets, lollipops and gumdrops), "size", "height", "until" (seconds,
+    they lie there until then), "fall" (seconds in the air)}."""
+    item = e.get("item", "candy")
+    n, area = e.get("n", 30), e.get("area", 4.0)
+    dur, fall = e.get("dur", 1.5), e.get("fall", 0.75)
+    size, height = e.get("size", 1.0), e.get("height", 14.0)
+    cx, cy, cz = e["pos"]
+    f_end = int(round(e.get("until", e["t"] + dur + 3.0) * fps)) + 1
+    kinds = ("candy", "candy", "lollipop", "gumdrop") if item == "candy" else (item,)
+    for i in range(n):
+        it = kinds[i % len(kinds)]
+        col = CANDY_COLS[rng.randrange(len(CANDY_COLS))]
+        ob = _link(bpy.data.objects.new("rain_" + it, _rain_mesh(it, col)))
+        ob.visible_shadow = False
+        a, r = rng.uniform(0, 2 * math.pi), area * math.sqrt(rng.uniform(0.0, 1.0))
+        x, y = cx + r * math.cos(a), cy + r * math.sin(a)
+        sz = size * rng.uniform(0.8, 1.15) * (1.3 if it == "broccoli" else 1.0)
+        rest_z = cz + 0.22 * sz
+        land = f0 + int(round(rng.uniform(0, dur) * fps)) + int(round(fall * fps))
+        start = land - int(round(fall * fps))
+        z0 = rest_z + height * rng.uniform(0.8, 1.2)
+        r0 = Vector((rng.uniform(0, 6.3), rng.uniform(0, 6.3), rng.uniform(0, 6.3)))
+        spin = Vector((rng.uniform(-9, 9), rng.uniform(-9, 9), rng.uniform(-6, 6)))
+        rest = Euler((math.pi / 2 if it == "lollipop" else 0.0, 0.0, rng.uniform(0, 6.3)))
+        ob.scale = (sz, sz, sz)
+        _key_life(ob, start, max(land + 2, f_end))
+        nfall = max(1, land - start)
+        for f in range(start, land + 1):
+            u = (f - start) / nfall
+            ob.location = (x, y, z0 + (rest_z - z0) * u * u)              # accelerating fall
+            rr = r0 + spin * (f - start) / fps
+            ob.rotation_euler = (rr.x, rr.y, rr.z)
+            ob.keyframe_insert("location", frame=f)
+            ob.keyframe_insert("rotation_euler", frame=f)
+        for j, hz in enumerate((0.35, 0.12, 0.0)):                              # little bounce, then lie flat
+            f = land + 1 + j * 2
+            ob.location = (x, y, rest_z + hz * sz)
+            ob.rotation_euler = rest
+            ob.keyframe_insert("location", frame=f)
+            ob.keyframe_insert("rotation_euler", frame=f)
 
 
 def update_effects(frame, data, fr):

@@ -43,6 +43,62 @@ PROPS = {
     "stairs":       dict(size=(5.0, 6.0, 3.0)),
     "remote_floor": dict(size=(0.4, 1.3, 0.18)),
     "tray":         dict(size=(1.8, 1.3, 0.55), hand=True),
+    "cake":         dict(size=(1.9, 1.9, 1.3), hand=True),               # birthday cake, held flat (2026-12-05)
+    "balloons":     dict(size=(2.6, 1.6, 8.4)),                          # party balloons on strings
+    # candy rain (2026-12-08)
+    "candy_pile":   dict(size=(4.8, 4.8, 1.6)),                          # dome; scale 2.6 buries a kid to the chin
+    "candy_mound":  dict(size=(5.2, 5.2, 3.2)),                          # steep; buries a kid to the chin
+    "candy_scatter": dict(size=(8.0, 6.0, 0.4)),
+    "candy_bag":    dict(size=(2.6, 2.4, 2.8)),
+    "broccoli_pile": dict(size=(4.4, 4.4, 1.9)),
+    "lollipop":     dict(size=(1.1, 0.2, 1.9), hand=True),
+    "crayon_broken": dict(size=(1.9, 0.4, 0.4), hand=True),
+    # burp swap (2026-12-09)
+    "pudding":      dict(size=(0.8, 0.8, 1.1), hand=True),
+    "pudding_cups": dict(size=(2.2, 2.0, 0.75)),
+    "homework_stack": dict(size=(1.8, 2.1, 5.3)),
+    "school_desk":  dict(size=(2.6, 1.9, 2.75)),
+    # flame video (2026-12-12)
+    "umbrella":     dict(size=(4.0, 4.0, 5.6), hand=True, grip=(0.0, -0.4, -1.7)),
+    "gingerbread":  dict(size=(1.3, 0.15, 1.35), hand=True),
+    "tv_news":      dict(size=(3.4, 1.6, 3.4)),
+    "xmas_lights":  dict(size=(41.0, 4.0, 18.0)),
+    "present":      dict(size=(1.1, 1.0, 1.4), hand=True),
+    "present_green": dict(size=(1.3, 1.1, 1.2)),
+    "present_blue": dict(size=(0.9, 0.9, 1.6)),
+    "present_big":  dict(size=(2.6, 2.2, 2.9), hand=True),
+    "present_pile": dict(size=(4.4, 3.0, 1.6)),
+    "snow_globe":   dict(size=(1.1, 1.1, 1.5), hand=True),
+    "snow_globe_shaken": dict(size=(1.1, 1.1, 1.5), hand=True),
+    "snow_globe_cousin": dict(size=(1.1, 1.1, 1.5), hand=True),
+    "snow_globe_giant": dict(size=(11.4, 11.4, 7.8), clear=True),        # see-through glass: never blocks a shot
+    "elf_doll":     dict(size=(1.1, 1.2, 2.6), hand=True),
+    "elf_doll_jake": dict(size=(1.1, 1.2, 2.6)),
+    "elf_doll_andy": dict(size=(1.1, 1.2, 2.6)),
+    "elf_doll_falling": dict(size=(1.1, 0.6, 3.2)),
+    "cookie_plate": dict(size=(2.4, 1.7, 0.8)),
+    "cookie_plate_empty": dict(size=(2.4, 1.7, 0.8)),
+    "crumbs_floor": dict(size=(7.0, 6.0, 0.2), clear=True),
+    "chimney":      dict(size=(3.9, 3.9, 2.8), clear=True),
+    "fries_mountain": dict(size=(9.0, 7.5, 6.5), clear=True),
+    "pizza_plate":  dict(size=(1.4, 1.4, 0.2), hand=True),
+    "light_switch": dict(size=(1.1, 0.5, 1.6)),
+    "light_switch_off": dict(size=(1.1, 0.5, 1.6)),
+    "shadow_pool":  dict(size=(2.6, 4.2, 0.06), clear=True),
+    "window_sun":   dict(size=(3.2, 0.2, 3.2), clear=True),
+    "apple":        dict(size=(1.1, 1.1, 1.2), hand=True),
+    "apple_bitten": dict(size=(1.1, 1.1, 1.2), hand=True),
+    "apple_alive":  dict(size=(3.6, 2.2, 2.4)),
+    "apple_cursed": dict(size=(3.2, 2.2, 2.6)),
+    "order_pages":  dict(size=(2.4, 0.2, 2.1), hand=True),
+    "order_three":  dict(size=(4.8, 0.3, 2.1), clear=True),
+    "cookie_giant": dict(size=(6.8, 1.2, 6.8), clear=True),
+    "hairnet":      dict(size=(1.8, 1.8, 1.1), hand=True),
+    "wall_shelf":   dict(size=(6.0, 1.4, 1.1)),
+    "side_table":   dict(size=(2.8, 2.8, 2.6)),
+    "school_bell":  dict(size=(1.8, 1.0, 1.8)),
+    "car_keys":     dict(size=(1.2, 1.6, 0.3), hand=True),
+    "alarm_clock":  dict(size=(1.2, 0.6, 0.8)),
     # cooties (2026-11-19)
     "marker":       dict(size=(0.5, 0.5, 2.7), hand=True),
     "pool_noodle":  dict(size=(0.64, 5.0, 0.64), hand=True, grip=(0.0, 0.0, -1.7)),
@@ -73,6 +129,7 @@ PROPS = {
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
+CLEAR = {k for k, v in PROPS.items() if v.get("clear")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.
 SURFACES = {
@@ -90,6 +147,7 @@ SEATS = {
     "school_front": {"bench": (30.0, 3.9, 0.0, 1.6)},
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
+    "driveway": {"step": (0.0, 0.0, 0.0, 1.0)},     # add the step block: {"pos": [0, -0.3, 0], "size": [3.2, 1.6, 1.0]}
 }
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66
 

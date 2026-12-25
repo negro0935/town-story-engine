@@ -1,0 +1,2897 @@
+{
+ "cast": {
+  "andy": "red",
+  "milo": "milo",
+  "principal": "principal",
+  "dex": "dex",
+  "jax": "jax",
+  "ben": "ben",
+  "kai": "kai",
+  "lily": "lily",
+  "zoe": "zoe",
+  "mia": "mia",
+  "nora": "nora",
+  "theo": "theo"
+ },
+ "beats": [
+  {
+   "text": "In this town, say \"watch this\" and you launch into the sky.",
+   "set": "school_front",
+   "life": [
+    0,
+    2
+   ],
+   "place": {
+    "dex": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "skate",
+     "at": 0,
+     "to": [
+      0,
+      1.0
+     ]
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    },
+    {
+     "who": "dex",
+     "do": "fly",
+     "at": "w8",
+     "h": 40,
+     "dur": 0.7
+    }
+   ],
+   "signs": [
+    {
+     "text": "WATCH THIS!",
+     "color": "#f97316",
+     "show": "w4",
+     "z": 8.6,
+     "pos": [
+      0,
+      1.0,
+      7.4
+     ],
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w8",
+     0.8
+    ],
+    [
+     "boing",
+     "w8",
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w8",
+     [
+      0,
+      1.0,
+      1.0
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Watch this!\"",
+   "set": "park",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WATCH THIS!",
+     "color": "#f97316",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "dex",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Whoosh.",
+   "set": "park",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    },
+    {
+     "who": "dex",
+     "do": "fly",
+     "at": 0.05,
+     "h": 40,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.8
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.05,
+     [
+      0,
+      0.5,
+      1.0
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Gone.",
+   "set": "park",
+   "life": [
+    2,
+    1
+   ],
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      0,
+      0.8,
+      0.06
+     ],
+     "yaw": 90
+    }
+   ],
+   "signs": [
+    {
+     "text": "GONE",
+     "color": "#ef4444",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      0,
+      0.8,
+      5.0
+     ],
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 3.0,
+     "az": 20
+    }
+   ],
+   "not_shown": {
+    "gone": "only his skateboard is left where he stood"
+   }
+  },
+  {
+   "text": "A kid about to backflip said it.",
+   "set": "park",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "jump",
+     "at": "w4",
+     "height": 1.2
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WATCH THIS!",
+     "color": "#f97316",
+     "show": "w5",
+     "z": 8.6,
+     "over": "jax",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "backflip": "he crouches and hops to start a backflip"
+   }
+  },
+  {
+   "text": "Whoosh.",
+   "set": "park",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "at": 0.05,
+     "h": 40,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.8
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.05,
+     [
+      0,
+      0.5,
+      1.0
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A kid about to eat ten cookies said it.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie",
+     "until": "w7"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "pos": [
+      2.4,
+      1.0,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 COOKIES",
+     "color": "#a16207",
+     "show": "w5",
+     "z": 8.6,
+     "over": "ben",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "prop:jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Whoosh.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": 0.05,
+     "h": 40,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.8
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.05,
+     [
+      0,
+      0.5,
+      1.0
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Nobody ever saw those cookies again.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "ben": 9
+   },
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": 11.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I'm the biggest show-off in town.",
+   "set": "school_front",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w5",
+     "pose": "flex_r",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHOW-OFF",
+     "color": "#dc2626",
+     "show": "w6",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So it's really hard for me.",
+   "set": "school_front",
+   "life": [
+    0,
+    2
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "facepalm",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "At recess I almost said it.",
+   "set": "park",
+   "life": [
+    2,
+    1
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ],
+    "kai": [
+     -4.3,
+     0.5,
+     30
+    ],
+    "lily": [
+     4.3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "kai",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Hey guys, watch th...\"",
+   "set": "park",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WATCH TH...",
+     "color": "#f97316",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I bit my tongue.",
+   "set": "park",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "tongue": "hands over his mouth, wincing"
+   }
+  },
+  {
+   "text": "But here's the part nobody remembers.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      8
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "If nobody is actually watching, nothing happens.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.3,
+     0.5,
+     30
+    ],
+    "theo": [
+     4.3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w5",
+     "pose": "shrug",
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NOBODY WATCHING = SAFE",
+     "color": "#22c55e",
+     "show": "w5",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      7.4
+     ],
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dex",
+      "mia",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "watching": "the kids cover their eyes"
+   }
+  },
+  {
+   "text": "My little cousin Milo just moved here.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     -1.8,
+     0.5,
+     20
+    ],
+    "andy": [
+     2.2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "props": [],
+   "signs": [
+    {
+     "text": "COUSIN MILO",
+     "color": "#3b82f6",
+     "show": "w3",
+     "z": 8.6,
+     "over": "milo",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "moved": "Milo waves hello in front of his new house"
+   }
+  },
+  {
+   "text": "He doesn't know the rule.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE?",
+     "color": "#94a3b8",
+     "show": "w4",
+     "z": 8.6,
+     "over": "milo",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And he loves skateboard tricks.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "skate",
+     "at": 0,
+     "to": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "jump",
+     "at": "w4",
+     "height": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ],
+   "not_shown": {
+    "tricks": "he hops on his skateboard"
+   }
+  },
+  {
+   "text": "One \"watch this,\" and he's gone forever.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GONE FOREVER",
+     "color": "#ef4444",
+     "show": "w5",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then Principal Brick made Show-and-Tell Day.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      8
+     ]
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHOW-AND-TELL DAY",
+     "color": "#8b5cf6",
+     "show": "w4",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      7.6
+     ],
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every kid had to show the class something.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     -3.4,
+     0.5,
+     20
+    ],
+    "lily": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     3.4,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "lily",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": 0,
+     "item": "toothbrush"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hold_forward",
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hold_forward",
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hold_forward",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And every single kid started the same way.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WATCH THIS!",
+     "color": "#f97316",
+     "show": "w4",
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Whoosh.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "at": 0.05,
+     "h": 40,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.8
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.05,
+     [
+      0,
+      0.5,
+      1.0
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Whoosh.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "fly",
+     "at": 0.05,
+     "h": 40,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.8
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.05,
+     [
+      0,
+      0.5,
+      1.0
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Whoosh.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "at": 0.05,
+     "h": 40,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.8
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.05,
+     [
+      0,
+      0.5,
+      1.0
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Twelve kids, gone.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "12 GONE",
+     "color": "#ef4444",
+     "show": "w0",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      7.6
+     ],
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w0",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "kids": "the classroom is empty except the principal"
+   }
+  },
+  {
+   "text": "Their desks sat empty.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 10.5,
+      "y": 2.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 3.2,
+     "az": -35
+    }
+   ],
+   "not_shown": {
+    "sat": "the empty desks"
+   }
+  },
+  {
+   "text": "The principal wasn't sad.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He was smiling.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A quiet school is his favorite kind of school.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHHH!",
+     "color": "#94a3b8",
+     "show": "w1",
+     "z": 8.6,
+     "over": "principal",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then it was Milo's turn.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     -4.5,
+     0.5,
+     -90
+    ],
+    "principal": [
+     3.8,
+     -1.8,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -0.8,
+      0.5
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "His knees were shaking.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "knees": "he hunches over, terrified",
+    "shaking": "he hunches over, terrified"
+   }
+  },
+  {
+   "text": "He rolled up with his skateboard.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "skate",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "He took a deep breath.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "milo",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "breath": "eyes wide, gathering courage"
+   }
+  },
+  {
+   "text": "\"Okay, everybody, watch...\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WATCH...",
+     "color": "#f97316",
+     "show": "w2",
+     "z": 8.6,
+     "over": "milo",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I yelled, \"Everybody, close your eyes!\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CLOSE YOUR EYES!",
+     "color": "#22c55e",
+     "show": "w2",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The whole class covered their eyes.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     -3.4,
+     0.5,
+     20
+    ],
+    "nora": [
+     0,
+     0.5,
+     0
+    ],
+    "theo": [
+     3.4,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "nora",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Milo said it.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WATCH THIS!",
+     "color": "#f97316",
+     "show": 0.05,
+     "z": 8.6,
+     "over": "milo",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Nothing happened.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Milo was safe.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     -2.6,
+     0.5,
+     20
+    ],
+    "andy": [
+     2.6,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.1,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "milo",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Nobody was watching.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     -3.4,
+     0.5,
+     20
+    ],
+    "nora": [
+     0,
+     0.5,
+     0
+    ],
+    "theo": [
+     3.4,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "nora",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "not_shown": {
+    "watching": "everyone has their eyes covered"
+   }
+  },
+  {
+   "text": "Milo did a perfect kickflip anyway.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "milo": [
+     -6,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "skate",
+     "at": 0,
+     "to": [
+      2,
+      0.5
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "jump",
+     "at": "w4",
+     "height": 1.6
+    }
+   ],
+   "signs": [
+    {
+     "text": "KICKFLIP!",
+     "color": "#22c55e",
+     "show": "w4",
+     "z": 8.6,
+     "over": "milo",
+     "size": 0.6
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w4",
+     [
+      -1,
+      0.5,
+      1.5
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "The principal stomped in, red in the face.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "principal": [
+     -7,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "\"Eyes open!",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      8
+     ]
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EYES OPEN!",
+     "color": "#ef4444",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "principal",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Everybody, watch this!\"",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "furious"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WATCH THIS!",
+     "color": "#f97316",
+     "show": "w1",
+     "z": 8.6,
+     "over": "principal",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Everybody opened their eyes.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     -3.4,
+     0.5,
+     20
+    ],
+    "nora": [
+     0,
+     0.5,
+     0
+    ],
+    "theo": [
+     3.4,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "hold": 0.4
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "hold": 0.4
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "hold": 0.4
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "nora",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Whoosh.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0.05,
+     "face": "shock"
+    },
+    {
+     "who": "principal",
+     "do": "fly",
+     "at": 0.05,
+     "h": 40,
+     "dur": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.8
+    ],
+    [
+     "boing",
+     0.05,
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.05,
+     [
+      0,
+      0.5,
+      1.0
+     ],
+     6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He shot through the roof like a rocket.",
+   "set": "school_front",
+   "life": [
+    0,
+    2
+   ],
+   "flying": {
+    "principal": 6
+   },
+   "place": {
+    "principal": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "principal",
+     "do": "fly",
+     "at": "w4",
+     "h": 60,
+     "dur": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.8
+    ],
+    [
+     "thud",
+     "w1",
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w7",
+     [
+      0,
+      -2,
+      10
+     ],
+     8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": 7.0,
+     "az": 0
+    },
+    {
+     "at": "w4+0.15",
+     "on": {
+      "x": 0,
+      "y": -2,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "roof": "he rockets up into the sky above the school",
+    "rocket": "he rockets straight up"
+   }
+  },
+  {
+   "text": "And the twelve kids?",
+   "set": "school_front",
+   "life": [
+    0,
+    2
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "They floated right back down.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "kai": 9,
+    "lily": 11,
+    "zoe": 10
+   },
+   "place": {
+    "kai": [
+     -3.4,
+     0.5,
+     20
+    ],
+    "lily": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     3.4,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "land",
+     "at": 0.1,
+     "dur": 1.6
+    },
+    {
+     "who": "lily",
+     "do": "land",
+     "at": 0.1,
+     "dur": 1.6
+    },
+    {
+     "who": "zoe",
+     "do": "land",
+     "at": 0.1,
+     "dur": 1.6
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": 5.0,
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "kai",
+      "lily",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Now in this town, when you say \"watch this,\" everybody closes their eyes.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ],
+    "andy": [
+     -4.3,
+     0.5,
+     20
+    ],
+    "milo": [
+     4.3,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w10",
+     "pose": "hands_on_face",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w10",
+     "pose": "hands_on_face",
+     "keep": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "WATCH THIS!",
+     "color": "#f97316",
+     "show": "w7",
+     "z": 8.6,
+     "over": "dex",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dex",
+      "andy",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": [
+      "dex",
+      "andy",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  }
+ ]
+}

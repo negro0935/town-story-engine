@@ -16,7 +16,17 @@ def env(d, a=0.005, r=None): t = t_(d); r = r or d; return np.minimum(1, t / a) 
 def tone(f, d, a=0.004, harm=(1, 0.3, 0.1)): t = t_(d); return sum(h * np.sin(2 * np.pi * f * (i + 1) * t) for i, h in enumerate(harm)) * env(d, a)
 def noise(d): return rs.randn(int(d * SR))
 def smooth(x, n): return np.convolve(x, np.ones(n) / n, 'same')
+def burp(d, f0):  # croaky glottal buzz: a rough low sawtooth that sags in pitch, lowpassed (2026-12-09)
+    t = t_(d); f = f0 * (1 + 0.12 * np.sin(2 * np.pi * 2.5 * t)) - 0.25 * f0 * t / d + smooth(noise(d), 300) * 6
+    saw = 2 * ((np.cumsum(f) / SR) % 1) - 1
+    x = smooth(saw * (1 + 0.6 * smooth(noise(d), 60)), 7) + 0.25 * smooth(noise(d), 12) * np.abs(saw)
+    x = x * np.minimum(1, t / 0.03) * np.sin(np.pi * np.minimum(1, t / d)) ** 0.4
+    return x / (np.max(np.abs(x)) + 1e-9) * 0.9
 SFX = {
+    'burp': lambda: burp(0.55, 95),
+    'burp_small': lambda: burp(0.25, 150) * 0.6,
+    'burp_big': lambda: burp(1.3, 70),
+    'rumble': lambda: (smooth(noise(1.4), 90) * 6 + 0.5 * np.sin(2 * np.pi * 38 * t_(1.4))) * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t_(1.4))) * np.sin(np.pi * t_(1.4) / 1.4) ** 0.5,  # the ground shaking
     'whoosh': lambda: smooth(noise(0.34), 60) * np.sin(np.pi * t_(0.34) / 0.34) ** 2 * 5.0,                       # big camera moves, entrances
     'pop': lambda: np.sin(2 * np.pi * (520 * t_(0.09) + 2600 * t_(0.09) ** 2)) * env(0.09, 0.002),                # things appearing, face snaps
     'sparkle': lambda: sum(np.pad(tone(f, 0.5, 0.002, (1, 0.2)), (int(i * 0.045 * SR), int((4 - i) * 0.045 * SR))) for i, f in enumerate([1568, 1976, 2349, 3136, 3951])) * 0.5,  # the rule firing
@@ -26,6 +36,7 @@ SFX = {
     'sad': lambda: np.concatenate([tone(392, 0.28, 0.01, (1, 0.5)), tone(311, 0.5, 0.01, (1, 0.5))]) * 0.6,
     'rise': lambda: np.sin(2 * np.pi * np.cumsum(300 + 900 * (t_(0.5) / 0.5) ** 2) / SR) * np.sin(np.pi * t_(0.5) / 0.5) * 0.6,   # floating up, growing
     'fall': lambda: np.sin(2 * np.pi * np.cumsum(1100 - 800 * (t_(0.5) / 0.5)) / SR) * np.sin(np.pi * t_(0.5) / 0.5) * 0.6,
+    'honk': lambda: (lambda t: np.sign(np.sin(2 * np.pi * np.cumsum(330 + 40 * np.exp(-t * 9) - 25 * t) / SR)) * 0.55 + np.sin(2 * np.pi * np.cumsum(660 - 50 * t) / SR) * 0.3)(t_(0.42)) * np.minimum(1, t_(0.42) / 0.01) * np.clip((0.42 - t_(0.42)) / 0.06, 0, 1) * 0.6,  # clown bulb horn
     'tick': lambda: tone(2400, 0.04, 0.001, (1,)) * 0.5,
 }
 def bed(d):  # 112 bpm, C major I-V-vi-IV, marimba plucks + soft bass + shaker. Deliberately simple and quiet.

@@ -51,7 +51,8 @@
    ],
    "need": [
     "held:skateboard",
-    "prop:skateboard"
+    "prop:skateboard",
+    "verb:skate"
    ]
   },
   {
@@ -72,7 +73,8 @@
    ],
    "need": [
     "prop:homework",
-    "held:homework"
+    "held:homework",
+    "prop:homework_stack"
    ]
   },
   {
@@ -239,7 +241,8 @@
     "pigeons"
    ],
    "need": [
-    "creature:pigeon"
+    "creature:pigeon",
+    "creature:pigeon_kid"
    ]
   },
   {
@@ -442,7 +445,8 @@
    ],
    "need": [
     "prop:slide",
-    "verb:slide_down"
+    "verb:slide_down",
+    "prop:slide"
    ]
   },
   {
@@ -630,7 +634,8 @@
    "need": [
     "face:cry",
     "face:sob",
-    "face:teary"
+    "face:teary",
+    "face:laughcry"
    ]
   },
   {
@@ -642,7 +647,8 @@
    "need": [
     "face:joy",
     "face:grin",
-    "face:happy"
+    "face:happy",
+    "face:laughcry"
    ]
   },
   {
@@ -994,6 +1000,230 @@
     "verb:rock_race",
     "verb:run",
     "prop:finish_ribbon"
+   ]
+  },
+  {
+   "words": [
+    "backpack",
+    "backpacks"
+   ],
+   "need": [
+    "creature:backpack"
+   ]
+  },
+  {
+   "words": [
+    "pixelated",
+    "pixels",
+    "pixel",
+    "blocky"
+   ],
+   "need": [
+    "creature:pixel"
+   ]
+  },
+  {
+   "words": [
+    "candy",
+    "candies",
+    "gumdrops",
+    "gumdrop",
+    "sweets"
+   ],
+   "need": [
+    "verb:rain",
+    "prop:candy_pile",
+    "prop:candy_scatter",
+    "prop:candy_bag",
+    "held:lollipop",
+    "prop:candy",
+    "prop:candy_mound"
+   ]
+  },
+  {
+   "words": [
+    "lollipops",
+    "lollipop"
+   ],
+   "need": [
+    "verb:rain",
+    "held:lollipop",
+    "prop:candy_pile",
+    "prop:candy_scatter",
+    "prop:candy_mound"
+   ]
+  },
+  {
+   "words": [
+    "broccoli"
+   ],
+   "need": [
+    "verb:rain",
+    "prop:broccoli_pile",
+    "prop:broccoli"
+   ]
+  },
+  {
+   "words": [
+    "crayon",
+    "crayons"
+   ],
+   "need": [
+    "held:crayon_broken",
+    "prop:crayon_broken"
+   ]
+  },
+  {
+   "words": [
+    "balloon",
+    "balloons"
+   ],
+   "need": [
+    "prop:balloons",
+    "held:balloons",
+    "prop:balloon"
+   ]
+  },
+  {
+   "words": [
+    "burp",
+    "burped",
+    "burps",
+    "burping"
+   ],
+   "need": [
+    "verb:burp"
+   ]
+  },
+  {
+   "words": [
+    "swap",
+    "swapped",
+    "swaps"
+   ],
+   "need": [
+    "verb:swap"
+   ]
+  },
+  {
+   "words": [
+    "flash"
+   ],
+   "need": [
+    "verb:swap",
+    "verb:photo",
+    "verb:selfie"
+   ]
+  },
+  {
+   "words": [
+    "pudding",
+    "puddings"
+   ],
+   "need": [
+    "held:pudding",
+    "prop:pudding_cups"
+   ]
+  },
+  {
+   "words": [
+    "bell"
+   ],
+   "need": [
+    "prop:school_bell"
+   ]
+  },
+  {
+   "words": [
+    "math"
+   ],
+   "need": [
+    "set:classroom"
+   ]
+  },
+  {
+   "words": [
+    "keys",
+    "key"
+   ],
+   "need": [
+    "prop:keys",
+    "held:car_keys"
+   ]
+  },
+  {
+   "words": [
+    "clock",
+    "clocks"
+   ],
+   "need": [
+    "prop:clock"
+   ]
+  },
+  {
+   "words": [
+    "cat",
+    "cats",
+    "kitty"
+   ],
+   "need": [
+    "creature:cat"
+   ]
+  },
+  {
+   "words": [
+    "cake"
+   ],
+   "need": [
+    "prop:cake",
+    "held:cake"
+   ]
+  },
+  {
+   "words": [
+    "snowman",
+    "snowmen"
+   ],
+   "need": [
+    "creature:snowman"
+   ]
+  },
+  {
+   "words": [
+    "umbrella",
+    "umbrellas"
+   ],
+   "need": [
+    "held:umbrella",
+    "prop:umbrella"
+   ]
+  },
+  {
+   "words": [
+    "gingerbread"
+   ],
+   "need": [
+    "held:gingerbread",
+    "verb:eat"
+   ]
+  },
+  {
+   "words": [
+    "christmas"
+   ],
+   "need": [
+    "prop:lights",
+    "prop:xmas_lights",
+    "snow"
+   ]
+  },
+  {
+   "words": [
+    "news"
+   ],
+   "need": [
+    "prop:news",
+    "prop:tv_news"
    ]
   }
  ]

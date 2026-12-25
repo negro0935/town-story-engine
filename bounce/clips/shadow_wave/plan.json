@@ -1,0 +1,1665 @@
+{
+ "cast": {
+  "andy": "red",
+  "theo": "theo",
+  "grandma": "grandma",
+  "kai": "kai",
+  "kai2": "kai",
+  "sk": "shadow_kai",
+  "sk2": "shadow_kai",
+  "st": "shadow_theo",
+  "sa": "shadow_red"
+ },
+ "beats": [
+  {
+   "text": "In my town, if your shadow waves at you, never wave back.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     -1.7,
+     -4.5,
+     0
+    ],
+    "sk": [
+     2.3,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.7,
+      0.6
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "sk",
+     "do": "wave",
+     "at": 0.05
+    },
+    {
+     "who": "sk",
+     "do": "wave",
+     "at": "w6"
+    },
+    {
+     "who": "sk",
+     "do": "wave",
+     "at": "w9"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": "w5",
+     "turn": -30
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w9",
+     "pose": "arms_crossed",
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NEVER WAVE BACK!",
+     "color": "#ef4444",
+     "show": "w9",
+     "z": 8.6,
+     "pos": [
+      0.3,
+      -2.6,
+      7.6
+     ],
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "sk"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "sk",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": [
+      "kai",
+      "sk"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "It wants to trade places.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     -2.0,
+     0.4,
+     0
+    ],
+    "sk": [
+     2.0,
+     0.4,
+     0
+    ],
+    "kai2": [
+     2.0,
+     0.4,
+     0
+    ],
+    "sk2": [
+     -2.0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai2",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "sk2",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "hide",
+     "at": "w3"
+    },
+    {
+     "who": "sk",
+     "do": "hide",
+     "at": "w3"
+    },
+    {
+     "who": "kai2",
+     "do": "show",
+     "at": "w3"
+    },
+    {
+     "who": "sk2",
+     "do": "show",
+     "at": "w3"
+    },
+    {
+     "who": "kai2",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w3",
+     [
+      -2,
+      0.4,
+      3
+     ],
+     6
+    ],
+    [
+     "sparkle",
+     "w3",
+     [
+      2,
+      0.4,
+      3
+     ],
+     6
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ],
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "SWAP!",
+     "color": "#a855f7",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.5,
+      7.2
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.4,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Grandma always says, \"A shadow is only brave when the light's on.\"",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     1.7,
+     0.5,
+     0
+    ],
+    "andy": [
+     -2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w4",
+     "pose": "point",
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "prop": "lamp",
+     "name": "light",
+     "pos": [
+      4.2,
+      -0.8,
+      0
+     ],
+     "scale": 1.5
+    }
+   ],
+   "signs": [
+    {
+     "text": "BRAVE WHEN IT'S LIT",
+     "color": "#facc15",
+     "show": "w7",
+     "z": 8.6,
+     "pos": [
+      2.9,
+      -1.5,
+      7.4
+     ],
+     "size": 0.34
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "grandma",
+      "prop:light"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "shadow": "Grandma warns about shadows"
+   }
+  },
+  {
+   "text": "I thought she just hated the electric bill.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.0,
+     0.5,
+     0
+    ],
+    "grandma": [
+     2.0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hips"
+    }
+   ],
+   "signs": [
+    {
+     "text": "ELECTRIC BILL: $$$",
+     "color": "#22c55e",
+     "show": "w6",
+     "z": 8.6,
+     "pos": [
+      2.0,
+      -1.5,
+      7.4
+     ],
+     "size": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then last night, my little brother Theo giggled.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "scale": {
+    "theo": 0.72
+   },
+   "place": {
+    "theo": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w7+0.05",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LAST NIGHT",
+     "color": "#6366f1",
+     "show": 0.05,
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.5,
+      6.6
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "theo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "brother": "little Theo"
+   }
+  },
+  {
+   "text": "\"Andy, look!",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "scale": {
+    "theo": 0.72
+   },
+   "place": {
+    "theo": [
+     -1.8,
+     0.4,
+     0
+    ],
+    "andy": [
+     1.9,
+     0.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": "point"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": "w1",
+     "turn": -25
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "theo",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He's waving!\"",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "scale": {
+    "theo": 0.72,
+    "st": 0.828
+   },
+   "place": {
+    "theo": [
+     -1.6,
+     0.4,
+     0
+    ],
+    "st": [
+     1.6,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "st",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "st",
+     "do": "wave",
+     "at": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "st",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And Theo waved back.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "scale": {
+    "theo": 0.72,
+    "st": 0.828
+   },
+   "place": {
+    "theo": [
+     -1.6,
+     0.4,
+     0
+    ],
+    "st": [
+     1.6,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "wave",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "st",
+     "do": "wave",
+     "at": 0.0
+    },
+    {
+     "who": "st",
+     "do": "wave",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "OH NO...",
+     "color": "#ef4444",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      0,
+      -2.0,
+      6.4
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "theo",
+      "st"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "His feet went flat.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "scale": {
+    "theo": 0.72
+   },
+   "place": {
+    "theo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "at": "w3",
+     "to": 0.7,
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "prop": "shadow_pool",
+     "name": "dark shape",
+     "pos": [
+      0,
+      0,
+      0.09
+     ],
+     "scale": 0.8,
+     "show": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FLAT!",
+     "color": "#a855f7",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.5,
+      5.6
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then his legs.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "scale": {
+    "theo": 0.72
+   },
+   "place": {
+    "theo": [
+     0,
+     0,
+     0,
+     0.7
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "at": "w2",
+     "to": 1.5,
+     "dur": 0.4
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up"
+    }
+   ],
+   "props": [
+    {
+     "prop": "shadow_pool",
+     "name": "dark shape",
+     "pos": [
+      0,
+      0,
+      0.09
+     ],
+     "scale": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "His shadow stood up off the floor, wearing Theo's smile.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "scale": {
+    "st": 0.828
+   },
+   "place": {
+    "st": [
+     0,
+     0,
+     0,
+     5.6
+    ]
+   },
+   "do": [
+    {
+     "who": "st",
+     "do": "sink",
+     "at": "w2",
+     "to": 0.0,
+     "dur": 0.9
+    }
+   ],
+   "props": [
+    {
+     "prop": "shadow_pool",
+     "name": "dark shape",
+     "pos": [
+      0,
+      0,
+      0.09
+     ],
+     "scale": 1.0,
+     "hide": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.6
+    ]
+   ],
+   "signs": [
+    {
+     "text": "THEO'S SMILE",
+     "color": "#ef4444",
+     "show": "w9",
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.5,
+      6.4
+     ],
+     "size": 0.42
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.0,
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "st",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "It reached for me.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "scale": {
+    "st": 0.95
+   },
+   "place": {
+    "st": [
+     1.9,
+     -2.6,
+     0
+    ],
+    "andy": [
+     -1.9,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "st",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hold_forward"
+    },
+    {
+     "who": "st",
+     "do": "walk",
+     "at": 0.0,
+     "to": [
+      1.9,
+      -0.9
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_head",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "st",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then I remembered Grandma, and I smashed the light switch.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "place": {
+    "andy": [
+     0.6,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w2",
+     "pose": "point",
+     "face": "angry"
+    }
+   ],
+   "props": [
+    {
+     "prop": "light_switch",
+     "name": "switch",
+     "pos": [
+      3.0,
+      -9.75,
+      5.0
+     ],
+     "hide": "w6"
+    },
+    {
+     "prop": "light_switch_off",
+     "name": "switch off",
+     "pos": [
+      3.0,
+      -9.75,
+      5.0
+     ],
+     "show": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GRANDMA!",
+     "color": "#f472b6",
+     "show": "w3",
+     "z": 8.6,
+     "hide": "w4",
+     "pos": [
+      0.6,
+      -1.2,
+      7.2
+     ],
+     "size": 0.55
+    },
+    {
+     "text": "CLICK!",
+     "color": "#facc15",
+     "show": "w6",
+     "z": 8.6,
+     "pos": [
+      3.0,
+      -9.2,
+      6.7
+     ],
+     "size": 0.2
+    }
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     "w6",
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "swf",
+     "pos": [
+      3.0,
+      -9.7,
+      3.3
+     ],
+     "size": [
+      2.0,
+      0.6,
+      2.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "prop:swf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ],
+   "not_shown": {
+    "smashed": "the switch flips down with a CLICK",
+    "grandma": "Andy remembers her: GRANDMA! sign"
+   }
+  },
+  {
+   "text": "Everything went black.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_black",
+   "place": {
+    "andy": [
+     -1.8,
+     0.4,
+     0
+    ],
+    "st": [
+     2.0,
+     -1.4,
+     0
+    ]
+   },
+   "scale": {
+    "st": 0.95
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "st",
+     "do": "hide",
+     "at": "w2"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w2",
+     [
+      2,
+      -1.4,
+      3
+     ],
+     5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "st"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "One second.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_black",
+   "place": {
+    "andy": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": 0.05,
+     "turn": 25
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "color": "#93c5fd",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      0,
+      -0.8,
+      7.5
+     ],
+     "size": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Two.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_black",
+   "place": {
+    "andy": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": 0.05,
+     "turn": -25
+    }
+   ],
+   "signs": [
+    {
+     "text": "2",
+     "color": "#93c5fd",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      0,
+      -0.8,
+      7.5
+     ],
+     "size": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then a tiny hand grabbed mine.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_dark",
+   "scale": {
+    "theo": 0.72
+   },
+   "place": {
+    "andy": [
+     1.5,
+     0.4,
+     0
+    ],
+    "theo": [
+     -1.5,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "show",
+     "at": "w2"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 28
+     }
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.raise": 62
+     }
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft_light",
+     "w4",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Andy?\"",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_dark",
+   "scale": {
+    "theo": 0.72
+   },
+   "place": {
+    "theo": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANDY?",
+     "color": "#93c5fd",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.2,
+      5.6
+     ],
+     "size": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It was Theo.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "scale": {
+    "theo": 0.72
+   },
+   "place": {
+    "theo": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I got him back.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_lamp",
+   "scale": {
+    "theo": 0.72
+   },
+   "place": {
+    "andy": [
+     2.0,
+     0.4,
+     0
+    ],
+    "theo": [
+     -1.8,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOT HIM BACK!",
+     "color": "#22c55e",
+     "show": "w1",
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.5,
+      7.4
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But this morning the sun came up, and my shadow waved first.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_morning",
+   "place": {
+    "andy": [
+     -1.7,
+     0.6,
+     0
+    ],
+    "sa": [
+     2.2,
+     -3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "sa",
+     "do": "wave",
+     "at": "w9"
+    },
+    {
+     "who": "sa",
+     "do": "wave",
+     "at": "w10"
+    },
+    {
+     "who": "sa",
+     "do": "wave",
+     "at": "w11"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w8",
+     "face": "terror"
+    }
+   ],
+   "props": [
+    {
+     "prop": "window_sun",
+     "name": "sun",
+     "pos": [
+      6.0,
+      -9.55,
+      5.6
+     ],
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       6.0,
+       -9.55,
+       0,
+       3.2
+      ],
+      [
+       "w6",
+       6.0,
+       -9.55,
+       0,
+       6.2
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "sunf",
+     "pos": [
+      6.3,
+      -9.6,
+      3.4
+     ],
+     "size": [
+      5.4,
+      0.6,
+      4.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:sunf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    },
+    {
+     "at": "w7",
+     "on": [
+      "andy",
+      "sa"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "sa",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ],
+ "holes": false
+}

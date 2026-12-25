@@ -1,0 +1,827 @@
+{
+ "cast": {
+  "andy": "red",
+  "ben": "ben",
+  "kai": "kai",
+  "santa": "santa"
+ },
+ "beats": [
+  {
+   "text": "In my town, if you stay up to see Santa\u2026 you turn into a cookie.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     1.8,
+     -4.5,
+     0
+    ],
+    "santa": [
+     -2.2,
+     -1.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1.8,
+      0.8
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w9",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w11",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": "w14",
+     "id": "k0"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "k0",
+     "style": "cookie_kid:cap:#16a34a",
+     "at": "kai",
+     "scale": 0.8,
+     "show": "w14"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SANTA!",
+     "color": "#ef4444",
+     "show": "w9",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.8,
+      7.2
+     ],
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w14",
+     0.7
+    ],
+    [
+     "boing",
+     "w14",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "santa"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": {
+      "x": 1.8,
+      "y": 0.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.4,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "stay": "a kid up at night at the tree",
+    "cookie": "Kai poofs into a giant cookie"
+   }
+  },
+  {
+   "text": "My brother tried last year.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "think"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LAST YEAR",
+     "color": "#3b82f6",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "ben",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "tried": "Ben waits up by the tree",
+    "brother": "Ben"
+   }
+  },
+  {
+   "text": "He's a snickerdoodle now.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "b2",
+     "style": "cookie_kid:cap:#2563eb",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 0.8,
+     "pecks": [
+      0.3
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNICKERDOODLE",
+     "color": "#c9954f",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      5.4
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.2,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So this year, I went to bed early.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "sit",
+     "at": 0.05,
+     "on": "bed"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w7",
+     "face": "sleep"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -80
+    }
+   ]
+  },
+  {
+   "text": "Eyes shut.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "shut": "sleep face"
+   }
+  },
+  {
+   "text": "No peeking.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO PEEKING",
+     "color": "#ef4444",
+     "show": 0.02,
+     "z": 6.5,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then I heard footsteps.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "santa": [
+     0,
+     -4.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.2,
+     0.3
+    ],
+    [
+     "thud",
+     0.6,
+     0.3
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "santa",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "not_shown": {
+    "heard": "Santa walking in"
+   }
+  },
+  {
+   "text": "And crunching.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "santa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CRUNCH!",
+     "color": "#c9954f",
+     "show": "w1",
+     "z": 8.6,
+     "over": "santa",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "santa",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I opened one eye.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "opened": "one sleepy eye open"
+   }
+  },
+  {
+   "text": "Santa was reaching for my brother.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "santa": [
+     -1.2,
+     -0.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward"
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "b9",
+     "style": "cookie_kid:cap:#2563eb",
+     "at": [
+      1.6,
+      1.0,
+      -15
+     ],
+     "scale": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "santa",
+      {
+       "x": 1.6,
+       "y": 1.0,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "brother": "the cookie in the blue cap"
+   }
+  },
+  {
+   "text": "I yelled, \"DON'T EAT HIM!\"",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up"
+    }
+   ],
+   "signs": [
+    {
+     "text": "DON'T EAT HIM!",
+     "color": "#ef4444",
+     "show": "w2",
+     "z": 6.5,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "eat": "the yell sign"
+   }
+  },
+  {
+   "text": "Santa turned around.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "santa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "santa",
+     "do": "look",
+     "at": "w1",
+     "turn": 40
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "santa",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I looked down.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": "w2",
+     "nod": 1
+    }
+   ],
+   "sprinkles": {
+    "andy": 0.0
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "looked": "Andy looks down at himself"
+   }
+  },
+  {
+   "text": "I was covered in sprinkles.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "sprinkle",
+     "at": 0.05,
+     "to": 1.0,
+     "dur": 0.6
+    }
+   ],
+   "signs": [
+    {
+     "text": "SPRINKLES!",
+     "color": "#ec4899",
+     "show": "w4",
+     "z": 6.5,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Would you stay up?",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.6,
+     0.5,
+     10
+    ]
+   },
+   "sprinkles": {
+    "andy": 1.0
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "b14",
+     "style": "cookie_kid:cap:#2563eb",
+     "at": [
+      2.2,
+      0.6,
+      -10
+     ],
+     "scale": 0.7
+    }
+   ],
+   "signs": [
+    {
+     "text": "WOULD YOU STAY UP?",
+     "color": "#facc15",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      7.4
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      {
+       "x": 2.2,
+       "y": 0.6,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "stay": "question card"
+   }
+  }
+ ]
+}

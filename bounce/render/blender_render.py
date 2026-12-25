@@ -312,6 +312,208 @@ for aname, rig in rigs.items():
         _bug_kit(aname, rig)
 
 
+# wrapping paper (presents video, 2026-12-17): baked "wrap" 0..1; shiny striped bands climb the arms, body, legs
+WRAPS = {}
+
+
+def _wrap_kit(aname, rig):
+    from mathutils import Vector as _V
+    red = bsets.mat("wrap_red", "#e11d48", 0.15)
+    wht = bsets.mat("wrap_white", "#fff7f7", 0.15)
+    gold = bsets.emit_mat("wrap_gold", "#facc15", 0.6)
+    bands = []
+    plan = [("Left Arm", 0.0, 0.35), ("Right Arm", 0.3, 0.6), ("Torso", 0.5, 0.8), ("Left Leg", 0.7, 1.0),
+            ("Right Leg", 0.72, 1.0)]
+    for part, u0, u1 in plan:
+        ob = rig["parts"].get(part)
+        if ob is None:
+            continue
+        bb = [_V(c) for c in ob.bound_box]
+        lo = _V((min(c.x for c in bb), min(c.y for c in bb), min(c.z for c in bb)))
+        hi = _V((max(c.x for c in bb), max(c.y for c in bb), max(c.z for c in bb)))
+        n = 8
+        hz = (hi.z - lo.z) / n
+        for j in range(n):
+            bpy.ops.mesh.primitive_cube_add(size=1.0)
+            b = bpy.context.active_object
+            b.name = "%s_wrap" % aname
+            b.data.materials.append((red, wht)[j % 2] if j != n // 2 else gold)
+            b.parent = ob
+            b.scale = (hi.x - lo.x + 0.06, hi.y - lo.y + 0.06, hz * 1.02)
+            b.location = ((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, lo.z + hz * (j + 0.5))
+            b.rotation_euler = (0, math.radians(8 if j % 2 else -8), 0)
+            b.hide_render = True
+            bands.append((b, u0 + (u1 - u0) * (j + 0.5) / n))
+    WRAPS[aname] = bands
+
+
+for aname, rig in rigs.items():
+    if any(fr["actors"].get(aname, {}).get("wrap", 0) > 0 for fr in frames):
+        _wrap_kit(aname, rig)
+
+
+SPRINKLES = {}
+
+
+def _sprinkle_kit(aname, rig):
+    import random as _r
+    from mathutils import Vector as _V
+    rng = _r.Random(sum(map(ord, aname)) * 31)
+    mats = [bsets.mat("spr%d" % i, c, 0.3) for i, c in enumerate(("#ef4444", "#facc15", "#22c55e", "#3b82f6", "#ec4899",
+                                                                    "#f97316", "#a855f7", "#ffffff"))]
+    bits = []
+    plan = [("Left Leg", 0.0, 0.3, 14), ("Right Leg", 0.0, 0.3, 14), ("Torso", 0.25, 0.7, 30), ("Left Arm", 0.4, 0.8, 14),
+            ("Right Arm", 0.4, 0.8, 14), ("Head", 0.7, 1.0, 16)]
+    for part, u0, u1, n in plan:
+        ob = rig["parts"].get(part)
+        if ob is None:
+            continue
+        bb = [_V(c) for c in ob.bound_box]
+        lo = _V((min(c.x for c in bb), min(c.y for c in bb), min(c.z for c in bb)))
+        hi = _V((max(c.x for c in bb), max(c.y for c in bb), max(c.z for c in bb)))
+        for j in range(n):
+            fz = (j + rng.uniform(0.1, 0.9)) / n
+            z = lo.z + (hi.z - lo.z) * (0.06 + 0.88 * fz)
+            face = rng.choice(("front", "front", "front", "left", "right"))
+            if part == "Head":
+                face = rng.choice(("left", "right", "front_edge"))
+            x = lo.x + (hi.x - lo.x) * rng.uniform(0.12, 0.88)
+            y = lo.y + (hi.y - lo.y) * rng.uniform(0.12, 0.88)
+            if face == "front":
+                y = hi.y + 0.03
+            elif face == "front_edge":
+                y, x = hi.y + 0.03, lo.x + (hi.x - lo.x) * rng.choice((0.1, 0.9))
+                z = lo.z + (hi.z - lo.z) * rng.uniform(0.6, 0.95)
+            elif face == "left":
+                x = lo.x - 0.03
+            else:
+                x = hi.x + 0.03
+            bpy.ops.mesh.primitive_cylinder_add(vertices=8, radius=0.045, depth=0.24)
+            b = bpy.context.active_object
+            b.name = "%s_spr" % aname
+            b.data.materials.append(mats[j % len(mats)])
+            b.parent = ob
+            b.location = (x, y, z)
+            b.rotation_euler = (math.radians(rng.uniform(0, 180)), math.radians(rng.uniform(0, 180)), 0)
+            b.hide_render = True
+            bits.append((b, u0 + (u1 - u0) * fz))
+    SPRINKLES[aname] = bits
+
+
+for aname, rig in rigs.items():
+    if any(fr["actors"].get(aname, {}).get("sprinkle", 0) > 0 for fr in frames):
+        _sprinkle_kit(aname, rig)
+
+
+def _sprinkle_update(name, st, vis):
+    g = st.get("sprinkle", 0.0)
+    for b, thr in SPRINKLES[name]:
+        b.hide_render = (not vis) or g <= 0.0 or g < thr
+
+
+def _wrap_update(name, st, vis):
+    g = st.get("wrap", 0.0)
+    for b, thr in WRAPS[name]:
+        b.hide_render = (not vis) or g <= 0.0 or g < thr
+
+
+# head flames (flame video, 2026-12-12): baked "flame" size per actor (default data["flames"]); "hat" 0 hides hats
+FLAMES = {}
+HAT_WORDS = ("beanie", "hat", "cap", "helmet", "hood", "crown")
+
+
+def _flame_mesh():
+    import bmesh
+    me = bpy.data.meshes.new("flame_drop")
+    bm = bmesh.new()
+    bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=12, radius=1.0)
+    for v in bm.verts:                       # teardrop: round bottom, pointed top, base at z = 0
+        z = v.co.z
+        if z > 0:
+            k = (1 - z) ** 1.4
+            v.co.x *= k
+            v.co.y *= k
+            v.co.z = z * 2.4
+        v.co.z += 1.0
+    bm.to_mesh(me)
+    bm.free()
+    for p in me.polygons:
+        p.use_smooth = True
+    return me
+
+
+def _flame_kit(aname, rig):
+    from mathutils import Matrix as _M
+    bpy.context.view_layer.update()
+    head = rig["parts"].get("Head")
+    if head is None:
+        return
+    hb = [head.matrix_world @ Vector(c) for c in head.bound_box]
+    cx = sum(c.x for c in hb) / 8
+    cy = sum(c.y for c in hb) / 8
+    hz0, hz1 = min(c.z for c in hb), max(c.z for c in hb)
+    top_all, top_bare, hats = hz1, hz1, []
+    for ob in rig["collection"].objects:
+        if ob.type != "MESH" or ob.parent is not head:
+            continue
+        wb = [ob.matrix_world @ Vector(c) for c in ob.bound_box]
+        z1 = max(c.z for c in wb)
+        is_hat = any(w in ob.name.lower() for w in HAT_WORDS)
+        if is_hat:
+            hats.append(ob)
+        top_all = max(top_all, z1)
+        if not is_hat:
+            top_bare = max(top_bare, z1)
+    top_all = min(top_all, hz1 + 1.6)
+    top_bare = min(top_bare, hz1 + 1.6)
+    if "flame_drop" not in bpy.data.meshes:
+        me = _flame_mesh()
+    else:
+        me = bpy.data.meshes["flame_drop"]
+    outer_m = bsets.emit_mat("flame_outer", "#ff4a00", 3.2, alpha=0.75)
+    inner_m = bsets.emit_mat("flame_inner", "#ffd84a", 5.0)
+    if not me.materials:
+        me.materials.append(outer_m)
+    piv = bpy.data.objects.new("%s_flamepiv" % aname, None)
+    scene.collection.objects.link(piv)
+    piv.parent = head
+    piv.matrix_world = _M.Translation((cx, cy, top_all - 0.25))
+    root = bpy.data.objects.new("%s_flame" % aname, None)
+    scene.collection.objects.link(root)
+    root.parent = piv
+    objs = []
+    for nm, m, sc, z in (("outer", outer_m, (0.48, 0.48, 0.68), 0.0), ("inner", inner_m, (0.26, 0.26, 0.4), 0.02)):
+        o = bpy.data.objects.new("%s_flame_%s" % (aname, nm), me.copy() if False else me)
+        o.data = me
+        scene.collection.objects.link(o)
+        o.material_slots[0].link = "OBJECT"
+        o.material_slots[0].material = m
+        o.parent = root
+        o.location = (0, 0, z)
+        o.scale = sc
+        o.visible_shadow = False
+        objs.append(o)
+    FLAMES[aname] = dict(root=root, objs=objs, hats=hats, drop=top_all - top_bare,
+                         phase=(sum(map(ord, aname)) % 97) / 9.7)
+
+
+def _flame_update(name, st, vis, t_now):
+    k = FLAMES[name]
+    v = st.get("flame", data.get("flames", 1.0) or 0.0)
+    hat = st.get("hat", 1)
+    for o in k["hats"]:
+        o.hide_render = (not vis) or not hat
+    ph = k["phase"]
+    wob = 1.0 + 0.09 * math.sin(t_now * 15.0 + ph) + 0.06 * math.sin(t_now * 23.0 + 2 * ph)
+    w = max(0.001, v ** 0.6) * (1.0 + 0.05 * math.sin(t_now * 19.0 + ph))
+    h = max(0.001, v) * wob
+    k["root"].scale = (w, w, h)
+    k["root"].location = (0, 0, -k["drop"] if not hat else 0.0)
+    k["root"].rotation_euler = (math.radians(4 * math.sin(t_now * 11 + ph)), math.radians(5 * math.sin(t_now * 7 + ph)), 0)
+    for o in k["objs"]:
+        o.hide_render = (not vis) or v <= 0.02
+
+
 def _bug_update(name, st, vis, t_now):
     k = BUGS[name]
     g = st.get("bug", 0.0)
@@ -330,6 +532,16 @@ def _bug_update(name, st, vis, t_now):
         piv.scale = (max(0.001, w), 1.0, max(0.001, w))
         for o in objs:
             o.hide_render = (not vis) or w <= 0.02
+
+
+if data.get("flames") is not None or any("flame" in st for fr in frames for st in fr["actors"].values()):
+    for aname, rig in rigs.items():
+        _flame_kit(aname, rig)
+else:
+    for aname, rig in rigs.items():           # hats can come off without flames too
+        if any("hat" in fr["actors"].get(aname, {}) for fr in frames):
+            _flame_kit(aname, rig)
+            data.setdefault("_noflame", set()).add(aname)
 
 
 # holes: anyone below the floor stands in a visible pit (dark hole + cracked rim chunks) that follows them
@@ -374,6 +586,8 @@ def _make_hole(aname):
 
 
 for aname in rigs:
+    if data.get("no_holes"):                      # plan "holes": false (bows and dips never open the floor)
+        break
     if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
         _make_hole(aname)
 
@@ -554,6 +768,10 @@ for i, fr in enumerate(frames):
         r.rotation_euler = (0, 0, st["yaw"])
         r.keyframe_insert("location", frame=f)
         r.keyframe_insert("rotation_euler", frame=f)
+        if "scale" in st:
+            k = st["scale"]
+            r.scale = (k, k, k)
+            r.keyframe_insert("scale", frame=f)
         r.hide_render = not st.get("vis", True)
         r.keyframe_insert("hide_render", frame=f)
         for part, e in st["joints"].items():
@@ -590,11 +808,19 @@ def _apply_frame(scn, *_):
                 root.scale = (rad, rad, 1.0)
         if name in BUGS:
             _bug_update(name, st, vis, t_now)
+        if name in WRAPS:
+            _wrap_update(name, st, vis)
+        if name in SPRINKLES:
+            _sprinkle_update(name, st, vis)
+        if name in FLAMES:
+            _flame_update(name, dict(st, flame=0.0) if name in data.get("_noflame", ()) else st, vis, t_now)
         if name in BELLY:
             g = st.get("girth", 0.0)
             BELLY[name].hide_render = (not vis) or g < 0.03
             BELLY[name].scale = (1.0 + 0.22 * g, 1.0 + 1.25 * g, 0.92 - 0.05 * g)   # x wide, y = belly out
         fn = st.get("face")
+        if str(data["actors"].get(name, "")).startswith("shadow_"):    # living shadows keep their own glowing smile
+            fn = None
         if name in face_nodes:
             node, orig = face_nodes[name]
             node.image = (face_image(fn) if fn else None) or orig   # None = the avatar's own face

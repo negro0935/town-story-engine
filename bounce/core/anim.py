@@ -342,15 +342,38 @@ class Actor:
             y += dx * math.sin(yw) + dy * math.cos(yw)
         z = p["root.z"]
         g = max(0.0, min(1.0, p["root.ground"]))
+        sc = self.scale_at(t)
         if g > 0:
-            z = z - g * lowest_point(eul)
-        return dict(loc=(x, y, z), yaw=math.radians(p["root.yaw"]), eul=eul, pose=p)
+            z = z - g * sc * lowest_point(eul)
+        return dict(loc=(x, y, z), yaw=math.radians(p["root.yaw"]), eul=eul, pose=p, scale=sc)
+
+    def scale_at(self, t):
+        """Whole-body size (1 = normal) from self.scale_keys [(t, size, dur)] (plan_story shrink/grow)."""
+        keys = getattr(self, "scale_keys", None)
+        if not keys:
+            return 1.0
+        g = 1.0
+        for (t0, val, dur) in sorted(keys, key=lambda k_: k_[0]):   # by time only: same-time keys keep their order
+            if t >= t0 + dur:
+                g = val
+            elif t > t0:
+                u = (t - t0) / dur
+                u = u * u * (3 - 2 * u)
+                g = g + (val - g) * u
+                break
+            else:
+                break
+        return g
 
     def bounds(self, t, hair=0.6):
         """World-space box of the posed body at t: dict(min=(x,y,z), max=(x,y,z), head=(x,y,z) head centre,
         top=z of the head top incl. a hair/hat allowance). For camera framing of sitting/lying/jumping bodies."""
         w = self.world(t)
         pts, head = body_points(w["eul"])
+        k = w.get("scale", 1.0)
+        if k != 1.0:
+            pts = [(px * k, py * k, pz * k) for px, py, pz in pts]
+            head = tuple(v * k for v in head)
         yw = w["yaw"]
         c, s_ = math.cos(yw), math.sin(yw)
         lx, ly, lz = w["loc"]
@@ -359,7 +382,7 @@ class Actor:
         hw = (lx + hx * c - hy * s_, ly + hx * s_ + hy * c, lz + hz)
         mn = tuple(min(q[i] for q in wp) for i in range(3))
         mx = tuple(max(q[i] for q in wp) for i in range(3))
-        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + 0.6 + hair))
+        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + (0.6 + hair) * k))
 
     def event(self, t, name, **data):
         """Record a key moment of a move (e.g. "land", "impact", "contact", "sit", "stop") so cameras and
@@ -602,6 +625,7 @@ class Scene:
         self.duration = duration
         self.set = set_name
         self.look = None     # optional look preset override for the renderer ("day" | "night" | "interior")
+        self.flames = None   # head flames (flame video): default size for everyone (None = no flames)
         self.actors = []
         self.cam = Camera()
         self.cuts = []       # (t, Camera) camera switches: from t on use that camera
@@ -654,6 +678,8 @@ class Scene:
                     loc=(x, y, z), yaw=w["yaw"],
                     joints={k: [round(x, 5) for x in v] for k, v in eul.items()},
                     face=a.face_at(t), vis=a.visible_at(t))
+                if getattr(a, "scale_keys", None):                    # whole-body size (plan_story shrink)
+                    fr["actors"][a.name]["scale"] = round(w.get("scale", 1.0), 4)
                 if getattr(a, "girth_keys", None):                    # belly size 0..1 (plan_story sink/girth)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.girth_keys):
@@ -676,9 +702,53 @@ class Scene:
                         else:
                             break
                     fr["actors"][a.name]["bug"] = round(g, 4)
+                if getattr(a, "sprinkle_keys", None):                 # sprinkles 0..1 (plan_story sprinkle)
+                    g = getattr(a, "sprinkle_start", 0.0)
+                    for (t0, val, dur) in sorted(a.sprinkle_keys):
+                        if t >= t0 + dur:
+                            g = val
+                        elif t > t0:
+                            g = g + (val - g) * (t - t0) / dur
+                            break
+                        else:
+                            break
+                    fr["actors"][a.name]["sprinkle"] = round(g, 4)
+                if getattr(a, "wrap_keys", None):                     # wrapping paper 0..1 (plan_story wrap)
+                    g = getattr(a, "wrap_start", 0.0)                 # (frames before t 0 keep the start value)
+                    for (t0, val, dur) in sorted(a.wrap_keys):
+                        if t >= t0 + dur:
+                            g = val
+                        elif t > t0:
+                            g = g + (val - g) * (t - t0) / dur
+                            break
+                        else:
+                            break
+                    fr["actors"][a.name]["wrap"] = round(g, 4)
+                if getattr(a, "flame_keys", None):                    # head flame size (plan_story flame/flicker)
+                    g = 0.0
+                    for (t0, val, dur) in sorted(a.flame_keys, key=lambda k: k[0]):
+                        if t >= t0 + dur:
+                            g = val
+                        elif t > t0:
+                            u = (t - t0) / dur
+                            g = g + (val - g) * (1 - (1 - u) ** 2)
+                            break
+                        else:
+                            break
+                    fr["actors"][a.name]["flame"] = round(g, 4)
+                if getattr(a, "hat_keys", None):                      # 0 = hat off (hidden), 1 = on
+                    h = 1
+                    for (t0, val) in sorted(a.hat_keys):
+                        if t >= t0:
+                            h = val
+                    fr["actors"][a.name]["hat"] = h
             frames.append(fr)
         _hide_blocking_extras(self, frames)
         extra = {"look": self.look} if self.look else {}
+        if self.flames is not None:
+            extra["flames"] = self.flames
+        if getattr(self, "no_holes", False):
+            extra["no_holes"] = True
         return dict(name=self.name, fps=fps, set=self.set, frames=frames, **extra, joint_order=JOINT_ORDER,
                     actors={a.name: a.avatar for a in self.actors},
                     captions=self.captions, effects=self.effects, props=self.props, events=self.events(),

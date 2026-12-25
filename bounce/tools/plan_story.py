@@ -21,6 +21,7 @@ plan.json
      "life": [4, 2],            extras: walkers, idle groups (default from the set; [0, 0] = nobody)
      "bus": "w2",               a school bus passes behind (school_front)
      "sfx": [["sparkle", "w5", 0.5]],
+     "fx": [["sparkle", "w5", [0, 0, 1], 5]],                                  visible sparkles at a spot
      "look": "hall_night"}      optional look override
   ]
 }
@@ -383,6 +384,41 @@ def bug_to(a, t, stage, dur=0.6):
     a.bug_keys.append((t, max(0.0, min(3.0, stage)), dur))
 
 
+def wrap_to(a, t, v, dur=0.8):
+    """Wrapping paper (presents video): 0 none .. 0.35 the left arm .. 0.6 both arms .. 1 arms, body and legs."""
+    if not hasattr(a, "wrap_keys"):
+        a.wrap_keys = [(0.0, getattr(a, "wrap_start", 0.0), 0.0)]
+    a.wrap_keys.append((t, max(0.0, min(1.0, v)), dur))
+
+
+def sprinkle_to(a, t, v, dur=0.8):
+    """Sprinkles (Santa video): 0 none .. 1 covered head to toe in rainbow sprinkles, climbing from the feet."""
+    if not hasattr(a, "sprinkle_keys"):
+        a.sprinkle_keys = [(0.0, getattr(a, "sprinkle_start", 0.0), 0.0)]
+    a.sprinkle_keys.append((t, max(0.0, min(1.0, v)), dur))
+
+
+def flame_to(a, t, v, dur=0.4):
+    """Head flame size (flame video): 0 out, ~0.15 a spark, 0.5 low, 1 normal, 1.6 bright, 10+ higher than a house."""
+    if not hasattr(a, "flame_keys"):
+        a.flame_keys = [(0.0, getattr(a, "flame_start", FLAME_DEFAULT[0]), 0.0)]
+    a.flame_keys.append((t, max(0.0, float(v)), dur))
+
+
+def flame_at(a, t):
+    keys = getattr(a, "flame_keys", None)
+    if not keys:
+        return getattr(a, "flame_start", FLAME_DEFAULT[0])
+    g = keys[0][1]
+    for (t0, val, dur) in sorted(keys, key=lambda k: k[0]):
+        if t0 + dur <= t:
+            g = val
+    return g
+
+
+FLAME_DEFAULT = [1.0]
+
+
 def _fly_layer(a):
     """Additive root.z layer from a.fly_keys [(t, height, dur)]: eased take-off/landing, a buzz bob in the air."""
     if getattr(a, "_fly_on", False):
@@ -474,18 +510,67 @@ def build_beat(plan, i):
         if name in actors:
             actors[name].bug_start = float(st)
             bug_to(actors[name], 0.0, float(st), 0.0)
+    for name, st in (b.get("sprinkles") or {}).items():  # "sprinkles": {"andy": 1} = starts the beat covered
+        if name in actors:
+            actors[name].sprinkle_start = float(st)
+            sprinkle_to(actors[name], 0.0, float(st), 0.0)
+    for name, st in (b.get("wraps") or {}).items():     # "wraps": {"andy": 0.6} = starts the beat that wrapped
+        if name in actors:
+            actors[name].wrap_start = float(st)
+            wrap_to(actors[name], 0.0, float(st), 0.0)
+    if plan.p.get("holes") is False:                   # plan "holes": false = no floor pits under dips/bows
+        S.no_holes = True
+    if plan.p.get("flames") is not None:                # plan "flames": 1.0 = everyone has a head flame this size
+        S.flames = float(b.get("flames_all", plan.p["flames"]))
+        FLAME_DEFAULT[0] = S.flames
+    for name, v in (b.get("flames") or {}).items():     # "flames": {"grandma": 0.3} = starts the beat at that size
+        if name in actors:
+            actors[name].flame_start = float(v)
+            flame_to(actors[name], 0.0, float(v), 0.0)
     for name, h in (b.get("flying") or {}).items():     # "flying": {"fogg": 5} = starts the beat in the air
         if name in actors:
             actors[name].fly_start = float(h)
             fly_to(actors[name], 0.0, float(h), 0.0)
+    for name, z in (b.get("lift") or {}).items():      # "lift": {"milo": 3.05} = stands on something that high
+        if name in actors:
+            actors[name].layer(lambda actor, t, z=float(z): {"root.z": z})
+    for name, k in (b.get("scale") or {}).items():      # "scale": {"andy": 0.35} = starts the beat that size
+        if name in actors:
+            actors[name].scale_keys = [(0.0, float(k), 0.0)]
     at = lambda v: _at(b, v, T0)  # noqa: E731
     dur = S.duration
     busy, falls, walkers, reactions = set(), [], [], []
+    for sn in ([b["snow"]] if isinstance(b.get("snow"), dict) else b.get("snow") or []):
+        # "snow": {"pos": [x, y], "area": 10, "n": 120, "from": "w3" (default: already falling), "fall": 2.5,
+        #          "size": 0.18, "land": [x, y, z] (the first flake lands exactly there, e.g. on a flame)}
+        fall = sn.get("fall", 2.5)
+        t_ = at(sn["from"]) if "from" in sn else -fall
+        kw = {}
+        if "land" in sn:
+            kw = dict(land_z=sn["land"][2])
+        px, py = (sn["land"][:2] if "land" in sn else sn.get("pos", [0, 0]))
+        S.effect(t_, "snow", pos=(px, py, 0.0), area=sn.get("area", 10.0), n=sn.get("n", 120),
+                 dur=max(0.5, dur - t_ - fall + 0.5) if "from" not in sn else sn.get("dur", dur), fall=fall,
+                 size=sn.get("size", 0.18), height=sn.get("height", 12.0),
+                 until=(t_ + fall + 0.35) if "land" in sn else dur + 1.0, **kw)
     for d in b.get("do", []):
         verb = d["do"]
         t = at(d.get("at", 0.0))
         if verb == "sfx":
             S.effect(t, "sfx", name=d["name"], gain=d.get("gain", 0.8), dur=d.get("dur"))
+            continue
+        if verb == "rain":                           # things pour from the sky: {"item": candy|broccoli, "n", "area",
+            if "pos" in d:                           #  "dur", "fall", "size", "height"} over "who" or "pos": [x, y]
+                cx, cy = d["pos"][0], d["pos"][1]
+            else:
+                ra = actors[d["who"]]
+                cx, cy = ra.value("root.x", t), ra.value("root.y", t)
+            fall, rdur = d.get("fall", 0.75), d.get("dur", 1.5)
+            S.effect(t, "rain", pos=(cx, cy, 0.0), item=d.get("item", "candy"), n=d.get("n", 30),
+                     area=d.get("area", 4.0), dur=rdur, fall=fall, size=d.get("size", 1.0),
+                     height=d.get("height", 14.0), until=dur + 0.5)
+            for j in range(max(2, int(rdur / 0.25))):  # a patter of landings
+                S.effect(t + fall + j * 0.25, "sfx", name="hit_soft_light" if j % 2 else "ui_drop", gain=0.35)
             continue
         a = actors[d["who"]]
         busy.add(d["who"])
@@ -542,6 +627,8 @@ def build_beat(plan, i):
             A.look(a, t, turn=d.get("turn", 0.0), nod=d.get("nod", 0.0))
         elif verb == "nod":
             A.nod(a, t)
+        elif verb == "lean":                         # tips sideways/forward and stays: {"roll": deg, "pitch": deg, "dur"}
+            a.move(t, d.get("dur", 0.4), {"torso.roll": d.get("roll", 0.0), "torso.pitch": d.get("pitch", 0.0)}, ease="smooth")
         elif verb == "shock":
             A.shock(a, t)
             reactions.append((t, a))
@@ -622,7 +709,7 @@ def build_beat(plan, i):
             if on == "floor":
                 st_ = dict(h=0.0)
             else:
-                st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
+                st_ = propinfo.seat(b.get("set", "baseplate"), on, list(S.props) + list(b.get("props", [])))
             st_["box"] = False
             done = SI.sit(a, t, seat=st_, scene=S, face=d.get("face"))
             if on.startswith("swing"):
@@ -670,6 +757,10 @@ def build_beat(plan, i):
         elif verb == "ride":                         # {"to": [x, y], "until": "w9"}: pedal a bike there
             U.ride(S, a, t, at(d["until"]) if "until" in d else dur, d["to"][0], d["to"][1])
             walkers.append((t, a))
+        elif verb == "skate":                        # {"to": [x, y], "until": "w9"}: skateboard there
+            U.skate(S, a, t, at(d["until"]) if "until" in d else dur, d["to"][0], d["to"][1])
+            S.effect(t, "sfx", name="whoosh", gain=0.4)
+            walkers.append((t, a))
         elif verb == "give":                         # {"to": "mia", "item": "cookie"}
             U.give(a, actors[d["to"]], t, d.get("item", "cookie"),
                    hold_to=at(d["until"]) if "until" in d else dur)
@@ -684,6 +775,45 @@ def build_beat(plan, i):
             else:
                 S.effect(t, "sfx", name="boing" if st_ < 3 else "whoosh", gain=0.6)
                 S.effect(t, "sparkle", pos=(px, py, 5.2 if st_ < 3 else 3.5), n=2, area=0.8)
+            reactions.append((t, a))
+        elif verb == "wrap":                         # {"to": 0.35 left arm | 0.6 arms | 1 all, "dur"}: shiny paper stripes
+            v = float(d.get("to", 0.35))
+            wrap_to(a, t, v, d.get("dur", 0.8))
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            S.effect(t, "sfx", name=d.get("sfx", "sparkle"), gain=0.6)
+            S.effect(t, "sparkle", pos=(px, py, 3.5), n=4, area=1.4)
+            reactions.append((t, a))
+        elif verb == "sprinkle":                     # {"to": 0..1, "dur"}: rainbow sprinkles climb the body
+            v = float(d.get("to", 1.0))
+            sprinkle_to(a, t, v, d.get("dur", 0.8))
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            S.effect(t, "sfx", name=d.get("sfx", "sparkle"), gain=0.6)
+            S.effect(t, "sparkle", pos=(px, py, 3.5), n=4, area=1.4)
+            reactions.append((t, a))
+        elif verb == "flame":                        # {"to": size, "dur"}: the head flame grows / shrinks
+            v = float(d.get("to", 1.0))
+            before = flame_at(a, t)
+            flame_to(a, t, v, d.get("dur", 0.25 if v > before * 2 + 1 else 0.6))
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            if v <= 0.01:                            # out: a puff of smoke where it was
+                S.effect(t + d.get("dur", 0.6), "dust", pos=(px, py, 5.6), n=5, size=0.4, spread=0.6, dur=0.9)
+                S.effect(t, "sfx", name=d.get("sfx", "hit_soft_light"), gain=0.5)
+            elif v > before * 2 + 1:
+                S.effect(t, "sfx", name=d.get("sfx", "whoosh"), gain=0.8)
+                S.effect(t, "sparkle", pos=(px, py, 6.5), n=4, area=1.5)
+            reactions.append((t, a))
+        elif verb == "flicker":                      # {"low": 0.25, "dur": 0.6}: dips and comes back
+            base = flame_at(a, t)
+            dur_ = d.get("dur", 0.6)
+            low = base * d.get("low", 0.25)
+            flame_to(a, t, low, dur_ * 0.3)
+            flame_to(a, t + dur_ * 0.45, base * 0.7, dur_ * 0.15)
+            flame_to(a, t + dur_ * 0.6, low * 1.2, dur_ * 0.15)
+            flame_to(a, t + dur_ * 0.75, base, dur_ * 0.25)
+        elif verb in ("hat_off", "hat_on"):          # hides / shows hats and caps (the flame sits on the hair)
+            if not hasattr(a, "hat_keys"):
+                a.hat_keys = [(0.0, 1)]
+            a.hat_keys.append((t, 0 if verb == "hat_off" else 1))
             reactions.append((t, a))
         elif verb == "cure":                         # drawn cootie shot: spots/antennae/wings gone, lands
             bug_to(a, t, 0.0, 0.15)
@@ -747,6 +877,40 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="whoosh", gain=0.5)
         elif verb == "land":
             fly_to(a, t, 0.0, d.get("dur", 0.45))
+        elif verb in ("shrink", "grow"):             # {"to": 0.35 (size, 1 = normal), "dur"}: whole body
+            if not getattr(a, "scale_keys", None):
+                a.scale_keys = [(0.0, 1.0, 0.0)]
+            a.scale_keys.append((t, float(d.get("to", 0.35 if verb == "shrink" else 1.0)), d.get("dur", 0.6)))
+            S.effect(t, "sfx", name="sparkle" if verb == "grow" else "whoosh", gain=0.5)
+        elif verb == "burp":                         # {"size": "small" | "normal" | "big"}: chest out, head back, BURP
+            size = d.get("size", "normal")
+            big = size == "big"
+            A.pose(a, t - 0.15, {"head.nod": -22 if big else -14, "rarm.swing": -18, "larm.swing": -18,
+                                 "rarm.raise": 22 if big else 12, "larm.raise": 22 if big else 12},
+                   face=d.get("face", "shock" if big else "talk"))
+            hx, hy = a.value("root.x", t), a.value("root.y", t)
+            S.effect(t, "sfx", name={"small": "burp_small", "big": "burp_big"}.get(size, "burp"),
+                     gain=1.0 if big else 0.8)
+            if size != "small":
+                yw = math.radians(a.value("root.yaw", t))
+                S.effect(t + 0.05, "dust", pos=(hx - math.sin(yw) * 0.9, hy + math.cos(yw) * 0.9, 3.9),
+                         n=9 if big else 5, spread=3.2 if big else 1.6, size=0.7 if big else 0.45)
+            if big:
+                S.effect(t + 0.05, "impact", pos=(hx, hy, 4.2), radius=2.6, n=10, frames=4)
+            reactions.append((t, a))
+        elif verb == "swap":                         # {"with": "teacher", "dur"}: souls trade bodies in a flash
+            b2 = actors[d["with"]]
+            pa = (a.value("root.x", t), a.value("root.y", t), d.get("ha", 4.4))
+            pb = (b2.value("root.x", t), b2.value("root.y", t), d.get("hb", 5.0))
+            S.effect(t, "flash", color="#fff7d6", half=2.0, peak=0.7, frames=6)
+            S.effect(t, "orbs", a=pa, b=pb, dur=d.get("dur", 0.6), cols=d.get("cols", ["#38bdf8", "#f472b6"]))
+            S.effect(t, "sfx", name="whoosh", gain=0.7)
+            S.effect(t + 0.1, "sfx", name="sparkle", gain=0.6)
+            for (p_, who) in ((pa, a), (pb, b2)):
+                S.effect(t + 0.65, "sparkle", pos=p_, n=4, area=1.0)
+                A.pose(who, t + 0.7, {"rarm.swing": 160, "larm.swing": 160, "rarm.raise": 25, "larm.raise": 25},
+                       face="shock")
+                reactions.append((t + 0.7, who))
         elif verb == "hide":
             a.show(t, False)
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears
@@ -774,15 +938,16 @@ def build_beat(plan, i):
             U.alive_layer(a, 0.0, dur)               # busy characters never freeze between actions
     # held reaction poses relax back to rest after ~1.6 s unless something else moves the arms first
     UPPER = ("pose", "point", "wave", "shock", "selfie", "photo", "hold", "eat", "give", "sit", "lie", "sleep",
-             "ride", "loop", "fall", "drop", "fall_back")
+             "ride", "loop", "fall", "drop", "fall_back", "burp", "swap", "skate")
     evs = [(at(d.get("at", 0.0)), d) for d in b.get("do", []) if d.get("do") in UPPER and "who" in d]
     for t_, d in evs:
-        if d["do"] != "pose" or d.get("keep"):
+        if d["do"] not in ("pose", "burp", "swap") or d.get("keep"):
             continue
-        nxt = min([u for u, e in evs if e["who"] == d["who"] and u > t_ + 0.01] + [dur])
-        tr = t_ + d.get("hold", 1.6)
-        if tr < nxt - 0.3 and tr < dur - 0.4:
-            A.pose(actors[d["who"]], tr, "neutral")
+        for who in [d["who"]] + ([d["with"]] if d["do"] == "swap" else []):
+            nxt = min([u for u, e in evs if who in (e["who"], e.get("with")) and u > t_ + 0.01] + [dur])
+            tr = t_ + d.get("hold", {"burp": 0.9, "swap": 2.2}.get(d["do"], 1.6))
+            if tr < nxt - 0.3 and tr < dur - 0.4:
+                A.pose(actors[who], tr, "neutral")
     add_turkeys(S, b, at, actors)
     add_followers(S, b, at, actors, cast, i)
     for (na, nb, c0, c1) in b.get("contacts", []):  # intended touching: [["kai", "red", "w8", "w12"]] (holding hands)
@@ -847,6 +1012,8 @@ def build_beat(plan, i):
         bus_pass(S, at(b["bus"]), direction=b.get("bus_dir", 1))
     for name, tt, g in b.get("sfx", []):
         S.effect(at(tt), "sfx", name=name, gain=g)
+    for fx in b.get("fx", []):                     # "fx": [["sparkle", "w3", [x, y, z], n]] visible sparkles on a spot
+        S.effect(at(fx[1]), fx[0], pos=tuple(fx[2]), n=(fx[3] if len(fx) > 3 else 5), area=1.2)
     # shots
     group = list(actors.values())
     if b.get("shots"):
@@ -869,6 +1036,9 @@ def build_beat(plan, i):
                             if pn in ((pr.get("name") or "").lower(), (pr.get("prop") or "").lower()):
                                 return dict(pos=pr["pos"], size=pr["size"], yaw=pr.get("yaw", 0))
                         raise ValueError("beat %d: shot on unknown prop %r" % (i, n))
+                    if isinstance(n, dict):               # a spot in a group shot (a flying creature): frame it as a box
+                        return dict(pos=(n["x"], n["y"], n.get("z", 0.0)), size=n.get("size", (2.0, 2.0, 3.5)),
+                                    yaw=n.get("yaw", 0))
                     return actors[n]
                 subj = [_res(n) for n in on] if isinstance(on, list) else (_res(on) if on else group)
             t = at(sh.get("at", 0.0))

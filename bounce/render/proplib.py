@@ -606,12 +606,749 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+
+def cake(k):
+    """Birthday cake on a plate, held flat like a tray (2026-12-05)."""
+    k.cyl(0.95, 0.08, (0, 0, 0.04), "#f8fafc", sides=28, bevel=0.02)                 # plate
+    k.cyl(0.75, 0.55, (0, 0, 0.36), "#f9a8d4", sides=28, bevel=0.06)                 # pink layer
+    k.cyl(0.78, 0.1, (0, 0, 0.66), "#fdf2f8", sides=28, bevel=0.04)                  # icing
+    for i, c in enumerate(("#ef4444", "#facc15", "#22c55e", "#3b82f6", "#a855f7")):
+        a = 2 * math.pi * i / 5
+        k.cyl(0.05, 0.4, (0.4 * math.cos(a), 0.4 * math.sin(a), 0.9), c, sides=8, bevel=0.0)       # candles
+        k.sphere(0.07, (0.4 * math.cos(a), 0.4 * math.sin(a), 1.16), "#fbbf24", scale=(1, 1, 1.6), emit=3.0)
+    for i in range(10):                                                                # sprinkles
+        a = 2 * math.pi * i / 10 + 0.3
+        k.box((0.1, 0.04, 0.04), (0.62 * math.cos(a), 0.62 * math.sin(a), 0.72),
+              ("#ef4444", "#22c55e", "#3b82f6")[i % 3], rot=(0, 0, i * 37), bevel=0.0)
+
+
+def balloons(k):
+    """A bunch of party balloons on strings, tied to a small weight (placed; 2026-12-05)."""
+    k.box((0.5, 0.5, 0.35), (0, 0, 0.18), "#6b7280", bevel=0.06)
+    cols = ("#ef4444", "#3b82f6", "#facc15", "#22c55e", "#a855f7", "#f472b6")
+    tops = ((-0.9, 0.1, 6.0), (0.0, -0.2, 6.6), (0.9, 0.2, 6.1), (-0.45, 0.4, 5.2), (0.5, -0.4, 5.3), (0.05, 0.5, 7.2))
+    for (x, y, z), c in zip(tops, cols):
+        L = math.sqrt(x * x + y * y + (z - 0.4) ** 2)
+        tilt = math.degrees(math.atan2(math.hypot(x, y), z - 0.4))
+        yaw = math.degrees(math.atan2(y, x))
+        k.cyl(0.025, L, (x / 2, y / 2, 0.4 + (z - 0.4) / 2), "#e5e7eb", rot=(0, tilt, yaw), sides=6, bevel=0.0)
+        k.sphere(0.55, (x, y, z + 0.55), c, scale=(1, 1, 1.2), rough=0.25)
+
+
+# ------------------------------------------------------------------ candy rain (2026-12-08)
+_CANDY = ("#ef4444", "#f472b6", "#facc15", "#22c55e", "#3b82f6", "#a855f7", "#fb923c")
+
+
+def _candy_bits(k, rng, n, place):
+    """n small sweets at the points place(i) -> (x, y, z): wrapped candies, gumdrops and lollipop discs."""
+    for i in range(n):
+        x, y, z = place(i)
+        c = _CANDY[rng.randrange(len(_CANDY))]
+        kind = i % 3
+        if kind == 0:
+            k.sphere(0.3, (x, y, z), c, scale=(1.3, 0.85, 0.8), rough=0.2, emit=0.15)
+            for sx in (-1, 1):
+                k.cyl(0.2, 0.28, (x + sx * 0.48, y, z), c, rot=(0, sx * 90, 0), r2=0.04, sides=8, rough=0.2, emit=0.15)
+        elif kind == 1:
+            k.cyl(0.3, 0.36, (x, y, z), c, r2=0.15, sides=12, rough=0.15, emit=0.2)
+        else:
+            k.cyl(0.38, 0.14, (x, y, z + 0.05), c, rot=(rng.uniform(-40, 40), rng.uniform(-40, 40), 0), sides=16,
+                  rough=0.2, emit=0.15)
+            k.cyl(0.2, 0.16, (x, y, z + 0.05), "#ffffff", rot=(0, 0, 0), sides=12, rough=0.2, emit=0.2)
+
+
+def candy_pile(k):
+    """A dome of candy (base radius 2.4, 1.5 tall). Stand someone in the middle and it buries them to the knees;
+    "scale": 2.6 reaches a kid's chin."""
+    rng = random.Random(7)
+    k.sphere(2.4, (0, 0, 0), "#f9a8d4", scale=(1, 1, 0.6), rough=0.4)
+    def on_dome(i):
+        a = i * 2.39996
+        rr = 2.3 * math.sqrt((i + 0.5) / 70.0)
+        z = 1.44 * math.sqrt(max(0.0, 1 - (rr / 2.4) ** 2))
+        return rr * math.cos(a), rr * math.sin(a), z
+    _candy_bits(k, rng, 70, on_dome)
+
+
+def candy_mound(k):
+    """A steep candy mountain (radius 2.6, 3.1 tall): a kid standing in the middle shows only the head."""
+    rng = random.Random(8)
+    k.sphere(2.6, (0, 0, 0), "#f9a8d4", scale=(1, 1, 1.1), rough=0.4)
+    def on_dome(i):
+        a = i * 2.39996
+        rr = 2.45 * math.sqrt((i + 0.5) / 90.0)
+        z = 2.86 * math.sqrt(max(0.0, 1 - (rr / 2.6) ** 2))
+        return rr * math.cos(a), rr * math.sin(a), z
+    _candy_bits(k, rng, 90, on_dome)
+
+
+def candy_scatter(k):
+    """Candy spread on the floor around the stage (8 x 6 studs)."""
+    rng = random.Random(11)
+    _candy_bits(k, rng, 45, lambda i: (rng.uniform(-4, 4), rng.uniform(-3, 3), 0.22))
+
+
+def candy_bag(k):
+    """A big white sack stuffed with candy (placed, 2.8 tall)."""
+    rng = random.Random(5)
+    k.sphere(1.3, (0, 0, 1.2), "#f5f0e6", scale=(1, 0.9, 0.95), rough=0.9)
+    k.cyl(1.05, 0.5, (0, 0, 2.2), "#ece5d6", r2=1.2, sides=20, rough=0.9)
+    _candy_bits(k, rng, 16, lambda i: (rng.uniform(-0.8, 0.8), rng.uniform(-0.7, 0.7), 2.5 + rng.uniform(0, 0.25)))
+    k.box((1.0, 0.05, 0.55), (0, -1.15, 1.25), "#facc15", rough=0.5, bevel=0.0)       # yellow label
+    k.box((0.55, 0.06, 0.12), (0, -1.18, 1.25), "#b45309", rough=0.5, bevel=0.0)
+
+
+def broccoli_pile(k):
+    """A heap of broccoli (radius 2.2, about 1.8 tall)."""
+    rng = random.Random(9)
+    k.sphere(2.1, (0, 0, 0), "#3f8f3a", scale=(1, 1, 0.55), rough=0.9)
+    for i in range(34):
+        a = i * 2.39996
+        rr = 2.0 * math.sqrt((i + 0.5) / 34.0)
+        z = 1.15 * math.sqrt(max(0.0, 1 - (rr / 2.1) ** 2))
+        x, y = rr * math.cos(a), rr * math.sin(a)
+        k.cyl(0.14, 0.5, (x, y, z), "#86c06c", rot=(rng.uniform(-50, 50), rng.uniform(-50, 50), 0), sides=8, bevel=0.0)
+        for (dx, dy, dz, r) in ((0, 0, 0.35, 0.3), (0.22, 0.05, 0.25, 0.22), (-0.2, -0.05, 0.25, 0.22)):
+            k.sphere(r, (x + dx, y + dy, z + dz), "#2f7a2b", rough=0.9)
+
+
+def lollipop(k):
+    """A big swirl lollipop, held up by its stick."""
+    k.cyl(0.06, 1.0, (0, 0, 0.5), "#f8fafc", sides=8, bevel=0.0)
+    k.cyl(0.55, 0.18, (0, 0, 1.45), "#ef4444", rot=(90, 0, 0), sides=24, rough=0.2, emit=0.2)
+    k.torus(0.32, 0.07, (0, -0.1, 1.45), "#ffffff", rot=(90, 0, 0), seg=20, ring=8, rough=0.2)
+    k.cyl(0.12, 0.2, (0, 0, 1.45), "#f472b6", rot=(90, 0, 0), sides=12, rough=0.2, emit=0.2)
+
+
+def crayon_broken(k):
+    """A fat blue crayon snapped in two (held)."""
+    for sx, tip in ((-1, False), (1, True)):
+        k.cyl(0.16, 0.7, (sx * 0.42, 0, 0.2), "#2563eb", rot=(0, 90, sx * 12), sides=10, rough=0.5)
+        k.cyl(0.17, 0.3, (sx * 0.42, 0, 0.2), "#f8fafc", rot=(0, 90, sx * 12), sides=10, rough=0.6)
+        if tip:
+            k.cyl(0.16, 0.25, (0.88, 0.1, 0.2), "#2563eb", rot=(0, 90, 12), r2=0.03, sides=10, rough=0.5)
+
+# ------------------------------------------------------------------ burp swap (2026-12-09)
+
+def pudding(k):
+    """A pudding cup with a spoon (held)."""
+    k.cyl(0.34, 0.6, (0, 0, 0.3), "#f8fafc", r2=0.4, sides=20)
+    k.cyl(0.36, 0.08, (0, 0, 0.58), "#7c4a24", bevel=0.0)                        # chocolate
+    k.box((0.07, 0.07, 0.8), (0.12, 0.05, 0.75), "#d1d5db", rot=(0, 18, 0), bevel=0.02)
+
+
+def pudding_cups(k):
+    """Six empty pudding cups, scraped clean, tipped over in a heap (on a table)."""
+    rng = random.Random(6)
+    for i in range(6):
+        a = i * 1.05
+        x, y = math.cos(a) * 0.75 * (i % 3 + 1) / 2, math.sin(a) * 0.6 * (i % 3 + 1) / 2
+        tip = 90 if i % 2 else 0
+        z = 0.34 if not tip else 0.36
+        k.cyl(0.34, 0.6, (x, y, z), "#f8fafc", r2=0.4, sides=18, rot=(tip, 0, rng.uniform(0, 360)))
+        k.cyl(0.3, 0.05, (x, y, 0.66 if not tip else 0.36), "#7c4a24", rot=(tip, 0, 0), bevel=0.0)
+    k.box((0.07, 0.9, 0.07), (0.4, -0.5, 0.06), "#d1d5db", rot=(0, 0, 35), bevel=0.02)
+
+
+def school_desk(k):
+    """A student desk (top 2.5 studs high) with papers and a pencil on it."""
+    k.box((2.6, 1.9, 0.22), (0, 0, 2.5), "#d6a76a", bevel=0.05)
+    for dx in (-1.1, 1.1):
+        for dy in (-0.75, 0.75):
+            k.box((0.16, 0.16, 2.4), (dx, dy, 1.2), "#64748b", bevel=0.02)
+    for i, (dx, dy, r) in enumerate(((-0.3, 0.05, 0), (-0.1, 0.1, 10), (0.4, -0.05, -8))):
+        k.box((1.1, 1.4, 0.03), (dx, dy, 2.63 + i * 0.03), "#f8fafc", rot=(0, 0, r), bevel=0.0)
+    k.box((0.08, 0.9, 0.08), (0.8, 0.3, 2.7), "#facc15", rot=(0, 0, 30), bevel=0.02)
+
+
+def homework_stack(k):
+    """A teetering tower of papers and notebooks, taller than a kid."""
+    rng = random.Random(4)
+    z = 0.0
+    cols = ("#f8fafc", "#f1f5f9", "#2563eb", "#f8fafc", "#ef4444", "#f8fafc", "#22c55e", "#facc15")
+    for i in range(22):
+        h = 0.26 if i % 3 else 0.2
+        c = cols[i % len(cols)]
+        k.box((1.5, 1.9, h), (rng.uniform(-.12, .12) + 0.04 * math.sin(i * 0.6), rng.uniform(-.1, .1), z + h / 2), c,
+              rot=(0, 0, rng.uniform(-10, 10)), bevel=0.02)
+        z += h
+
+
+def school_bell(k):
+    """A round red school bell on a wall bracket (place it high on a wall: pos z ~ 8)."""
+    k.box((1.0, 0.25, 1.0), (0, -0.12, 0), "#9ca3af", bevel=0.05)               # wall plate
+    k.cyl(0.85, 0.5, (0, 0.35, 0), "#dc2626", rot=(90, 0, 0), r2=0.7, sides=32, rough=0.25)
+    k.sphere(0.18, (0, 0.65, 0), "#e5e7eb")                                       # clapper
+    k.cyl(0.08, 0.3, (0, 0.6, -0.2), "#374151", rot=(90, 0, 0))
+
+
+def car_keys(k):
+    """Mom's car keys lying in the grass: a ring, two shiny keys and a red fob (scale 1 = big enough to read)."""
+    k.torus(0.32, 0.05, (0, 0, 0.06), "#d1d5db", rough=0.15)
+    k.box((0.16, 0.75, 0.05), (0.32, -0.55, 0.05), "#fbbf24", rot=(0, 0, 20), rough=0.15, emit=0.25, bevel=0.02)
+    k.box((0.28, 0.28, 0.06), (0.47, -0.05, 0.05), "#fbbf24", rough=0.15, emit=0.25, bevel=0.03)
+    k.box((0.16, 0.7, 0.05), (-0.35, -0.5, 0.05), "#e5e7eb", rot=(0, 0, -25), rough=0.15, emit=0.2, bevel=0.02)
+    k.box((0.45, 0.7, 0.2), (-0.05, 0.55, 0.1), "#dc2626", rough=0.3, bevel=0.08)
+    k.cyl(0.09, 0.04, (-0.05, 0.62, 0.21), "#f8fafc")
+
+
+def alarm_clock(k):
+    """A digital alarm clock (on a table or nightstand); the time goes on a sign above it."""
+    k.box((1.2, 0.55, 0.7), (0, 0, 0.35), "#1f2937", bevel=0.12)
+    k.box((0.95, 0.04, 0.42), (0, 0.28, 0.38), "#ef4444", emit=1.6, bevel=0.0)
+    k.box((0.2, 0.2, 0.08), (0, 0, 0.74), "#9ca3af", bevel=0.03)
+
+
+def umbrella(k):
+    """Open umbrella held up by its handle (flame video): long pole so the canopy clears a head flame."""
+    k.cyl(0.06, 5.2, (0, 0, 2.6), "#374151", sides=8, bevel=0.0)                      # pole
+    k.torus(0.18, 0.06, (0.18, 0, 0.0), "#7c2d12", rot=(90, 0, 0), seg=16, ring=6)     # J handle
+    cols = ("#dc2626", "#f8fafc")
+    for i in range(8):                                                                  # 8 striped panels
+        a = 2 * math.pi * i / 8
+        k.box((1.55, 0.06, 0.62), (1.05 * math.cos(a + 0.39), 1.05 * math.sin(a + 0.39), 4.95),
+              cols[i % 2], rot=(0, 18, math.degrees(a + 0.39)), bevel=0.0)
+    k.cyl(2.0, 0.9, (0, 0, 5.0), "#dc2626", r2=0.15, sides=16, bevel=0.0)               # canopy dome
+    k.sphere(0.12, (0, 0, 5.5), "#374151")
+
+
+def gingerbread(k):
+    """A burnt gingerbread man, held up (flame video)."""
+    burnt, icing = "#5a2e12", "#f8fafc"
+    k.cyl(0.32, 0.14, (0, 0, 1.0), burnt, rot=(90, 0, 0), sides=18)                    # head
+    k.box((0.6, 0.14, 0.62), (0, 0, 0.5), burnt, bevel=0.12)                           # body
+    for sx in (-1, 1):
+        k.box((0.4, 0.14, 0.2), (sx * 0.45, 0, 0.66), burnt, rot=(0, sx * -20, 0), bevel=0.08)   # arms
+        k.box((0.22, 0.14, 0.45), (sx * 0.17, 0, 0.12), burnt, rot=(0, sx * -12, 0), bevel=0.08)  # legs
+        k.sphere(0.05, (sx * 0.11, 0.08, 1.05), icing)                                  # eyes
+    k.box((0.3, 0.03, 0.05), (0, 0.08, 0.9), icing, bevel=0.0)                         # smile
+    for z in (0.65, 0.45):
+        k.sphere(0.05, (0, 0.08, z), "#ef4444")                                         # buttons
+    k.box((0.25, 0.16, 0.2), (0.22, 0.0, 1.12), "#1c0f08", bevel=0.05)                 # extra-burnt corner
+
+
+def tv_news(k):
+    """A TV on a stand showing the news: anchor desk + a snowflake + a red ticker (flame video)."""
+    k.box((3.4, 1.4, 1.2), (0, 0, 0.6), "#8b5a2b", rough=0.7)
+    k.box((3.4, 0.25, 2.1), (0, -0.2, 2.3), "#111318", rough=0.3, bevel=0.06)
+    k.box((3.1, 0.05, 1.8), (0, -0.06, 2.3), "#1e3a8a", emit=1.2, bevel=0.0)          # blue news screen
+    k.box((3.1, 0.06, 0.35), (0, -0.04, 1.55), "#dc2626", emit=1.6, bevel=0.0)        # red ticker
+    k.box((1.6, 0.07, 0.12), (-0.5, -0.03, 1.55), "#ffffff", emit=1.6, bevel=0.0)
+    k.box((1.3, 0.06, 0.35), (-0.6, -0.04, 1.95), "#e5e7eb", emit=1.0, bevel=0.0)     # anchor desk
+    k.sphere(0.22, (-0.6, -0.03, 2.45), "#f5c89a", scale=(1, 0.3, 1), emit=0.8)        # anchor head
+    for i in range(3):                                                                  # snowflake
+        k.box((0.9, 0.06, 0.08), (0.8, -0.03, 2.4), "#ffffff", rot=(0, i * 60, 0), emit=2.5, bevel=0.0)
+
+
+def xmas_lights(k):
+    """Two thousand Christmas lights on the driveway house (place at [0, -26, 0]): the garage gable edges, the eave,
+    the wing's front eave, glowing bulbs in four colours."""
+    cols = ("#ef4444", "#22c55e", "#facc15", "#3b82f6")
+    rise = 10.5 * math.tan(math.radians(32))
+    pts = []
+    for side in (-1, 1):                                                                # gable edges
+        n = 22
+        for i in range(n + 1):
+            u = i / n
+            pts.append((side * 10.7 * (1 - u), 0.5, 11.15 + rise * u))
+    for i in range(23):                                                                 # garage eave
+        pts.append((-10.6 + 21.2 * i / 22, 0.55, 10.9))
+    for i in range(30):                                                                 # wing eave
+        pts.append((10.8 + 29.5 * i / 29, -2.4, 9.9))
+    wire = "#14532d"
+    for j, (x, y, z) in enumerate(pts):
+        k.sphere(0.2, (x, y, z - 0.18), cols[j % 4], scale=(1, 1, 1.35), emit=6.0)
+        k.box((0.12, 0.12, 0.12), (x, y, z), wire, bevel=0.0)
+
+
+def _wrapped(k, w, d, h, paper, stripe, ribbon, z0=0.0, stripes=True, hole=False, tag=True):
+    """A wrapped present w x d x h (base at z0): striped paper, a ribbon cross, a bow on top, a gift tag."""
+    k.box((w, d, h), (0, 0, z0 + h / 2), paper, rough=0.35, bevel=0.04)
+    if stripes:                                                                      # diagonal-look stripes
+        n = max(3, int(w / 0.45))
+        for i in range(n):
+            x = -w / 2 + (i + 0.5) * w / n
+            if abs(x) < 0.18 * w:
+                continue
+            k.box((w / n * 0.35, d + 0.03, h + 0.02), (x, 0, z0 + h / 2), stripe, rough=0.3, bevel=0.0)
+    rw = max(0.12, 0.12 * w)
+    k.box((rw, d + 0.06, h + 0.06), (0, 0, z0 + h / 2), ribbon, rough=0.3, emit=0.15, bevel=0.0)
+    k.box((w + 0.06, rw, h + 0.06), (0, 0, z0 + h / 2), ribbon, rough=0.3, emit=0.15, bevel=0.0)
+    bs = 0.13 * min(w, d) + 0.04
+    for sx in (-1, 1):                                                               # bow loops
+        k.sphere(bs, (sx * bs * 1.1, 0, z0 + h + bs * 0.55), ribbon, scale=(1.3, 0.6, 0.8), rough=0.3, emit=0.15)
+    k.sphere(bs * 0.5, (0, 0, z0 + h + bs * 0.4), ribbon, rough=0.3, emit=0.15)
+    if tag:                                                                          # the gift tag (front)
+        k.box((0.42 * min(1.0, w / 1.2) + 0.1, 0.04, 0.3), (w * 0.28, d / 2 + 0.05, z0 + h * 0.72), "#fff8e1",
+              rot=(0, 12, 0), bevel=0.02)
+        k.box((0.06, 0.05, 0.06), (w * 0.2, d / 2 + 0.06, z0 + h * 0.8), ribbon, bevel=0.0)
+    if hole:                                                                         # a torn hole in the side (+x)
+        k.box((0.05, d * 0.42, h * 0.36), (w / 2 + 0.01, -d * 0.12, z0 + h * 0.45), "#111111", rough=0.9, bevel=0.0)
+        for j, (dy, dz) in enumerate(((-0.25, 0.22), (0.22, -0.2), (0.25, 0.18), (-0.2, -0.22))):
+            k.box((0.06, 0.25, 0.18), (w / 2 + 0.04, -d * 0.12 + dy * d * 0.8, z0 + h * 0.45 + dz * h * 0.8), paper,
+                  rot=(j * 35, 0, 0), bevel=0.0)
+
+
+def present(k):
+    """A wrapped Christmas present, held (in hand, ~1 stud) or placed under the tree."""
+    _wrapped(k, 1.1, 1.0, 0.95, "#dc2626", "#fef2f2", "#facc15")
+
+
+def present_green(k):
+    _wrapped(k, 1.3, 1.1, 0.8, "#16a34a", "#dcfce7", "#ef4444")
+
+
+def present_blue(k):
+    _wrapped(k, 0.9, 0.9, 1.2, "#2563eb", "#dbeafe", "#f8fafc")
+
+
+def present_big(k):
+    """Mom's huge present with Andy's name tag and a hole torn in its side (+x side). Held in front with both arms
+    ('hand'), or placed on the floor."""
+    _wrapped(k, 2.6, 2.2, 2.2, "#7c3aed", "#facc15", "#ef4444", hole=True)
+
+
+def present_pile(k):
+    """Presents piled under the tree (place at the tree's foot)."""
+    for (x, y, w, d, h, c, st, rb) in ((-1.6, 0.6, 1.2, 1.0, 0.9, "#dc2626", "#fef2f2", "#facc15"),
+                                       (0.0, 1.0, 1.5, 1.2, 1.1, "#2563eb", "#dbeafe", "#f8fafc"),
+                                       (1.6, 0.5, 1.0, 1.0, 0.8, "#16a34a", "#dcfce7", "#ef4444"),
+                                       (-0.6, -0.6, 1.0, 0.9, 0.7, "#f59e0b", "#fff7ed", "#7c3aed"),
+                                       (0.9, -0.5, 0.9, 0.8, 1.0, "#db2777", "#fce7f3", "#facc15")):
+        _wrapped_at(k, x, y, w, d, h, c, st, rb)
+
+
+def _wrapped_at(k, x, y, w, d, h, paper, stripe, ribbon):
+    k.box((w, d, h), (x, y, h / 2), paper, rough=0.35, bevel=0.04)
+    rw = 0.14
+    k.box((rw, d + 0.06, h + 0.06), (x, y, h / 2), ribbon, emit=0.15, bevel=0.0)
+    k.box((w + 0.06, rw, h + 0.06), (x, y, h / 2), ribbon, emit=0.15, bevel=0.0)
+    for i in (-1, 1):
+        k.box((w * 0.12, d + 0.03, h + 0.02), (x + i * w * 0.3, y, h / 2), stripe, bevel=0.0)
+    for sx in (-1, 1):
+        k.sphere(0.14, (x + sx * 0.16, y, h + 0.08), ribbon, scale=(1.25, 0.6, 0.8), emit=0.15)
+
+
+
+# ------------------------------------------------------------------ snow globes
+
+def _glass(alpha=0.14):
+    key = ("__glass", alpha)
+    if key not in _MATS:
+        m = S.mat("prop_globe_glass", "#e8f7ff", 0.03, 0.0, 0.9)
+        m.node_tree.nodes["Principled BSDF"].inputs["Alpha"].default_value = alpha
+        for attr, val in (("surface_render_method", "BLENDED"), ("blend_method", "BLEND")):
+            try:
+                setattr(m, attr, val)
+            except Exception:
+                pass
+        _MATS[key] = m
+    return _MATS[key]
+
+
+def _tiny_kid(k, x, y, z, h, shirt, hair, wave=True):
+    """A tiny blocky person (h = total height) standing at (x, y, z), facing +y, one arm waving."""
+    u = h / 5.0
+    k.box((1.6 * u, 0.8 * u, 2.0 * u), (x, y, z + 2.0 * u), "#1e3a8a", bevel=0.0)            # legs
+    k.box((2.0 * u, 1.0 * u, 2.0 * u), (x, y, z + 3.4 * u), shirt, bevel=0.0)                # torso
+    k.box((1.1 * u, 1.1 * u, 1.1 * u), (x, y, z + 4.5 * u), "#f5c89a", bevel=0.0)            # head
+    k.box((1.25 * u, 1.2 * u, 0.4 * u), (x, y - 0.05 * u, z + 5.1 * u), hair, bevel=0.0)      # hair
+    k.box((0.6 * u, 0.7 * u, 1.9 * u), (x - 1.3 * u, y, z + 3.3 * u), shirt, bevel=0.0)       # arm down
+    if wave:
+        k.box((0.6 * u, 0.7 * u, 1.9 * u), (x + 1.45 * u, y, z + 4.6 * u), shirt, rot=(0, -25, 0), bevel=0.0)
+    for ex in (-0.25, 0.25):                                                                  # eyes
+        k.box((0.16 * u, 0.05 * u, 0.22 * u), (x + ex * u, y + 0.56 * u, z + 4.6 * u), "#111111", bevel=0.0)
+
+
+def _globe(k, R, inside="tree", flakes=18, seed=5, base="#7c2d12", trim="#facc15"):
+    """Snow globe of glass radius R standing on its base (bottom at z 0)."""
+    r = random.Random(seed)
+    bh = 0.62 * R
+    k.cyl(0.92 * R, bh, (0, 0, bh / 2), base, r2=0.78 * R, rough=0.5, bevel=0.04 * R)
+    k.torus(0.86 * R, 0.07 * R, (0, 0, 0.22 * R), trim, rough=0.3)
+    cz = bh + 0.72 * R
+    k.cyl(0.74 * R, 0.08 * R, (0, 0, bh + 0.04 * R), "#ffffff", rough=0.9, bevel=0.0)       # snow floor
+    for _ in range(4):
+        k.sphere(0.22 * R, (r.uniform(-0.45, 0.45) * R, r.uniform(-0.45, 0.45) * R, bh + 0.08 * R), "#f8fafc",
+                 scale=(1, 1, 0.35), rough=0.9)
+    fz = bh + 0.08 * R
+    if inside in ("tree", "girl"):
+        tx = -0.32 * R if inside == "girl" else 0.0
+        k.cyl(0.07 * R, 0.25 * R, (tx, -0.15 * R, fz + 0.12 * R), "#78350f", sides=8)
+        for i, (rr, zz) in enumerate(((0.36, 0.38), (0.27, 0.66), (0.17, 0.9))):
+            k.cyl(rr * R, 0.4 * R, (tx, -0.15 * R, fz + zz * R), "#15803d", r2=0.02 * R, sides=12, bevel=0.0)
+        k.sphere(0.06 * R, (tx, -0.15 * R, fz + 1.12 * R), "#facc15", emit=1.5)
+    if inside == "tree":
+        k.sphere(0.2 * R, (0.42 * R, 0.2 * R, fz + 0.18 * R), "#ffffff", rough=0.9)          # tiny snowman
+        k.sphere(0.14 * R, (0.42 * R, 0.2 * R, fz + 0.48 * R), "#ffffff", rough=0.9)
+        k.box((0.04 * R, 0.12 * R, 0.04 * R), (0.42 * R, 0.33 * R, fz + 0.5 * R), "#f97316", bevel=0.0)
+    if inside == "girl":
+        _tiny_kid(k, 0.22 * R, 0.1 * R, fz, 1.05 * R, "#ec4899", "#7c2d12")
+    for _ in range(flakes):                                                                   # snow in the water
+        a, e, d = r.uniform(0, 6.283), r.uniform(-0.2, 1.2), r.uniform(0.15, 0.9) * R
+        z = cz + (e - 0.45) * 0.95 * R
+        rad = math.sqrt(max(0.0, R * R * 0.8 - (z - cz) ** 2))
+        d = min(d, rad)
+        if z < fz + 0.1 * R:
+            continue
+        k.sphere(0.035 * R, (d * math.cos(a), d * math.sin(a), z), "#ffffff", emit=0.6)
+    g = k.sphere(R, (0, 0, cz), "#e8f7ff", rough=0.03)
+    g.data.materials[0] = _glass()
+    return g
+
+
+def snow_globe(k):
+    """Snow globe held in hand (~1.1 wide): a tiny tree and snowman, snow settled."""
+    _globe(k, 0.55, "tree", flakes=10)
+
+
+def snow_globe_shaken(k):
+    """The same snow globe just after a shake: a blizzard inside."""
+    _globe(k, 0.55, "tree", flakes=70, seed=8)
+
+
+def snow_globe_cousin(k):
+    """A snow globe with a tiny waving girl inside (the cousin), sits on a shelf."""
+    _globe(k, 0.55, "girl", flakes=14, seed=3, base="#1e3a8a", trim="#e5e7eb")
+
+
+def snow_globe_giant(k):
+    """Life-size snow globe around a standing person (put the actor at its center). Glass radius 5.6."""
+    R = 5.6
+    k.cyl(5.7, 0.9, (0, 0, 0.45), "#7c2d12", rough=0.5, bevel=0.1)                         # base ring (low)
+    k.torus(5.75, 0.22, (0, 0, 0.6), "#facc15", rough=0.3)
+    k.cyl(5.2, 0.14, (0, 0, 0.07), "#ffffff", rough=0.9, bevel=0.0)                         # snow floor
+    r = random.Random(4)
+    for i in range(3):                                                                       # tiny pines inside
+        a = math.radians(205 + i * 22)
+        x, y = 3.6 * math.cos(a), 3.6 * math.sin(a)
+        for rr, zz in ((1.0, 1.0), (0.75, 1.8), (0.45, 2.5)):
+            k.cyl(rr, 1.1, (x, y, zz), "#15803d", r2=0.05, sides=12, bevel=0.0)
+    for _ in range(60):
+        a, d, z = r.uniform(0, 6.283), r.uniform(1.0, 4.6), r.uniform(1.0, 8.5)
+        k.sphere(0.09, (d * math.cos(a), d * math.sin(a), z), "#ffffff", emit=0.6)
+    g = k.sphere(R, (0, 0, 2.2), "#e8f7ff", rough=0.03)
+    g.data.materials[0] = _glass(0.1)
+
+
+def wall_shelf(k):
+    """A wooden wall shelf (6 wide); place its pos z at the board height, against a back wall."""
+    k.box((6.0, 1.4, 0.22), (0, 0, 0), "#7c4a22", bevel=0.05)
+    for x in (-2.4, 2.4):
+        k.box((0.25, 1.0, 0.9), (x, -0.2, -0.55), "#5b3a1e", bevel=0.05)
+
+
+def side_table(k):
+    """Small round side table (top at z 2.6)."""
+    k.cyl(1.4, 0.2, (0, 0, 2.5), "#92400e", sides=28, bevel=0.05)
+    k.cyl(0.18, 2.4, (0, 0, 1.2), "#78350f", sides=12)
+    k.cyl(0.8, 0.15, (0, 0, 0.08), "#78350f", sides=20)
+
+
+
+def _elf(k, suit="#dc2626", hat="#dc2626", hair="#3b2416", freckles=False, bear=False, look=0.08, sit=True):
+    """Elf on the Shelf doll (about 2.1 tall), sitting with its legs over the front edge (+y), sneaky side-eye.
+    Origin = the seat (put pos z at the shelf board top, y a little behind the board's front edge)."""
+    skin, white = "#f7d2b0", "#f8fafc"
+    # legs: thighs forward, shins hanging down over the edge, little pointed shoes
+    for sx in (-0.17, 0.17):
+        if sit:
+            k.box((0.2, 0.62, 0.2), (sx, 0.32, 0.12), suit, bevel=0.03)
+            k.box((0.2, 0.2, 0.6), (sx, 0.6, -0.2), suit, bevel=0.03)
+            k.box((0.22, 0.36, 0.16), (sx, 0.72, -0.52), "#111827", bevel=0.03)
+        else:
+            k.box((0.2, 0.2, 0.62), (sx, 0, -0.3), suit, bevel=0.03)
+            k.box((0.22, 0.36, 0.16), (sx, 0.08, -0.62), "#111827", bevel=0.03)
+    k.box((0.78, 0.5, 0.72), (0, 0, 0.42), suit, bevel=0.06)                                   # body
+    k.box((0.8, 0.52, 0.08), (0, 0, 0.12), white, bevel=0.02)                                  # white belt trim
+    k.cyl(0.46, 0.1, (0, 0, 0.8), white, sides=8, bevel=0.02)                                  # pointy collar
+    for sx in (-1, 1):                                                                          # arms + mittens
+        k.box((0.18, 0.2, 0.6), (sx * 0.5, 0.05, 0.42), suit, bevel=0.03)
+        k.box((0.2, 0.22, 0.18), (sx * 0.5, 0.07, 0.06), white, bevel=0.04)
+    k.box((0.72, 0.64, 0.66), (0, 0, 1.18), skin, bevel=0.08)                                  # head
+    for sx in (-1, 1):
+        k.box((0.12, 0.14, 0.3), (sx * 0.42, 0, 1.3), skin, rot=(0, sx * 30, 0), bevel=0.02)    # pointy ears
+        k.box((0.13, 0.03, 0.13), (sx * 0.17, 0.33, 1.27), white, bevel=0.0)                   # eye whites
+        k.box((0.07, 0.03, 0.08), (sx * 0.17 + look, 0.345, 1.26), "#111111", bevel=0.0)        # pupils, side-eye
+        k.box((0.16, 0.03, 0.035), (sx * 0.17, 0.34, 1.37), "#3b2416", rot=(0, sx * -10, 0), bevel=0.0)  # brows
+        k.box((0.12, 0.03, 0.07), (sx * 0.24, 0.335, 1.12), "#fb7185", bevel=0.0)              # rosy cheeks
+    k.box((0.2, 0.03, 0.04), (0.04, 0.34, 1.04), "#7f1d1d", rot=(0, -12, 0), bevel=0.0)        # smirk
+    if freckles:
+        for fx, fz in ((-0.24, 1.18), (-0.19, 1.15), (0.2, 1.18), (0.25, 1.15)):
+            k.box((0.03, 0.03, 0.03), (fx, 0.35, fz), "#b45309", bevel=0.0)
+    k.box((0.76, 0.66, 0.14), (0, -0.02, 1.47), hair, bevel=0.03)                              # hair fringe
+    k.cyl(0.42, 0.14, (0, -0.02, 1.58), white, sides=16, bevel=0.03)                           # hat band
+    k.cyl(0.38, 0.9, (0.06, -0.08, 2.08), hat, r2=0.03, sides=14, rot=(-12, 14, 0), bevel=0.0)  # cone hat
+    k.sphere(0.12, (0.2, -0.2, 2.5), white)                                                    # pompom
+    if bear:                                                                                    # Andy's bear ears
+        for sx in (-1, 1):
+            k.sphere(0.13, (sx * 0.33, -0.02, 1.68), hat)
+
+
+def elf_doll(k):
+    """The Elf on the Shelf: red suit and hat, sitting, side-eye (hand-holdable too)."""
+    _elf(k)
+
+
+def elf_doll_jake(k):
+    """Cousin Jake turned into an elf: green suit and hat, orange hair, freckles."""
+    _elf(k, suit="#16a34a", hat="#15803d", hair="#c2410c", freckles=True, look=-0.08)
+
+
+def elf_doll_andy(k):
+    """Andy turned into an elf: red suit, red hat with bear ears, brown hair."""
+    _elf(k, suit="#b91c1c", hat="#dc2626", hair="#5b3a1e", bear=True, look=0.0)
+
+
+def elf_doll_falling(k):
+    """The elf mid-fall: legs straight (use a moving-prop path with pitch to tumble)."""
+    _elf(k, sit=False)
+
+
+
+# ------------------------------------------------------------------ santa's job props (2026-12-19)
+
+def _plate(k):
+    k.cyl(0.8, 0.07, (0, 0, 0.035), "#f8fafc", r2=0.62, sides=28, rough=0.3, bevel=0.02)
+    k.torus(0.7, 0.04, (0, 0, 0.07), "#3b82f6", rough=0.3)
+
+
+def _choc_cookie(k, x, y, z, r=0.3, tilt=(0, 0, 0), seed=1):
+    k.cyl(r, 0.1, (x, y, z), "#c98a4b", rot=tilt, sides=20, bevel=0.03)
+    rng = random.Random(seed)
+    for _ in range(6):
+        k.box((0.07, 0.07, 0.05), (x + rng.uniform(-0.6, 0.6) * r, y + rng.uniform(-0.6, 0.6) * r, z + 0.06),
+              "#3b2314", bevel=0.01)
+
+
+def _milk(k, x, y, full=True):
+    g = k.cyl(0.22, 0.75, (x, y, 0.375), "#e8f7ff", sides=18, rough=0.05, bevel=0.01)
+    g.data.materials[0] = _glass(0.25)
+    if full:
+        k.cyl(0.2, 0.6, (x, y, 0.31), "#fbfbf7", sides=18, rough=0.4, bevel=0.0)
+
+
+def cookie_plate(k):
+    """Santa's plate: a stack of chocolate chip cookies and a glass of milk (put it on a side_table)."""
+    _plate(k)
+    for i, (x, y) in enumerate(((-0.25, 0.1), (0.2, -0.15), (0.15, 0.25), (-0.15, -0.25))):
+        _choc_cookie(k, x, y, 0.12, seed=i + 2)
+    _choc_cookie(k, 0.0, 0.0, 0.24, r=0.32, seed=9)
+    _milk(k, 1.05, 0.0)
+
+
+def cookie_plate_empty(k):
+    """The same plate, every cookie gone: just crumbs and an empty glass."""
+    _plate(k)
+    rng = random.Random(11)
+    for _ in range(14):
+        k.box((0.07, 0.07, 0.05), (rng.uniform(-0.5, 0.5), rng.uniform(-0.5, 0.5), 0.1), "#c98a4b", bevel=0.01)
+    _milk(k, 1.05, 0.0, full=False)
+
+
+def crumbs_floor(k):
+    """Cookie crumbs all over the floor (about 7 x 6), with two bitten cookie halves."""
+    rng = random.Random(21)
+    for _ in range(90):
+        sz = rng.uniform(0.08, 0.2)
+        k.box((sz, sz, sz * 0.6), (rng.uniform(-3.4, 3.4), rng.uniform(-3.0, 3.0), sz * 0.3),
+              rng.choice(("#c98a4b", "#b77a3f", "#3b2314")), rot=(0, 0, rng.uniform(0, 90)), bevel=0.01)
+    _choc_cookie(k, -1.2, 0.8, 0.05, r=0.3, seed=4)
+    _choc_cookie(k, 1.5, -0.6, 0.05, r=0.3, seed=5)
+
+
+def chimney(k):
+    """A rooftop chimney with snow (open top, walls 3.3 high): stand a person at its centre so only their head
+    and shoulders poke out. A slab of dark shingle roof slopes away behind it."""
+    brick, cap, snow = "#b4532a", "#9ca3af", "#ffffff"
+    k.box((14.0, 9.0, 0.6), (0, -2.0, 0.6), "#374151", rot=(-14, 0, 0), rough=0.8, bevel=0.05)    # roof slab
+    k.box((14.2, 9.1, 0.12), (0, -2.0, 0.98), snow, rot=(-14, 0, 0), rough=0.9, bevel=0.03)
+    O, T, H = 3.4, 0.45, 2.3
+    for sx in (-1, 1):
+        k.box((T, O, H), (sx * (O - T) / 2, 0, H / 2), brick, rough=0.85, bevel=0.03)
+        k.box((O, T, H), (0, sx * (O - T) / 2, H / 2), brick, rough=0.85, bevel=0.03)
+    for z in (0.75, 1.5):                                                                          # mortar lines
+        k.box((O + 0.02, 0.06, 0.06), (0, O / 2, z), "#e7c7b2", rough=0.9, bevel=0.0)
+    for sx in (-1, 1):                                                                             # cap rim
+        k.box((0.6, O + 0.5, 0.3), (sx * (O + 0.5 - 0.6) / 2, 0, H + 0.15), cap, bevel=0.03)
+        k.box((O + 0.5, 0.6, 0.3), (0, sx * (O + 0.5 - 0.6) / 2, H + 0.15), cap, bevel=0.03)
+        k.box((O + 0.6, 0.7, 0.14), (0, sx * (O + 0.5 - 0.6) / 2, H + 0.36), snow, rough=0.9, bevel=0.04)
+
+
+# ------------------------------------------------------------------ lunch lady props (2026-12-21)
+
+def fries_mountain(k):
+    """A TON of fries: a huge golden heap (about 9 wide, 6 tall) with a kid's hand poking out of the top, waving."""
+    rng = random.Random(31)
+    cols = ("#fbbf24", "#f59e0b", "#fcd34d", "#eab308")
+    for _ in range(900):
+        r = rng.random() ** 0.6 * 4.4
+        a = rng.uniform(0, 6.283)
+        x, y = r * math.cos(a), r * math.sin(a) * 0.8
+        zmax = 6.0 * (1 - (r / 4.6) ** 1.6)
+        z = rng.uniform(0.15, max(0.3, zmax))
+        k.box((0.22, 0.22, 1.5), (x, y, z), rng.choice(cols),
+              rot=(rng.uniform(-80, 80), rng.uniform(-80, 80), rng.uniform(0, 180)), rough=0.6, bevel=0.03)
+    k.sphere(3.0, (0, 0, 0.6), "#eab308", scale=(1.15, 0.95, 1.2), rough=0.8)                    # dense core
+    for i, (x, y) in enumerate(((-3.2, 2.2), (3.4, 1.8))):                                        # spilled fry boxes
+        k.box((0.9, 0.7, 1.0), (x, y, 0.5), "#dc2626", rot=(0, 0, 15 * (i * 2 - 1)), bevel=0.05)
+    k.box((0.5, 0.5, 1.4), (0.6, 0.3, 6.1), "#2563eb", rot=(0, -15, 0), bevel=0.05)               # sleeve
+    k.box((0.5, 0.5, 0.55), (0.8, 0.3, 7.0), "#f5c89a", rot=(0, -15, 0), bevel=0.08)              # hand
+
+
+def pizza_plate(k):
+    """A paper plate with one big slice of pepperoni pizza (hand-holdable)."""
+    k.cyl(0.7, 0.06, (0, 0, 0.03), "#f8fafc", r2=0.55, sides=24, rough=0.6, bevel=0.02)
+    me_pts = ((-0.45, 0.5), (0.45, 0.5), (0.0, -0.55))
+    k.box((0.95, 0.2, 0.12), (0, 0.48, 0.12), "#d97706", bevel=0.05)                             # crust
+    for i in range(5):
+        w = 0.85 * (1 - i / 5.2)
+        k.box((w, 0.2, 0.06), (0, 0.33 - i * 0.2, 0.09), "#fcd34d", bevel=0.01)                  # cheese wedge
+    for x, y in ((-0.18, 0.25), (0.17, 0.18), (0.0, -0.1), (-0.05, 0.35)):
+        k.cyl(0.08, 0.03, (x, y, 0.13), "#b91c1c", sides=12, bevel=0.0)
+
+def _switch(k, on):
+    """Wall light switch, bigger than life, facing +y (put it against a back wall; z = its centre)."""
+    k.box((1.1, 0.12, 1.6), (0, 0, 0), "#f8fafc", bevel=0.06)
+    k.box((0.36, 0.1, 0.66), (0, 0.06, 0), "#cbd5e1", bevel=0.02)
+    k.box((0.24, 0.42, 0.3), (0, 0.2, 0.16 if on else -0.16), "#facc15" if on else "#94a3b8",
+          rot=(28 if on else -28, 0, 0), bevel=0.03)
+    for z in (-0.6, 0.6):
+        k.cyl(0.06, 0.04, (0, 0.07, z), "#94a3b8", rot=(90, 0, 0), sides=10, bevel=0.0)
+
+
+def light_switch(k):
+    """A light switch, ON (toggle up)."""
+    _switch(k, True)
+
+
+def light_switch_off(k):
+    """The same light switch, OFF (toggle down)."""
+    _switch(k, False)
+
+
+def shadow_pool(k):
+    """A kid-shaped shadow lying flat on the floor: feet at the origin, head toward the camera (+y), about 4 long."""
+    c = "#0c0918"
+    for sx in (-1, 1):
+        k.box((0.72, 1.5, 0.03), (sx * 0.4, 0.7, 0.03), c, bevel=0.0)
+        k.box((0.55, 1.5, 0.03), (sx * 1.1, 2.1, 0.03), c, bevel=0.0)
+    k.box((1.6, 1.7, 0.03), (0, 2.1, 0.03), c, bevel=0.0)
+    k.cyl(0.72, 0.03, (0, 3.5, 0.03), c, sides=28, bevel=0.0)
+
+
+def window_sun(k):
+    """A smiling-bright morning sun disc for a window (faces +y)."""
+    k.cyl(1.0, 0.06, (0, 0, 0), "#fde047", rot=(90, 0, 0), sides=32, emit=2.2, bevel=0.0)
+    for i in range(10):
+        a = math.radians(i * 36)
+        k.box((0.5, 0.05, 0.16), (1.4 * math.cos(a), 0, 1.4 * math.sin(a)), "#fbbf24", rot=(0, -i * 36, 0), emit=2.0, bevel=0.0)
+
+
+def _apple(k, skin="#dc2626", r=0.5, emit=0.0):
+    """Apple standing on z = 0, facing +y."""
+    k.sphere(r, (0, 0, r * 0.95), skin, scale=(1.05, 1.05, 0.95), rough=0.25, emit=emit)
+    for sx in (-1, 1):
+        k.sphere(r * 0.62, (sx * r * 0.4, 0, r * 1.32), skin, rough=0.25, emit=emit)                # shoulders
+    k.cyl(0.05 * r * 2, 0.5 * r * 1.3, (0, 0, r * 2.05), "#6b3f1d", rot=(0, 12, 0), sides=10, bevel=0.0)   # stem
+    k.sphere(r * 0.34, (r * 0.36, 0, r * 2.15), "#4ade80", scale=(1.2, 0.5, 0.35))                  # leaf
+
+
+def apple(k):
+    """One completely normal red apple (hand-holdable)."""
+    _apple(k)
+
+
+def apple_bitten(k):
+    """The same apple with one bite out of the front."""
+    _apple(k)
+    for x, z, r in ((0.0, 0.52, 0.25), (-0.19, 0.6, 0.18), (0.19, 0.6, 0.18), (0.0, 0.7, 0.18)):
+        k.sphere(r, (x, 0.42, z), "#fff3c4", scale=(1, 0.62, 1), rough=0.6)
+    for sx in (-1, 1):
+        k.sphere(0.045, (sx * 0.06, 0.6, 0.55), "#5b3417", scale=(0.7, 0.5, 1.2))
+
+
+def apple_alive(k):
+    """An apple that is very much alive: big eyes, huge grin, little arms and legs."""
+    _apple(k, r=1.0)
+    for sx in (-1, 1):
+        k.sphere(0.3, (sx * 0.36, 0.92, 1.3), "#ffffff", scale=(1, 0.5, 1.15), rough=0.2)
+        k.sphere(0.13, (sx * 0.3, 1.08, 1.3), "#0b0b12", scale=(1, 0.5, 1))
+        k.box((0.55, 0.1, 0.12), (sx * 0.38, 1.02, 1.72), "#3b0a0a", rot=(0, sx * 18, 0), bevel=0.02)
+        k.cyl(0.09, 1.0, (sx * 1.35, 0.1, 1.35), "#3b2314", rot=(0, sx * 50, 0), sides=10)           # arms up
+        k.sphere(0.2, (sx * 1.75, 0.1, 1.68), "#ffffff")
+    k.box((0.95, 0.12, 0.34), (0, 1.0, 0.72), "#2a0505", bevel=0.1)
+    for i in range(5):
+        k.box((0.14, 0.1, 0.14), (-0.32 + i * 0.16, 1.06, 0.82), "#ffffff", bevel=0.02)
+
+
+def apple_cursed(k):
+    """A cursed apple: glowing purple skin, evil green slit eyes, floating skull-black thorns."""
+    _apple(k, skin="#7c3aed", r=1.0, emit=0.7)
+    for sx in (-1, 1):
+        k.box((0.5, 0.12, 0.2), (sx * 0.36, 1.03, 1.25), "#4ade80", rot=(0, -sx * 24, 0), emit=1.1, bevel=0.04)
+    for i in range(6):
+        k.box((0.07, 0.1, 0.27), (-0.4 + i * 0.16, 1.02, 0.72), "#4ade80", rot=(0, 38 if i % 2 else -38, 0), emit=1.1, bevel=0.0)
+    for i in range(9):
+        a = math.radians(i * 40)
+        k.cyl(0.13, 0.5, (1.35 * math.cos(a), 0, 1.0 + 1.35 * math.sin(a)), "#1e1033", rot=(0, 90 - i * 40, 0), r2=0.0, sides=8, bevel=0.0)
+
+
+def _sheet(k, x, z, rot, n, y=0.0):
+    k.box((1.35, 0.04, 1.9), (x, y, z), "#fffdf5", rot=(0, rot, 0), rough=0.85, bevel=0.0)
+    for side in (1, -1):
+        for i in range(7):
+            w = 1.0 if i % 3 else 0.7
+            k.box((w, 0.02, 0.07), (x + math.sin(math.radians(rot)) * (0.62 - i * 0.2), y + side * 0.03, z + 0.62 - i * 0.2),
+                  "#1d4ed8" if i else "#dc2626", rot=(0, rot, 0), bevel=0.0)
+
+
+def order_pages(k):
+    """Three fanned sheets of handwriting, held up in the fist (reads from both sides)."""
+    for i, (x, r) in enumerate(((-0.45, -14), (0.45, 14), (0, 0))):
+        _sheet(k, x, 1.0, r, i, y=0.05 * i)
+
+
+def order_three(k):
+    """The whole order: three big sheets side by side with red page marks, facing +y (z = the bottom edge)."""
+    for i in range(3):
+        _sheet(k, (1 - i) * 1.6, 1.0, (4, -3, 5)[i], i)
+
+
+def cookie_giant(k):
+    """A cookie taller than a kid, standing on its edge and facing +y."""
+    k.cyl(3.4, 0.8, (0, 0, 3.4), "#c98a4b", rot=(90, 0, 0), sides=36, bevel=0.2)
+    rng = random.Random(5)
+    for i in range(17):
+        a, d = i * 2.4, 3.0 * math.sqrt((i + 0.5) / 17)
+        k.sphere(rng.uniform(0.28, 0.42), (d * math.cos(a), 0.42, 3.4 + d * math.sin(a)), "#3b2314", scale=(1, 0.5, 1))
+
+
+def hairnet(k):
+    """An empty hairnet, held up by its elastic band (hand-holdable)."""
+    c = "#eaf2ff"
+    k.torus(0.85, 0.07, (0, 0, 0.25), c)
+    for i in range(1, 4):
+        a = math.radians(i * 22)
+        k.torus(0.85 * math.cos(a), 0.022, (0, 0, 0.25 + 0.8 * math.sin(a)), c, ring=6)
+    for i in range(9):
+        a = math.pi * i / 9
+        for j in range(12):
+            e0, e1 = math.pi * j / 12, math.pi * (j + 1) / 12
+            p0 = (0.85 * math.cos(e0), 0.25 + 0.8 * math.sin(e0))
+            p1 = (0.85 * math.cos(e1), 0.25 + 0.8 * math.sin(e1))
+            mx, mz = (p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2
+            L = math.hypot(p1[0] - p0[0], p1[1] - p0[1])
+            tilt = math.degrees(math.atan2(p1[0] - p0[0], p1[1] - p0[1]))
+            k.cyl(0.022, L * 1.05, (mx * math.cos(a), mx * math.sin(a), mz), c, rot=(0, tilt, math.degrees(a)), sides=6, bevel=0.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
-    "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
+    "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
-    "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
+    "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney fries_mountain pizza_plate light_switch light_switch_off shadow_pool window_sun apple apple_bitten apple_alive apple_cursed order_pages order_three cookie_giant hairnet").split()}
 
 
 def build(name, parent=None):
