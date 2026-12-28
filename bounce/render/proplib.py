@@ -1343,12 +1343,114 @@ def hairnet(k):
             k.cyl(0.022, L * 1.05, (mx * math.cos(a), mx * math.sin(a), mz), c, rot=(0, tilt, math.degrees(a)), sides=6, bevel=0.0)
 
 
+# ------------------------------------------------------------------ lunch lady 3 props (2026-12-28)
+
+def tray_plain(k):
+    """An empty orange lunch tray."""
+    k.box((3.0, 1.7, 0.12), (0, 0, 0.06), "#ff7a59", bevel=0.05)
+    for sy in (-1, 1):
+        k.box((3.0, 0.1, 0.24), (0, sy * 0.82, 0.14), "#e8663f", bevel=0.03)
+    for sx in (-1, 1):
+        k.box((0.1, 1.7, 0.24), (sx * 1.46, 0, 0.14), "#e8663f", bevel=0.03)
+
+
+def hot_pup(k):
+    """A real, very hot dog: a sweaty dachshund in a bun, tongue out, on a lunch tray. Faces +y, body along x."""
+    tray_plain(k)
+    fur, dark = "#9a4f22", "#5b2c12"
+    for y, z, r in ((-0.42, 0.52, 0), (0.42, 0.42, 0)):                                       # bun halves
+        k.cyl(0.36, 2.0, (0.25, y, z), "#e9b872", rot=(0, 90, 0), sides=20, bevel=0.0)
+        for sx in (-1, 1):
+            k.sphere(0.36, (0.25 + sx, y, z), "#e9b872")
+    k.cyl(0.42, 2.0, (0.25, 0, 0.82), fur, rot=(0, 90, 0), sides=20, bevel=0.0)                # long body
+    k.sphere(0.42, (1.25, 0, 0.82), fur)
+    k.cyl(0.08, 0.7, (1.75, 0, 1.15), fur, rot=(0, 40, 0), r2=0.03, sides=10, bevel=0.0)       # tail
+    for i in range(9):                                                                           # mustard squiggle
+        k.box((0.3, 0.1, 0.08), (-0.55 + i * 0.2, 0.12, 1.22), "#facc15", rot=(0, 0, 45 if i % 2 else -45), bevel=0.02)
+    hx = -0.95
+    k.sphere(0.56, (hx, 0.15, 1.35), fur)                                                        # head, looks at us
+    k.sphere(0.34, (hx, 0.66, 1.2), "#c98a5a", scale=(1, 1.1, 0.75))                             # snout
+    k.sphere(0.13, (hx, 1.02, 1.32), "#0b0b12")
+    for sx in (-1, 1):
+        k.sphere(0.3, (hx + sx * 0.56, 0.1, 1.15), dark, scale=(0.5, 0.8, 1.5))                  # floppy ears
+        k.sphere(0.17, (hx + sx * 0.23, 0.6, 1.56), "#ffffff", scale=(1, 0.6, 1.1), rough=0.2)
+        k.sphere(0.08, (hx + sx * 0.21, 0.7, 1.55), "#0b0b12")
+        k.box((0.24, 0.08, 0.06), (hx + sx * 0.24, 0.62, 1.8), dark, rot=(0, sx * 20, 0), bevel=0.01)
+    k.box((0.24, 0.12, 0.46), (hx, 0.92, 0.88), "#fb7185", rot=(-12, 0, 0), bevel=0.05)          # tongue
+    for x, y, z in ((-1.5, 0.4, 1.75), (-0.42, 0.55, 1.72), (-1.36, 0.6, 1.32), (-0.55, 0.62, 1.2), (0.3, 0.42, 1.1), (0.9, 0.42, 1.0)):
+        k.sphere(0.1, (x, y, z), "#7dd3fc", scale=(0.8, 0.8, 1.35), rough=0.1, emit=0.4)         # sweat drops
+
+
+def fan_desk(k):
+    """A chunky desk fan, facing +y."""
+    k.cyl(0.6, 0.16, (0, 0, 0.08), "#1d4ed8")
+    k.cyl(0.1, 1.0, (0, -0.1, 0.6), "#94a3b8")
+    k.cyl(0.24, 0.5, (0, -0.15, 1.6), "#1d4ed8", rot=(90, 0, 0))
+    for i in range(4):
+        k.box((0.36, 0.05, 0.8), (0.42 * math.sin(math.radians(i * 90)), 0.12, 1.6 + 0.42 * math.cos(math.radians(i * 90))),
+              "#7dd3fc", rot=(0, i * 90, 12), bevel=0.02)
+    k.cyl(0.16, 0.14, (0, 0.18, 1.6), "#facc15", rot=(90, 0, 0))
+    for r in (0.95, 0.6):
+        k.torus(r, 0.05, (0, 0.24, 1.6), "#e2e8f0", rot=(90, 0, 0))
+
+
+def heap_fries(k):
+    """Bury layer 1: a knee-high heap of fries (kid stands in the middle)."""
+    rng = random.Random(41)
+    cols = ("#fbbf24", "#f59e0b", "#fcd34d", "#eab308")
+    k.sphere(3.3, (0, 0, 0), "#eab308", scale=(1.15, 0.8, 0.5), rough=0.8)
+    for _ in range(420):
+        a, r = rng.uniform(0, 6.283), rng.random() ** 0.5
+        k.box((0.22, 0.22, 1.4), (3.8 * r * math.cos(a), 2.7 * r * math.sin(a), max(0.15, 1.75 * (1 - r ** 2.2)) + rng.uniform(-0.1, 0.15)),
+              rng.choice(cols), rot=(rng.uniform(-80, 80), rng.uniform(-80, 80), rng.uniform(0, 180)), rough=0.6, bevel=0.03)
+
+
+def heap_pizza(k):
+    """Bury layer 2: whole pizzas piled up to the chest."""
+    rng = random.Random(42)
+    for i in range(22):
+        lv = i // 8
+        a = i * 0.785 + lv * 0.4
+        R = (2.0, 1.75, 1.5)[lv]
+        x, y, z = R * 1.15 * math.cos(a), R * 0.8 * math.sin(a), 1.65 + lv * 0.52 + rng.uniform(-0.08, 0.08)
+        tx, ty = (28 * math.sin(a) * -1) + rng.uniform(-8, 8), 28 * math.cos(a) + rng.uniform(-8, 8)
+        rt = bpy.data.objects.new("pz", None); bpy.context.scene.collection.objects.link(rt)
+        rt.parent = k.root; rt.location = (x, y, z); rt.rotation_euler = (math.radians(tx), math.radians(ty), a)
+        parts = [k.cyl(0.95, 0.16, (0, 0, 0), "#d97706", sides=24, bevel=0.04), k.cyl(0.8, 0.05, (0, 0, 0.1), "#fcd34d", sides=24, bevel=0.0)]
+        parts += [k.cyl(0.16, 0.04, (0.5 * math.cos(q * 1.257), 0.5 * math.sin(q * 1.257), 0.14), "#b91c1c", sides=12, bevel=0.0) for q in range(5)]
+        for o in parts:
+            o.parent = rt
+
+
+def heap_trays(k):
+    """Bury layer 3: dirty lunch trays stacked up to the chin."""
+    rng = random.Random(43)
+    for i in range(13):
+        a = i * 2.4
+        rt = bpy.data.objects.new("tr", None); bpy.context.scene.collection.objects.link(rt)
+        rt.parent = k.root
+        rt.location = (1.5 * math.cos(a) * 1.1, 1.35 * math.sin(a), 3.15 + (i // 5) * 0.3)
+        rt.rotation_euler = (math.radians(-30 * math.sin(a) + rng.uniform(-8, 8)), math.radians(30 * math.cos(a) + rng.uniform(-8, 8)), a + 1.57)
+        ps = [k.box((1.9, 1.3, 0.1), (0, 0, 0), ("#ff7a59", "#4f9ddb", "#e8663f")[i % 3], bevel=0.05)]
+        for c in ("#7c5a2b", "#84a83a", "#b91c1c", "#7c5a2b"):
+            ps.append(k.sphere(rng.uniform(0.16, 0.3), (rng.uniform(-0.7, 0.7), rng.uniform(-0.4, 0.4), 0.06), c, scale=(1.3, 1, 0.3)))
+        for o in ps:
+            o.parent = rt
+
+
+def floor_slab(k):
+    """The last square of school floor, floating in white space (top at z = 0)."""
+    for i in range(4):
+        for j in range(3):
+            k.box((2.0, 2.0, 0.5), (-3 + i * 2, -2 + j * 2, -0.25), "#f6efe2" if (i + j) % 2 else "#f2b880", bevel=0.03)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney fries_mountain pizza_plate light_switch light_switch_off shadow_pool window_sun apple apple_bitten apple_alive apple_cursed order_pages order_three cookie_giant hairnet").split()}
+    "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney fries_mountain pizza_plate light_switch light_switch_off shadow_pool window_sun apple apple_bitten apple_alive apple_cursed order_pages order_three cookie_giant hairnet tray_plain hot_pup fan_desk heap_fries heap_pizza heap_trays floor_slab").split()}
 
 
 def build(name, parent=None):

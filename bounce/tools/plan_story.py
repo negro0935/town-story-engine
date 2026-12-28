@@ -115,7 +115,13 @@ def frames_of(t0, t1):
 
 
 def _at(b, v, T0):
-    """'wN[+-x]' or seconds-from-beat-start -> segment-local seconds."""
+    """'wN[+-x]' or seconds-from-beat-start -> segment-local seconds (under one frame snaps to 0: a face or pose set
+    at the start must already be there on the first picture)."""
+    t = _at_raw(b, v, T0)
+    return 0.0 if t < 1.0 / FPS else t
+
+
+def _at_raw(b, v, T0):
     if isinstance(v, (int, float)):
         return max(0.0, b["_t0"] - T0 + v)
     m = re.match(r"w(\d+)\s*([+-]\s*[\d.]+)?$", str(v).strip())
@@ -629,6 +635,10 @@ def build_beat(plan, i):
             A.nod(a, t)
         elif verb == "lean":                         # tips sideways/forward and stays: {"roll": deg, "pitch": deg, "dur"}
             a.move(t, d.get("dur", 0.4), {"torso.roll": d.get("roll", 0.0), "torso.pitch": d.get("pitch", 0.0)}, ease="smooth")
+        elif verb == "plunge":                       # the floor is gone: falls straight down out of the shot
+            a.layer(lambda actor, u, t0=t: {"root.z": -42.0 * (u - t0) ** 2} if u > t0 else {})
+            A.pose(a, t, {"rarm.swing": 165, "larm.swing": 165, "rarm.raise": 25, "larm.raise": 25}, face=d.get("face", "scream"))
+            S.effect(t, "sfx", name="whoosh", gain=0.9)
         elif verb == "shock":
             A.shock(a, t)
             reactions.append((t, a))

@@ -1,0 +1,2299 @@
+{
+ "holes": false,
+ "belly": false,
+ "cast": {
+  "bare": "red_apron",
+  "andy": "red_lunch",
+  "free": "red",
+  "jack": "jax",
+  "jack2": "jax_lunch",
+  "mia": "mia",
+  "ben": "ben",
+  "milo": "milo",
+  "lily": "lily"
+ },
+ "beats": [
+  {
+   "text": "In my town, the lunch lady gives you exactly what you ask for.",
+   "set": "cafeteria",
+   "life": [
+    2,
+    1
+   ],
+   "place": {
+    "bare": [
+     2.1,
+     -1.0,
+     0
+    ],
+    "andy": [
+     2.1,
+     -1.0,
+     0
+    ],
+    "mia": [
+     -2.6,
+     -1.6,
+     10
+    ]
+   },
+   "props": [
+    {
+     "prop": "hairnet",
+     "name": "net",
+     "pos": [
+      2.1,
+      -1.0,
+      9.0
+     ],
+     "scale": 0.98,
+     "hide": 0.42,
+     "path": [
+      [
+       0,
+       2.1,
+       -1.0,
+       0,
+       8.2,
+       0
+      ],
+      [
+       0.42,
+       2.1,
+       -1.0,
+       30,
+       5.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "cookie_giant",
+     "name": "big snack",
+     "pos": [
+      -2.6,
+      -3.8,
+      0
+     ],
+     "scale": 0.9
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "bare",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "bare",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "terror"
+    },
+    {
+     "who": "bare",
+     "do": "look",
+     "at": 0.02,
+     "nod": -22
+    },
+    {
+     "who": "bare",
+     "do": "hide",
+     "at": 0.42
+    },
+    {
+     "who": "andy",
+     "do": "show",
+     "at": 0.42
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.42,
+     "face": "terror"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": 0.44,
+     "nod": -22
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": "w4",
+     "nod": 0
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": "w8",
+     "pose": "point",
+     "face": "sad"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "boing",
+     0.42,
+     0.9
+    ],
+    [
+     "pop",
+     0.42,
+     0.6
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.42,
+     [
+      4.0,
+      -0.6,
+      5.0
+     ],
+     1
+    ],
+    [
+     "sparkle",
+     0.42,
+     [
+      0.2,
+      -0.6,
+      5.0
+     ],
+     1
+    ]
+   ],
+   "signs": [
+    {
+     "text": "\"A COOKIE AS BIG AS ME!\"",
+     "color": "#facc15",
+     "show": "w8",
+     "z": 8.6,
+     "pos": [
+      -0.3,
+      -2.4,
+      7.9
+     ],
+     "size": 0.36
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": [
+      "andy",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And now the lunch lady is me, Andy.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     2.0,
+     -7.7,
+     0,
+     -1.9
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": "w6",
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NEW LUNCH LADY",
+     "color": "#ec4899",
+     "show": "w3",
+     "z": 9.6,
+     "hide": "w7",
+     "over": "andy",
+     "size": 0.42
+    },
+    {
+     "text": "ANDY",
+     "color": "#ef4444",
+     "show": "w7",
+     "z": 9.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mia asked for a hot dog.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray_plain",
+     "name": "plate",
+     "pos": [
+      0,
+      0.75,
+      1.95
+     ],
+     "scale": 0.9,
+     "hide": "w4"
+    },
+    {
+     "prop": "hot_pup",
+     "name": "wiener",
+     "pos": [
+      0,
+      0.75,
+      1.95
+     ],
+     "scale": 0.9,
+     "show": "w4",
+     "path": [
+      [
+       "w4",
+       0,
+       0.75,
+       0,
+       2.6,
+       0
+      ],
+      [
+       "w4+0.12",
+       0,
+       0.75,
+       0,
+       1.95,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w4",
+     0.8
+    ],
+    [
+     "boing",
+     "w4+0.1",
+     0.6
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w4",
+     [
+      2.0,
+      1.4,
+      2.6
+     ],
+     2
+    ],
+    [
+     "sparkle",
+     "w4",
+     [
+      -2.2,
+      1.4,
+      2.6
+     ],
+     2
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "dog": "a live dachshund in a bun (prop)"
+   }
+  },
+  {
+   "text": "Now he needs a fan.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "hot_pup",
+     "name": "wiener",
+     "pos": [
+      0,
+      0.75,
+      2.3
+     ],
+     "path": [
+      [
+       0.0,
+       0,
+       0.75,
+       0,
+       2.3,
+       0
+      ],
+      [
+       0.09,
+       0,
+       0.75,
+       0,
+       2.4,
+       0
+      ],
+      [
+       0.18,
+       0,
+       0.75,
+       0,
+       2.3,
+       0
+      ],
+      [
+       0.27,
+       0,
+       0.75,
+       0,
+       2.4,
+       0
+      ],
+      [
+       0.36,
+       0,
+       0.75,
+       0,
+       2.3,
+       0
+      ],
+      [
+       0.45,
+       0,
+       0.75,
+       0,
+       2.4,
+       0
+      ],
+      [
+       0.54,
+       0,
+       0.75,
+       0,
+       2.3,
+       0
+      ],
+      [
+       0.63,
+       0,
+       0.75,
+       0,
+       2.4,
+       0
+      ],
+      [
+       0.72,
+       0,
+       0.75,
+       0,
+       2.3,
+       0
+      ],
+      [
+       0.81,
+       0,
+       0.75,
+       0,
+       2.4,
+       0
+      ],
+      [
+       0.9,
+       0,
+       0.75,
+       0,
+       2.3,
+       0
+      ],
+      [
+       0.99,
+       0,
+       0.75,
+       0,
+       2.4,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "fan_desk",
+     "name": "blower",
+     "pos": [
+      -2.15,
+      0.4,
+      2.3
+     ],
+     "yaw": -35,
+     "scale": 0.8,
+     "show": "w2",
+     "path": [
+      [
+       "w2",
+       -4.4,
+       0.4,
+       -35,
+       2.3,
+       0
+      ],
+      [
+       "w2+0.15",
+       -2.15,
+       0.4,
+       -35,
+       2.3,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "side_table",
+     "name": "stand",
+     "pos": [
+      -2.15,
+      0.4,
+      0
+     ],
+     "show": "w2"
+    }
+   ],
+   "frames": [
+    {
+     "name": "pf",
+     "pos": [
+      -0.6,
+      0.6,
+      2.2
+     ],
+     "size": [
+      4.6,
+      1.6,
+      3.4
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.7
+    ]
+   ],
+   "signs": [
+    {
+     "text": "TOO HOT!",
+     "color": "#ef4444",
+     "show": 0,
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.0,
+      6.7
+     ],
+     "size": 0.42
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ],
+   "not_shown": {
+    "fan": "a desk fan slides in (prop)"
+   }
+  },
+  {
+   "text": "Then Jack, the school bully, cut the whole line.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     0.9,
+     -3.2,
+     20
+    ],
+    "milo": [
+     -2.4,
+     -1.5,
+     20
+    ],
+    "lily": [
+     -5.6,
+     -3.2,
+     20
+    ],
+    "jack": [
+     9.4,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jack",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug"
+    },
+    {
+     "who": "jack",
+     "do": "run",
+     "at": "w5-0.1",
+     "to": [
+      4.9,
+      -1.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "jack",
+     "do": "turn",
+     "at": "w8-0.05",
+     "yaw": -8
+    },
+    {
+     "who": "jack",
+     "do": "face",
+     "at": "w7",
+     "face": "grin"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w5+0.20",
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w5+0.32",
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w5+0.44",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "lean",
+     "at": "w5+0.25",
+     "roll": -7,
+     "dur": 0.18
+    },
+    {
+     "who": "milo",
+     "do": "lean",
+     "at": "w5+0.37",
+     "roll": -7,
+     "dur": 0.18
+    },
+    {
+     "who": "lily",
+     "do": "lean",
+     "at": "w5+0.49",
+     "roll": -7,
+     "dur": 0.18
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.8
+    ],
+    [
+     "thud",
+     "w5+0.3",
+     0.7
+    ]
+   ],
+   "signs": [
+    {
+     "text": "SCHOOL BULLY",
+     "color": "#ef4444",
+     "show": "w3",
+     "z": 7.4,
+     "hide": "w5",
+     "over": "jack",
+     "size": 0.42
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jack",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5-0.05",
+     "on": [
+      "ben",
+      "milo",
+      "lily",
+      {
+       "x": 4.9,
+       "y": -1.4,
+       "size": [
+        2.0,
+        2.0,
+        5.0
+       ]
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Give me everything.\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jack": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "side_table",
+     "name": "stand",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "scale": 1.0
+    },
+    {
+     "prop": "tray_plain",
+     "name": "plate",
+     "pos": [
+      0,
+      0.9,
+      2.3
+     ],
+     "path": [
+      [
+       0,
+       0,
+       0.9,
+       0,
+       4.6,
+       0
+      ],
+      [
+       0.16,
+       0,
+       0.9,
+       0,
+       2.3,
+       0
+      ],
+      [
+       0.22,
+       0,
+       0.9,
+       0,
+       2.55,
+       8
+      ],
+      [
+       0.3,
+       0,
+       0.9,
+       0,
+       2.3,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jack",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "jack",
+     "do": "face",
+     "at": "w2",
+     "face": "scream"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.16,
+     1.0
+    ],
+    [
+     "plate",
+     0.16,
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jack",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": 0.16
+    }
+   ],
+   "not_shown": {
+    "everything": "he demands it; the pile comes next",
+    "give": "his order; the pile comes next"
+   }
+  },
+  {
+   "text": "\"Are you sure?\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w2",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "amount": 0.45
+    }
+   ]
+  },
+  {
+   "text": "\"EVERYTHING!\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jack": [
+     2.1,
+     -3.0,
+     -12
+    ],
+    "andy": [
+     -2.1,
+     -2.4,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "jack",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.5,
+     "face": "grin"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EVERYTHING!",
+     "color": "#ef4444",
+     "show": 0,
+     "z": 7.2,
+     "hide": 0.5,
+     "over": "jack",
+     "size": 0.42
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jack",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.5,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "amount": 0.4
+    }
+   ],
+   "not_shown": {
+    "everything": "a big EVERYTHING! sign as he yells"
+   }
+  },
+  {
+   "text": "So I gave him every fry.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jack": [
+     0,
+     -1.6,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "heap_fries",
+     "name": "gold heap",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "show": "w4-0.28",
+     "path": [
+      [
+       "w4-0.28",
+       0,
+       -1.6,
+       0,
+       11.0,
+       0
+      ],
+      [
+       "w4",
+       0,
+       -1.6,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jack",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "jack",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "jack",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "grin",
+     "keep": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ],
+    [
+     "thud",
+     "w4",
+     1.0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "EVERY FRY",
+     "color": "#facc15",
+     "show": "w4",
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.8,
+      7.9
+     ],
+     "size": 0.42
+    }
+   ],
+   "frames": [
+    {
+     "name": "hf",
+     "pos": [
+      0,
+      -1.6,
+      0.2
+     ],
+     "size": [
+      7.4,
+      2.0,
+      6.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 4,
+     "punch": "w4"
+    }
+   ],
+   "not_shown": {
+    "gave": "the fries land on him"
+   }
+  },
+  {
+   "text": "Every pizza.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jack": [
+     0,
+     -1.6,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "heap_fries",
+     "name": "gold heap",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "heap_pizza",
+     "name": "round heap",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "show": "w1-0.28",
+     "path": [
+      [
+       "w1-0.28",
+       0,
+       -1.6,
+       0,
+       11.0,
+       0
+      ],
+      [
+       "w1",
+       0,
+       -1.6,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jack",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jack",
+     "do": "face",
+     "at": "w1",
+     "face": "terror"
+    },
+    {
+     "who": "jack",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ],
+    [
+     "thud",
+     "w1",
+     1.0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "EVERY PIZZA",
+     "color": "#f97316",
+     "show": "w1",
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.8,
+      7.9
+     ],
+     "size": 0.42
+    }
+   ],
+   "frames": [
+    {
+     "name": "hf",
+     "pos": [
+      0,
+      -1.6,
+      0.2
+     ],
+     "size": [
+      7.4,
+      2.0,
+      6.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 4,
+     "punch": "w1"
+    }
+   ],
+   "not_shown": {
+    "pizza": "whole pizzas land on him (prop)"
+   }
+  },
+  {
+   "text": "Every dirty tray.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jack": [
+     0,
+     -1.6,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "heap_fries",
+     "name": "gold heap",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "heap_pizza",
+     "name": "round heap",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "heap_trays",
+     "name": "plate heap",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "show": "w1-0.28",
+     "path": [
+      [
+       "w1-0.28",
+       0,
+       -1.6,
+       0,
+       11.0,
+       0
+      ],
+      [
+       "w1",
+       0,
+       -1.6,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jack",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "jack",
+     "do": "face",
+     "at": "w1",
+     "face": "scream"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ],
+    [
+     "thud",
+     "w1",
+     1.0
+    ],
+    [
+     "plate",
+     "w1",
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "EVERY DIRTY TRAY",
+     "color": "#84cc16",
+     "show": "w1",
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.8,
+      7.9
+     ],
+     "size": 0.42
+    }
+   ],
+   "frames": [
+    {
+     "name": "hf",
+     "pos": [
+      0,
+      -1.6,
+      0.2
+     ],
+     "size": [
+      7.4,
+      2.0,
+      6.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 4,
+     "punch": "w1"
+    }
+   ]
+  },
+  {
+   "text": "And my hairnet.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jack": [
+     0,
+     -1.6,
+     0
+    ],
+    "jack2": [
+     0,
+     -1.6,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "heap_fries",
+     "name": "gold heap",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "heap_pizza",
+     "name": "round heap",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "heap_trays",
+     "name": "plate heap",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "hairnet",
+     "name": "net",
+     "pos": [
+      0,
+      -1.6,
+      8.0
+     ],
+     "scale": 1.1,
+     "hide": "w2+0.12",
+     "path": [
+      [
+       "w1",
+       0,
+       -1.6,
+       0,
+       8.6,
+       0
+      ],
+      [
+       "w2+0.12",
+       0,
+       -1.6,
+       30,
+       4.95,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jack2",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "jack",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "jack",
+     "do": "hide",
+     "at": "w2+0.12"
+    },
+    {
+     "who": "jack2",
+     "do": "show",
+     "at": "w2+0.12"
+    },
+    {
+     "who": "jack2",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2+0.12",
+     0.9
+    ]
+   ],
+   "frames": [
+    {
+     "name": "hd",
+     "pos": [
+      0,
+      -1.6,
+      3.0
+     ],
+     "size": [
+      4.0,
+      2.0,
+      3.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hd",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof. I was free!",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -1.0,
+     0
+    ],
+    "free": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "free",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "hide",
+     "at": 0.12
+    },
+    {
+     "who": "free",
+     "do": "show",
+     "at": 0.12
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0.12,
+     "face": "shock"
+    },
+    {
+     "who": "free",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "free",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.12,
+     [
+      0,
+      0.4,
+      1.6
+     ],
+     8
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.12,
+     0.7
+    ],
+    [
+     "boing",
+     0.12,
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "FREE!",
+     "color": "#22c55e",
+     "show": "w3",
+     "z": 7.6,
+     "over": "free",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "free",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then Jack leaned in and smiled. \"What can I get you, Andy?\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jack2": [
+     1.5,
+     -2.6,
+     -10
+    ],
+    "free": [
+     -1.7,
+     -1.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jack2",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "jack2",
+     "do": "lean",
+     "at": "w2",
+     "roll": 14,
+     "pitch": 10
+    },
+    {
+     "who": "jack2",
+     "do": "face",
+     "at": "w5",
+     "face": "grin"
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": "w11",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jack2",
+      "free"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "jack2",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "free",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I wasn't falling for that.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "free": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "free",
+     "do": "pose",
+     "at": "w2",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NICE TRY",
+     "color": "#22c55e",
+     "show": "w2",
+     "z": 7.4,
+     "over": "free",
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "free",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "falling": "a figure of speech: arms crossed, very smug"
+   }
+  },
+  {
+   "text": "\"Nothing.\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "free": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "free",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "\"NOTHING.\"",
+     "color": "#3b82f6",
+     "show": 0,
+     "z": 7.2,
+     "over": "free",
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "free",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So he gave me nothing.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jack2": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray_plain",
+     "name": "plate",
+     "pos": [
+      0,
+      0.75,
+      2.3
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jack2",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "jack2",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 ORDER OF NOTHING",
+     "color": "#a855f7",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.0,
+      7.4
+     ],
+     "size": 0.36
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jack2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "gave": "he holds out an empty tray"
+   }
+  },
+  {
+   "text": "No lunch.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "free": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "side_table",
+     "name": "stand",
+     "pos": [
+      0,
+      0.9,
+      0
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "lunch food",
+     "pos": [
+      0,
+      0.9,
+      2.3
+     ],
+     "scale": 1.5,
+     "hide": "w1"
+    }
+   ],
+   "do": [
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "free",
+     "do": "look",
+     "at": "w1",
+     "nod": 18
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w1",
+     [
+      0,
+      1.2,
+      3.0
+     ],
+     7
+    ]
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w1",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "free",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "No",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "free": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "frames": [
+    {
+     "name": "vf",
+     "pos": [
+      0,
+      -1.0,
+      -0.6
+     ],
+     "size": [
+      5.4,
+      2.0,
+      7.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "free",
+     "do": "look",
+     "at": 0,
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:vf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 4,
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "text": "school.",
+   "set": "white_void",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "free": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "frames": [
+    {
+     "name": "vf",
+     "pos": [
+      0,
+      -1.0,
+      -0.6
+     ],
+     "size": [
+      5.4,
+      2.0,
+      7.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "floor_slab",
+     "name": "tiles",
+     "pos": [
+      0,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "free",
+     "do": "shock",
+     "at": 0
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     0,
+     1.0
+    ],
+    [
+     "whoosh",
+     0,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.02,
+     [
+      -2.4,
+      -1,
+      4.6
+     ],
+     5
+    ],
+    [
+     "sparkle",
+     0.02,
+     [
+      2.4,
+      -1,
+      4.6
+     ],
+     5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:vf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 4,
+     "move": "hold"
+    }
+   ],
+   "not_shown": {
+    "school": "the whole school pops out of existence on this word"
+   }
+  },
+  {
+   "text": "No floor.",
+   "set": "white_void",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "free": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "frames": [
+    {
+     "name": "vf",
+     "pos": [
+      0,
+      -1.0,
+      -0.6
+     ],
+     "size": [
+      5.4,
+      2.0,
+      7.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "floor_slab",
+     "name": "tiles",
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "hide": "w1"
+    }
+   ],
+   "do": [
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "free",
+     "do": "look",
+     "at": "w1+0.1",
+     "nod": 35
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": "w1+0.1",
+     "face": "shock"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w1",
+     [
+      0,
+      0.4,
+      0.2
+     ],
+     7
+    ]
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w1",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:vf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 4,
+     "move": "hold"
+    }
+   ],
+   "not_shown": {
+    "floor": "the last floor tiles vanish on this word"
+   }
+  },
+  {
+   "text": "What should I have ordered?",
+   "set": "white_void",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "free": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "frames": [
+    {
+     "name": "vf",
+     "pos": [
+      0,
+      -1.0,
+      -0.6
+     ],
+     "size": [
+      5.4,
+      2.0,
+      7.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "free",
+     "do": "look",
+     "at": 0,
+     "nod": 35
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "free",
+     "do": "look",
+     "at": "w1",
+     "nod": -4
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": "w1",
+     "face": "cry"
+    },
+    {
+     "who": "free",
+     "do": "plunge",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:vf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 4,
+     "move": "hold"
+    }
+   ]
+  }
+ ]
+}
