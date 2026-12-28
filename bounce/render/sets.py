@@ -101,6 +101,8 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
 LOOKS["void"] = dict(LOOKS["day"], haze=None, bloom=0.0, dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)),    # white nothing
                      ambient=dict(color="#eef0ff", strength=0.75), sky=[(0.0, "#f4f6fb"), (1.0, "#f4f6fb")],
                      clouds=[(0.5, "#f4f6fb"), (0.75, "#f4f6fb")])
+LOOKS["space"] = dict(LOOKS["void"], ambient=dict(color="#c7d2fe", strength=0.6), sky=[(0.0, "#0b1030"), (1.0, "#0b1030")],
+                      clouds=[(0.5, "#0b1030"), (0.75, "#0b1030")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",

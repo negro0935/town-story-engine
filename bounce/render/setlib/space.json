@@ -1,0 +1,15 @@
+{
+ "use": "outer space: dark blue nothing (add the star_field prop)",
+ "look": "space",
+ "surface": "tile",
+ "ambience": null,
+ "stage": [
+  -20,
+  -20,
+  20,
+  20
+ ],
+ "regions": [],
+ "lanes": [],
+ "spots": []
+}

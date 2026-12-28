@@ -1445,12 +1445,236 @@ def floor_slab(k):
             k.box((2.0, 2.0, 0.5), (-3 + i * 2, -2 + j * 2, -0.25), "#f6efe2" if (i + j) % 2 else "#f2b880", bevel=0.03)
 
 
+# ---- called_it props: kids turned into what they were called (2026-12-28). Real hair/hats + real faces on props.
+def _worn(k, avatar, at, scale, rot=(0, 0, 0), zmin=-9.0, only=None):
+    """Put an avatar's real hat / hair on a prop: `at` = where the head's centre would be (a head is 1.2 wide)."""
+    import json
+    import os
+    import rbx_import as RI
+    d = os.path.join(S.ROOT, "assets", "avatars_classic", avatar)
+    for a in json.load(open(os.path.join(d, "avatar.json")))["accessories"]:
+        if a["part"] != "Head" or (only and only not in a["name"]):
+            continue
+        g = dict(a, faces=[f for f in a["faces"] if min(a["verts"][i][1] for i in f) >= zmin])
+        ob = RI.make_mesh("worn_" + avatar, g, RI.accessory_material("worn_" + avatar, os.path.join(d, a["texture"]), a["tint"]),
+                          bpy.context.scene.collection)
+        ob.parent = k.root
+        ob.location = at
+        ob.scale = scale if isinstance(scale, tuple) else (scale,) * 3
+        ob.rotation_euler = tuple(math.radians(v) for v in rot)
+
+
+def _decal(k, face, c, r, w, flat=False, dz=0.0, turn=0.0):
+    """A character face (assets/generated/faces) wrapped onto the +y side of an ellipsoid (centre c, radii r)."""
+    import os
+    n, vs, fs = 14, [], []
+    ct, st = math.cos(math.radians(turn)), math.sin(math.radians(turn))
+    for i in range(n + 1):
+        for j in range(n + 1):
+            x, z = w * (i / n - 0.5), w * (j / n - 0.5) + dz
+            u = min(0.93, (x / r[0]) ** 2 + (z / r[2]) ** 2)
+            y = r[1] + 0.03 if flat else r[1] * math.sqrt(1 - u) + 0.05
+            vs.append((c[0] + x * ct - y * st, c[1] + x * st + y * ct, c[2] + z))
+    for i in range(n):
+        for j in range(n):
+            a = i * (n + 1) + j
+            fs.append((a, a + n + 1, a + n + 2, a + 1))
+    me = bpy.data.meshes.new("decal")
+    me.from_pydata(vs, [], fs)
+    uv = me.uv_layers.new(name="UVMap")
+    for lp in me.loops:
+        i, j = divmod(lp.vertex_index, n + 1)
+        uv.data[lp.index].uv = (1 - i / n, j / n)
+    for p in me.polygons:
+        p.use_smooth = True
+    m = bpy.data.materials.new("decal_" + face)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = 0.6
+    t = nt.nodes.new("ShaderNodeTexImage")
+    t.image = bpy.data.images.load(os.path.join(S.ROOT, "assets", "generated", "faces", face + ".png"), check_existing=True)
+    t.extension = "CLIP"
+    nt.links.new(t.outputs["Color"], b.inputs["Base Color"])
+    nt.links.new(t.outputs["Alpha"], b.inputs["Alpha"])
+    for attr, val in (("surface_render_method", "DITHERED"), ("blend_method", "HASHED")):
+        try:
+            setattr(m, attr, val)
+        except Exception:
+            pass
+    me.materials.append(m)
+    ob = bpy.data.objects.new("decal", me)
+    bpy.context.scene.collection.objects.link(ob)
+    ob.parent = k.root
+    ob.visible_shadow = False
+
+
+def _cookie_kid(k, face):
+    k.cyl(1.5, 0.5, (0, 0, 1.5), "#c98a4b", rot=(90, 0, 0), sides=36, bevel=0.14)
+    rng = random.Random(8)
+    for i in range(15):
+        a = i * 2.4
+        k.sphere(rng.uniform(0.13, 0.2), (1.3 * math.cos(a), 0.26, 1.5 + 1.3 * math.sin(a)), "#3b2314", scale=(1, 0.5, 1))
+    _decal(k, face, (0, 0, 1.45), (1.5, 0.26, 1.5), 1.9, flat=True)
+    for sx in (-1, 1):
+        k.torus(0.4, 0.045, (sx * 0.31, 0.42, 1.52), "#1d4ed8", rot=(90, 0, 0))                    # smart glasses
+    k.cyl(0.62, 0.3, (0, 0, 3.05), "#1f2937", sides=20)                                            # graduation cap
+    k.box((1.9, 1.9, 0.1), (0, 0, 3.25), "#1f2937", rot=(14, 0, 20))
+    k.box((0.07, 0.07, 0.8), (0.95, 0.5, 2.95), "#facc15", bevel=0.0)
+
+
+def _potato_kid(k, face):
+    k.sphere(1.0, (0, 0, 1.45), "#c79a5b", scale=(1.22, 0.95, 1.4), rough=0.85)
+    k.sphere(0.8, (0.35, 0, 0.95), "#c79a5b", scale=(1.25, 0.95, 1.1), rough=0.85)
+    for x, z in ((-0.85, 0.75), (0.9, 0.55), (0.2, 0.4), (-0.4, 0.5), (1.05, 1.3)):
+        k.sphere(0.1, (x, 0.95 * math.sqrt(max(0.05, 1 - (x / 1.25) ** 2 - ((z - 1.45) / 1.45) ** 2)), z), "#8a6231", scale=(1.3, 0.6, 0.8))
+    _decal(k, face, (0, 0, 1.45), (1.22, 0.97, 1.4), 1.75, dz=0.2)
+    _worn(k, "theo", (0, 0, 2.05), (1.45, 1.3, 1.2), zmin=-0.25, only="hair")
+    for sx in (-1, 1):
+        k.box((0.28, 0.45, 0.35), (sx * 0.5, 0.35, 0.12), "#a87a41", bevel=0.08)
+
+
+def _gourd(k, face, turn=0.0, c=1.6):
+    """Mia as a pumpkin: ribs, stem, her hair and face. Centre at z = c."""
+    for i in range(12):
+        a = math.radians(i * 30 + 15)
+        k.sphere(1.0, (0.62 * math.cos(a), 0.62 * math.sin(a), c), "#f97316" if i % 2 else "#fb8424", scale=(0.95, 0.95, 1.52), rough=0.45)
+    k.cyl(0.24, 0.8, (0, -0.05, c + 1.75), "#4d7c0f", r2=0.16, rot=(8, 10, 0), sides=10)
+    k.sphere(0.4, (0.5, 0.1, c + 1.55), "#65a30d", scale=(1.3, 0.8, 0.2))
+    _decal(k, face, (0, 0, c), (1.56, 1.56, 1.52), 2.0, turn=turn)
+    _worn(k, "mia", (0, 0, c + 0.55), (2.3, 2.3, 1.5), rot=(0, 0, turn), zmin=-0.75)
+
+
+def _pumpkin_kid(k, face):
+    _gourd(k, face)
+
+
+def _wheel_kid(k, face):
+    """The same pumpkin, centre at the origin and face on +x: with yaw 90, `pitch` rolls it sideways like a wheel."""
+    _gourd(k, face, turn=-90.0, c=0.0)
+
+
+def _chicken_kid(k, face):
+    w = "#f8fafc"
+    k.sphere(1.05, (0, -0.15, 1.35), w, scale=(1, 1.15, 0.9))
+    k.sphere(0.8, (0, 0.35, 2.55), w, scale=(1, 0.95, 1))
+    for i in range(3):
+        k.sphere(0.34, (0, -1.25 - 0.1 * i, 1.75 + 0.28 * i), w, scale=(0.5, 0.7, 1.4))
+    for sx in (-1, 1):
+        k.sphere(0.6, (sx * 1.0, -0.1, 1.45), "#e2e8f0", scale=(0.35, 1.1, 0.8))
+        k.cyl(0.09, 0.6, (sx * 0.42, 0.05, 0.3), "#f59e0b", sides=10)
+        k.box((0.5, 0.65, 0.1), (sx * 0.42, 0.25, 0.05), "#f59e0b")
+    _decal(k, face, (0, 0.35, 2.55), (0.8, 0.78, 0.8), 1.15, dz=0.02)
+    k.cyl(0.2, 0.5, (0, 1.32, 2.42), "#f59e0b", rot=(-90, 0, 0), r2=0.02, sides=12, bevel=0.0)       # beak
+    k.sphere(0.17, (0, 1.12, 2.1), "#dc2626", scale=(0.8, 0.7, 1.3))
+    _worn(k, "ben", (0, 0.35, 2.6), 1.3, zmin=-0.28)
+    for i, y in enumerate((0.75, 0.4, 0.05)):
+        k.sphere(0.26, (0, y, 3.75 + (0.1 if i == 1 else 0)), "#dc2626", scale=(0.5, 0.8, 1.2))      # comb
+
+
+def _shrimp_kid(k, face):
+    """Andy as a shrimp: big face, beanie, curled pink body."""
+    cols = ("#fb8a72", "#ffb09c")
+    for i in range(8):
+        a = math.radians(70 - i * 34)
+        r = 0.62 - i * 0.05
+        k.sphere(r, (0.62 + 0.78 * math.cos(a) - 0.1, -0.1, 1.0 + 0.8 * math.sin(a)), cols[i % 2], scale=(1, 0.9, 1), rough=0.35)
+    for sx in (-1, 0, 1):
+        k.box((0.24, 0.14, 0.62), (-0.42 + sx * 0.2, -0.1, 0.62 - abs(sx) * 0.08), "#f43f5e", rot=(0, 180 + sx * 32, 0), bevel=0.04)
+    k.sphere(0.85, (0, 0.1, 1.95), cols[0], scale=(1, 0.95, 0.95), rough=0.35)
+    _decal(k, face, (0, 0.1, 1.95), (0.85, 0.82, 0.82), 1.25, dz=-0.04)
+    _worn(k, "red", (0, 0.1, 2.0), 1.32, zmin=-0.2)
+    for sx in (-1, 1):
+        k.cyl(0.035, 1.3, (sx * 1.05, 0.5, 2.3), "#e11d48", rot=(-15, sx * 55, 0), sides=6, bevel=0.0)  # feelers
+        k.cyl(0.07, 0.5, (sx * 0.85, 0.35, 1.25), "#fb8a72", rot=(0, sx * 120, 0), sides=8, bevel=0.0)  # tiny arms
+
+
+def _world_kid(k, face):
+    """Andy as the whole world: a globe with his face and beanie."""
+    R, c = 1.7, 1.7
+    k.sphere(R, (0, 0, c), "#2f8fe6", rough=0.35)
+    rng = random.Random(12)
+    for az, el, r in ((52, 30, 0.75), (66, -8, 0.62), (48, -36, 0.7), (-54, 22, 0.7), (-64, -14, 0.75), (-45, -42, 0.6), (0, -52, 0.62),
+                      (110, 10, 0.9), (-115, 5, 0.95), (170, 20, 1.0), (180, -30, 0.8)):
+        for _ in range(4):
+            a, e = math.radians(az + rng.uniform(-11, 11)), math.radians(el + rng.uniform(-11, 11))
+            n = (math.sin(a) * math.cos(e), math.cos(a) * math.cos(e), math.sin(e))
+            q = r * rng.uniform(0.55, 0.8)
+            k.sphere(q, tuple(v * (R + 0.045 - q * 0.985) + (c if i == 2 else 0) for i, v in enumerate(n)), "#46b34a", rough=0.7)
+    _decal(k, face, (0, 0, c), (R + 0.03, R + 0.03, R + 0.03), 2.1, dz=0.05)
+    _worn(k, "red", (0, 0, c + 0.55), (2.5, 2.35, 1.75), zmin=0.0)
+
+
+KIDS = {"kid_%s_%s" % (n, f): (lambda k, fn=fn, f=f: fn(k, f)) for n, fn, fs in (
+    ("cookie", _cookie_kid, "shock"), ("potato", _potato_kid, "shock"), ("pumpkin", _pumpkin_kid, "shock joy"), ("wheel", _wheel_kid, "dizzy joy"),
+    ("chicken", _chicken_kid, "shock"), ("shrimp", _shrimp_kid, "shock scream sad grin"), ("world", _world_kid, "shock furious talk"))
+    for f in fs.split()}
+
+
+def _egg_big(k):
+    """A fresh egg."""
+    k.sphere(0.5, (0, 0, 0.62), "#fff4df", scale=(1, 1, 1.28), rough=0.3)
+
+
+def _fishbowl(k):
+    """A round goldfish bowl with water, gravel and a little castle (see-through)."""
+    k.cyl(1.0, 0.14, (0, 0, 0.07), "#94a3b8")
+    gl = k.sphere(1.62, (0, 0, 1.4), "#e8f7ff", scale=(1, 1, 0.86))
+    gl.data.materials[0] = _glass(0.1)
+    wt = k.sphere(1.52, (0, 0, 1.36), "#38bdf8", scale=(1, 1, 0.8))
+    m = S.mat("prop_bowl_water", "#38bdf8", 0.05, 0.0, 0.8)
+    m.node_tree.nodes["Principled BSDF"].inputs["Alpha"].default_value = 0.2
+    for attr, val in (("surface_render_method", "BLENDED"), ("blend_method", "BLEND")):
+        try:
+            setattr(m, attr, val)
+        except Exception:
+            pass
+    wt.data.materials[0] = m
+    k.torus(1.0, 0.08, (0, 0, 2.55), "#dff3ff")
+    rng = random.Random(4)
+    for _ in range(40):
+        a, r = rng.uniform(0, 6.283), rng.random() ** 0.5
+        k.sphere(0.12, (1.0 * r * math.cos(a), 1.0 * r * math.sin(a), 0.3), rng.choice(("#f472b6", "#facc15", "#a78bfa")))
+
+
+def _splash_drops(k):
+    """A crown of water flying up."""
+    rng = random.Random(6)
+    for i in range(34):
+        a, h = rng.uniform(0, 6.283), rng.uniform(0.2, 3.2)
+        r = 0.9 + 0.45 * h + rng.uniform(-0.2, 0.2)
+        k.sphere(rng.uniform(0.1, 0.24), (r * math.cos(a), r * math.sin(a) * 0.7, h), "#7dd3fc", scale=(0.85, 0.85, 1.4), rough=0.1, emit=0.35)
+
+
+def _headphones(k):
+    """Big blue headphones (hand-holdable)."""
+    for i in range(16):
+        a0, a1 = math.pi * i / 16, math.pi * (i + 1) / 16
+        am = (a0 + a1) / 2
+        k.cyl(0.09, 0.21, (0.85 * math.cos(am), 0, 0.5 + 1.1 * math.sin(am)), "#0ea5e9", rot=(0, -math.degrees(am), 0), sides=10, bevel=0.0)
+    for sx in (-1, 1):
+        k.sphere(0.4, (sx * 0.82, 0, 0.45), "#0ea5e9", scale=(0.55, 1, 1))
+        k.sphere(0.22, (sx * 1.02, 0, 0.45), "#ffffff", scale=(0.5, 1, 1))
+
+
+def _star_field(k):
+    """A wall of stars (put it far behind)."""
+    rng = random.Random(9)
+    for _ in range(150):
+        k.sphere(rng.choice((0.1, 0.14, 0.24)), (rng.uniform(-30, 30), rng.uniform(-1, 1), rng.uniform(-30, 30)), "#fef9c3", emit=2.5)
+
+
+KIDS.update(egg_big=_egg_big, fishbowl=_fishbowl, splash_drops=_splash_drops, headphones=_headphones, star_field=_star_field)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "school_desk controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "cake balloons candy_pile candy_mound candy_scatter candy_bag broccoli_pile lollipop crayon_broken swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "pudding pudding_cups homework_stack school_bell statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon car_keys alarm_clock umbrella gingerbread tv_news xmas_lights present present_green present_blue present_big present_pile snow_globe snow_globe_shaken snow_globe_cousin snow_globe_giant wall_shelf side_table elf_doll elf_doll_jake elf_doll_andy elf_doll_falling cookie_plate cookie_plate_empty crumbs_floor chimney fries_mountain pizza_plate light_switch light_switch_off shadow_pool window_sun apple apple_bitten apple_alive apple_cursed order_pages order_three cookie_giant hairnet tray_plain hot_pup fan_desk heap_fries heap_pizza heap_trays floor_slab").split()}
+
+BUILDERS.update(KIDS)
 
 
 def build(name, parent=None):

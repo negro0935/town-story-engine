@@ -118,7 +118,7 @@ def _at(b, v, T0):
     """'wN[+-x]' or seconds-from-beat-start -> segment-local seconds (under one frame snaps to 0: a face or pose set
     at the start must already be there on the first picture)."""
     t = _at_raw(b, v, T0)
-    return 0.0 if t < 1.0 / FPS else t
+    return 0.0 if t < 1.0 / FPS else round(t * FPS) / FPS     # whole pictures: a swap (hide + show) never blinks
 
 
 def _at_raw(b, v, T0):
@@ -890,6 +890,9 @@ def build_beat(plan, i):
         elif verb in ("shrink", "grow"):             # {"to": 0.35 (size, 1 = normal), "dur"}: whole body
             if not getattr(a, "scale_keys", None):
                 a.scale_keys = [(0.0, 1.0, 0.0)]
+            if t <= 0 and d.get("dur", 0.6) <= 0.01:       # already that size on the first picture
+                a.scale_keys = [(0.0, float(d.get("to", 1.0)), 0.0)]
+                continue
             a.scale_keys.append((t, float(d.get("to", 0.35 if verb == "shrink" else 1.0)), d.get("dur", 0.6)))
             S.effect(t, "sfx", name="sparkle" if verb == "grow" else "whoosh", gain=0.5)
         elif verb == "burp":                         # {"size": "small" | "normal" | "big"}: chest out, head back, BURP
