@@ -1,0 +1,3403 @@
+{
+ "cast": {
+  "andy": "red",
+  "kai": "kai",
+  "jax": "jax",
+  "mia": "mia",
+  "ben": "ben",
+  "ivy": "ivy",
+  "mom": "mom",
+  "grandma": "grandma"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you ghost a friend, you turn into a real ghost.",
+   "set": "school_front",
+   "life": [
+    0,
+    2
+   ],
+   "place": {
+    "jax": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      1.0
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "turkey",
+     "at": "w5",
+     "id": "h0"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GHOSTED!",
+     "color": "#a78bfa",
+     "show": "w5",
+     "z": 8.6,
+     "pos": [
+      0,
+      1.0,
+      7.2
+     ],
+     "size": 0.9
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "h0",
+     "style": "ghost:beanie:#2563eb",
+     "at": "jax",
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "show": "w5",
+     "trail": "jax",
+     "z_keys": [
+      [
+       "w5",
+       0.4
+      ],
+      [
+       "w5+0.6",
+       1.6
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.7
+    ],
+    [
+     "boing",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Jax left his best friend on read.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     -3.0,
+     0.5,
+     25
+    ],
+    "ben": [
+     3.0,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SEEN",
+     "color": "#94a3b8",
+     "show": "w6",
+     "z": 8.6,
+     "over": "ben",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "j2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "j2",
+     "style": "ghost:beanie:#2563eb",
+     "at": "jax",
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Ghost.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "j3",
+     "style": "ghost:beanie:#2563eb",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": 3.2,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mia skipped her best friend's birthday party.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ivy": [
+     2.4,
+     0.5,
+     -20
+    ],
+    "mia": [
+     -2.0,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mia",
+     "do": "walk",
+     "at": 0.1,
+     "to": [
+      -7,
+      0.5
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cake",
+     "name": "cake",
+     "pos": [
+      3.0,
+      2.2,
+      0
+     ]
+    },
+    {
+     "prop": "balloons",
+     "name": "bal",
+     "pos": [
+      4.4,
+      -0.6,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ivy",
+      "prop:cake"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "m5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m5",
+     "style": "ghost:bow:#facc15",
+     "at": "mia",
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now she haunts the cafeteria.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "ben": [
+     3.4,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hands_on_face"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m6",
+     "style": "ghost:bow:#facc15",
+     "at": [
+      -4,
+      0.5,
+      60
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "walk": [
+      [
+       0.1,
+       -0.6,
+       0.8
+      ]
+     ],
+     "speed": 4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      {
+       "x": -0.6,
+       "y": 0.8,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And only ghosts can see other ghosts.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     2,
+     -4.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -6,
+      -4.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "j7",
+     "style": "ghost:beanie:#2563eb",
+     "at": [
+      -2.4,
+      0.8,
+      25
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "m7",
+     "style": "ghost:bow:#facc15",
+     "at": [
+      2.4,
+      0.8,
+      -25
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "pecks": [
+      "w4"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "HI!",
+     "color": "#a78bfa",
+     "show": "w4",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.8,
+      6.6
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.8,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I answer every message.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "SENT",
+     "color": "#22c55e",
+     "show": "w4",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Even the boring ones.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "bored"
+    }
+   ],
+   "signs": [
+    {
+     "text": "ok.",
+     "color": "#94a3b8",
+     "show": 0.05,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Even Grandma's.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GRANDMA: HI DEAR",
+     "color": "#a78bfa",
+     "show": 0.05,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "My best friend is Kai.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.9,
+     0.5,
+     30
+    ],
+    "kai": [
+     1.9,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "high_five",
+     "at": "w4",
+     "to": "kai"
+    }
+   ],
+   "signs": [
+    {
+     "text": "KAI",
+     "color": "#f59e0b",
+     "show": "w4",
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "We text every single day.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.8,
+     0.5,
+     15
+    ],
+    "kai": [
+     1.8,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.4
+    ],
+    [
+     "ding",
+     "w3",
+     0.4
+    ]
+   ],
+   "signs": [
+    {
+     "text": "365 DAYS",
+     "color": "#22c55e",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      7.4
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But here's the part nobody remembers.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "think",
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A ghost only turns back if the friend they ghosted hugs them.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "ben": [
+     -4.5,
+     0.5,
+     90
+    ],
+    "jax": [
+     1.0,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0.1,
+     "to": [
+      -1.4,
+      0.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "unturkey",
+     "at": "w4",
+     "id": "g14"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "hug",
+     "at": "w10",
+     "to": "jax"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g14",
+     "style": "ghost:beanie:#2563eb",
+     "at": [
+      1.0,
+      0.5,
+      -60
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "hide": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.7
+    ],
+    [
+     "boing",
+     "w4",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -0.2,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "Then on Friday night, my phone died.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_dark",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0%",
+     "color": "#ef4444",
+     "show": "w6",
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.3
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Kai texted me ten times.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 TEXTS",
+     "color": "#f59e0b",
+     "show": "w3",
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Andy?\"",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANDY?",
+     "color": "#3b82f6",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Andy???\"",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANDY???",
+     "color": "#3b82f6",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "\"Hello?\"",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "night_soft",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "HELLO?",
+     "color": "#3b82f6",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.02,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "I never saw them.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_dark",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    }
+   ],
+   "signs": [
+    {
+     "text": "Zzz",
+     "color": "#a78bfa",
+     "show": 0.02,
+     "z": 8.6,
+     "over": "andy",
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The next morning, I woke up floating over my bed.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "fly",
+     "at": 0,
+     "h": 2.5
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flying": {
+    "andy": 2.5
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "turkey",
+     "at": 0.05,
+     "id": "a22"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a22",
+     "style": "ghost:beanie:#dc2626",
+     "at": "andy",
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 2.5,
+     "show": 0.05
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ],
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Ghost.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a23",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 2.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": 4.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My mom walked right through me.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -6,
+     -1.8,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      6,
+      -1.8
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a24",
+     "style": "ghost:sad:beanie:#dc2626",
+     "at": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    }
+   ],
+   "not_shown": {
+    "through": "Mom walks straight through ghost Andy"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My dog barked at the ceiling.",
+   "set": "bedroom",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "dog",
+     "style": "dog",
+     "at": [
+      0.6,
+      1.2,
+      -15
+     ],
+     "scale": 0.8,
+     "pecks": [
+      "w2",
+      "w5"
+     ]
+    },
+    {
+     "id": "a25",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -1.6,
+      -1.0,
+      20
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 4.0
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.5
+    ],
+    [
+     "boing",
+     "w5",
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "WOOF!",
+     "color": "#f59e0b",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      0.6,
+      1.2,
+      4.2
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -0.4,
+      "y": 0.2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 3.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I flew straight to Kai's house.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a26",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -12,
+      0,
+      -90
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 1.5,
+     "walk": [
+      [
+       0.05,
+       2,
+       0
+      ]
+     ],
+     "speed": 9
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -1,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "flew": "ghost Andy zooms across the sky"
+   }
+  },
+  {
+   "text": "I yelled his name.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     1.6,
+     0.8,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a27",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -1.8,
+      0.5,
+      30
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "pecks": [
+      "w1",
+      "w3"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "KAI!!",
+     "color": "#dc2626",
+     "show": "w1",
+     "z": 8.6,
+     "pos": [
+      -1.8,
+      0.5,
+      6.6
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      {
+       "x": -1.8,
+       "y": 0.5,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He couldn't hear me.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "hear": "Kai doesn't react at all"
+   }
+  },
+  {
+   "text": "He couldn't see me.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     1.4,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a29",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -1.4,
+      1.4,
+      20
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "pecks": [
+      0.1,
+      0.35
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      {
+       "x": -1.4,
+       "y": 1.4,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "see": "ghost Andy bobs right next to Kai; he doesn't look"
+   }
+  },
+  {
+   "text": "He just sat in his driveway, staring at his phone.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "pos": [
+      0,
+      -0.3,
+      0
+     ],
+     "size": [
+      3.2,
+      1.6,
+      1.0
+     ],
+     "color": "#cbd5e1"
+    }
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "sit",
+     "at": 0,
+     "on": "step"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": 2.0,
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "kai",
+     "size": "close",
+     "height": 2.0,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I flew to school.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a31",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -12,
+      0,
+      -90
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 1.5,
+     "walk": [
+      [
+       0.05,
+       2,
+       0
+      ]
+     ],
+     "speed": 12
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -1,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 3.0,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "flew": "ghost Andy zooms across the sky"
+   }
+  },
+  {
+   "text": "I knocked his lunch tray off the table.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "kai": [
+     1.0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -0.6,
+      1.8,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -0.6,
+       1.8,
+       0,
+       2.5,
+       0,
+       1
+      ],
+      [
+       "w5",
+       -0.6,
+       1.8,
+       0,
+       2.5,
+       0,
+       1
+      ],
+      [
+       "w5+0.35",
+       -1.8,
+       2.6,
+       80,
+       0.05,
+       70,
+       1
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a32",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -2.6,
+      0.6,
+      40
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5+0.35",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "prop:tray",
+      {
+       "x": -2.6,
+       "y": 0.6,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "table": "the tray slides off and hits the floor"
+   }
+  },
+  {
+   "text": "He thought it was the wind.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "shrug",
+     "face": "confused"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "a34",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w2",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w2",
+     [
+      0,
+      0.5,
+      5.2
+     ],
+     4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": 3.2,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Kai thought I ghosted him.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    1
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANDY GHOSTED ME",
+     "color": "#a78bfa",
+     "show": "w3",
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So he stopped answering everybody.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     -3.6,
+     0.5,
+     30
+    ],
+    "mia": [
+     3.6,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w2",
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "wave",
+     "at": 0.1
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "KAI?",
+     "color": "#3b82f6",
+     "show": 0.1,
+     "z": 8.6,
+     "over": "ben",
+     "size": 0.45
+    },
+    {
+     "text": "KAI?",
+     "color": "#3b82f6",
+     "show": "w3",
+     "z": 8.6,
+     "over": "mia",
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "kai",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And if he kept it up, he'd turn into a ghost too.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     1.4,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a37",
+     "style": "ghost:sad:beanie:#dc2626",
+     "at": [
+      -1.6,
+      0.6,
+      30
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "GHOST SOON?",
+     "color": "#a78bfa",
+     "show": "w10",
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      {
+       "x": -1.6,
+       "y": 0.6,
+       "yaw": 0
+      }
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "turn": "the sign warns he could turn into a ghost"
+   }
+  },
+  {
+   "text": "Maybe that wasn't so bad.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a38",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w2",
+     [
+      0,
+      0.5,
+      5.2
+     ],
+     3
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": 3.2,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Because ghosts can see other ghosts.",
+   "set": "baseplate",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a39",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -2.4,
+      0.6,
+      25
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "pecks": [
+      "w3"
+     ]
+    },
+    {
+     "id": "j39",
+     "style": "ghost:beanie:#2563eb",
+     "at": [
+      2.4,
+      0.6,
+      -25
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "HI!",
+     "color": "#a78bfa",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.6,
+      6.6
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.6,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I waited on his driveway all day.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a40",
+     "style": "ghost:sad:beanie:#dc2626",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "9 AM",
+     "color": "#facc15",
+     "show": 0.05,
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      6.4
+     ],
+     "size": 0.5
+    },
+    {
+     "text": "5 PM",
+     "color": "#f97316",
+     "show": "w6",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      6.4
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "At sunset, Kai poofed into a ghost.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": "w3",
+     "id": "k41"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "k41",
+     "style": "ghost:cap:#f59e0b",
+     "at": "kai",
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "show": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ],
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "He looked up.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "k42",
+     "style": "ghost:cap:#f59e0b",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "z_keys": [
+      [
+       0,
+       0.4
+      ],
+      [
+       "w1",
+       0.9
+      ]
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": 3.2,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "looked": "ghost Kai floats up and looks at the camera"
+   }
+  },
+  {
+   "text": "\"Andy?\"",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "k43",
+     "style": "ghost:cap:#f59e0b",
+     "at": [
+      1.6,
+      0.5,
+      -30
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    },
+    {
+     "id": "a43",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -1.6,
+      0.5,
+      30
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANDY?",
+     "color": "#f59e0b",
+     "show": 0.02,
+     "z": 8.6,
+     "pos": [
+      1.6,
+      0.5,
+      6.4
+     ],
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.6,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I floated over and hugged him.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "k44",
+     "style": "ghost:cap:#f59e0b",
+     "at": [
+      1.2,
+      0.5,
+      -60
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    },
+    {
+     "id": "a44",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -3.5,
+      0.5,
+      60
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "walk": [
+      [
+       0.05,
+       -0.6,
+       0.5
+      ]
+     ],
+     "speed": 4
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w4",
+     [
+      0.3,
+      0.5,
+      4.5
+     ],
+     4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.6,
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "hugged": "the two ghosts float together into a hug"
+   }
+  },
+  {
+   "text": "He hugged me back.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "k45",
+     "style": "ghost:cap:#f59e0b",
+     "at": [
+      0.8,
+      0.5,
+      -70
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    },
+    {
+     "id": "a45",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -0.8,
+      0.5,
+      70
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     [
+      0,
+      0.5,
+      4.5
+     ],
+     4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.6,
+     "az": -20
+    }
+   ],
+   "not_shown": {
+    "hugged": "the two ghosts hold together in a hug"
+   }
+  },
+  {
+   "text": "Poof.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "place": {
+    "kai": [
+     1.8,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "unturkey",
+     "at": 0.03,
+     "id": "k46"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0.03,
+     "face": "shock"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "k46",
+     "style": "ghost:cap:#f59e0b",
+     "at": [
+      1.8,
+      0.5,
+      -30
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "hide": 0.03
+    },
+    {
+     "id": "a46",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -1.8,
+      0.5,
+      30
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.03,
+     0.7
+    ],
+    [
+     "boing",
+     0.03,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": 2.4,
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "place": {
+    "kai": [
+     1.8,
+     0.5,
+     -30
+    ],
+    "andy": [
+     -1.8,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "unturkey",
+     "at": 0.03,
+     "id": "a47"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0.03,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "a47",
+     "style": "ghost:beanie:#dc2626",
+     "at": [
+      -1.8,
+      0.5,
+      30
+     ],
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "hide": 0.03
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.03,
+     0.7
+    ],
+    [
+     "boing",
+     0.03,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "We were kids again.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "place": {
+    "andy": [
+     -2.3,
+     0.5,
+     30
+    ],
+    "kai": [
+     2.3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Now we text every five minutes.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -1.8,
+     0.5,
+     15
+    ],
+    "kai": [
+     1.8,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.4
+    ],
+    [
+     "ding",
+     "w3",
+     0.4
+    ],
+    [
+     "ding",
+     "w5",
+     0.4
+    ]
+   ],
+   "signs": [
+    {
+     "text": "NEW MESSAGE x99",
+     "color": "#22c55e",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      0,
+      0.5,
+      7.4
+     ],
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Even the boring ones.",
+   "set": "school_front",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "bored"
+    }
+   ],
+   "signs": [
+    {
+     "text": "k",
+     "color": "#94a3b8",
+     "show": 0.05,
+     "z": 8.6,
+     "over": "kai",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And Grandma?",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She still hasn't answered anybody.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "999 UNREAD",
+     "color": "#ef4444",
+     "show": "w3",
+     "z": 8.6,
+     "over": "grandma",
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.4
+    ],
+    [
+     "ding",
+     "w3",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "turkey",
+     "at": 0.03,
+     "id": "g53"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g53",
+     "style": "ghost:bow:#a78bfa",
+     "at": "grandma",
+     "scale": 0.9,
+     "hover": 0.3,
+     "z": 0.4,
+     "show": 0.03
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.03,
+     0.7
+    ],
+    [
+     "boing",
+     0.03,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ],
+ "belly": false
+}

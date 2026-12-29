@@ -1,0 +1,15 @@
+{
+ "use": "empty white nothing: the world has vanished (put a floor_slab under anyone standing)",
+ "look": "void",
+ "surface": "tile",
+ "ambience": null,
+ "stage": [
+  -20,
+  -20,
+  20,
+  20
+ ],
+ "regions": [],
+ "lanes": [],
+ "spots": []
+}

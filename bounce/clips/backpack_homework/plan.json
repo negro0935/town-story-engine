@@ -1,0 +1,2423 @@
+{
+ "cast": {
+  "andy": "red",
+  "ben": "ben",
+  "kai": "kai",
+  "teacher": "teacher",
+  "lily": "lily",
+  "zoe": "zoe",
+  "milo": "milo"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you skip your homework, your backpack eats you.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "shrink",
+     "at": "w10",
+     "to": 0.03,
+     "dur": 0.25
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m0",
+     "at": [
+      -12,
+      -1.0,
+      -90
+     ],
+     "style": "backpack",
+     "scale": 1.1,
+     "walk": [
+      [
+       0,
+       -3.8,
+       -1.0
+      ]
+     ],
+     "speed": 8,
+     "pecks": [
+      "w10"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w10",
+     0.6
+    ],
+    [
+     "pop",
+     "w10",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Ben skipped his math homework.",
+   "set": "classroom",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Chomp!",
+   "set": "classroom",
+   "place": {
+    "ben": [
+     -1.6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "shrink",
+     "at": 0.15,
+     "to": 0.03,
+     "dur": 0.25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "b1",
+     "at": [
+      2.4,
+      0.5,
+      50
+     ],
+     "style": "backpack:#16a34a",
+     "scale": 1.1,
+     "pecks": [
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.15,
+     0.6
+    ],
+    [
+     "pop",
+     0.15,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "His backpack swallowed him whole.",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "b1",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "backpack:#16a34a",
+     "scale": 1.1,
+     "pecks": [
+      "w1",
+      "w3"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Now his backpack walks to school without him.",
+   "set": "school_front",
+   "place": {},
+   "do": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "b1",
+     "at": [
+      -9,
+      0.5,
+      -90
+     ],
+     "style": "backpack:#16a34a",
+     "scale": 0.8,
+     "walk": [
+      [
+       0,
+       4,
+       0.5
+      ]
+     ],
+     "speed": 4
+    }
+   ]
+  },
+  {
+   "text": "I'm Andy, and I always do my homework.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": "w3",
+     "item": "homework"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "But last night, I got a new video game.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Just one more level, I told myself.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Then it was midnight.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "nl",
+     "pos": [
+      3,
+      -1.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "My homework was still blank.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My backpack opened one eye.",
+   "set": "bedroom",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "z",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "backpack:sleep",
+     "scale": 0.6,
+     "hide": "w3"
+    },
+    {
+     "id": "e",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "backpack",
+     "scale": 0.6,
+     "show": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "In the morning, my backpack was growling.",
+   "set": "bedroom",
+   "place": {
+    "andy": [
+     -2.6,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "andy",
+     "do": "backwards",
+     "at": "w4",
+     "dist": 1.2,
+     "dur": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": {
+      "x": 1.5,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      2.8,
+      0.5,
+      30
+     ],
+     "style": "backpack",
+     "scale": 0.8,
+     "pecks": [
+      "w5",
+      "w6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.4
+    ],
+    [
+     "thud",
+     "w6",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "It had fangs.",
+   "set": "bedroom",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "backpack",
+     "scale": 0.8,
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "I walked to school super slowly.",
+   "set": "school_front",
+   "place": {
+    "andy": [
+     -4,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      -9.5,
+      -1.0,
+      -90
+     ],
+     "style": "backpack",
+     "scale": 0.8,
+     "walk": [
+      [
+       0.3,
+       -1.5,
+       -1.0
+      ]
+     ],
+     "speed": 4.5
+    }
+   ]
+  },
+  {
+   "text": "It kept licking its lips.",
+   "set": "school_front",
+   "place": {},
+   "do": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "backpack",
+     "scale": 0.8,
+     "pecks": [
+      "w1",
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The teacher said, \"Hand in your homework, please.\"",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "teacher",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Everyone handed theirs in.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ],
+    "lily": [
+     -4.6,
+     0.5,
+     20
+    ],
+    "zoe": [
+     4.6,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward",
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward",
+     "face": "happy"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "lily",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "handed": "kids hold their homework out to the teacher"
+   }
+  },
+  {
+   "text": "Except me.",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The whole class gasped.",
+   "set": "classroom",
+   "place": {
+    "lily": [
+     -4.6,
+     0.5,
+     0
+    ],
+    "milo": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     4.6,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "milo",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My backpack opened its mouth.",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     -2.6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w2",
+     "on": {
+      "x": 1.2,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      2.8,
+      0.5,
+      30
+     ],
+     "style": "backpack",
+     "scale": 1.1,
+     "pecks": [
+      "w3",
+      "w4"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "I ran.",
+   "set": "school_hall",
+   "place": {
+    "andy": [
+     -9,
+     0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      8,
+      0
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "It chased me down the hall.",
+   "set": "school_hall",
+   "place": {
+    "andy": [
+     -6,
+     0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      10,
+      0
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      -13,
+      -1.5,
+      -90
+     ],
+     "style": "backpack",
+     "scale": 1.1,
+     "walk": [
+      [
+       0,
+       4,
+       -1.5
+      ]
+     ],
+     "speed": 8
+    }
+   ]
+  },
+  {
+   "text": "It chased me across the playground.",
+   "set": "playground",
+   "place": {
+    "andy": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1,
+      0.5
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    }
+   ],
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      -15,
+      -1.0,
+      -90
+     ],
+     "style": "backpack",
+     "scale": 1.1,
+     "walk": [
+      [
+       0,
+       -4,
+       -1.0
+      ]
+     ],
+     "speed": 8
+    }
+   ]
+  },
+  {
+   "text": "It ate a soccer ball on the way.",
+   "set": "playground",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -1,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      1.2,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      -6,
+      0.5,
+      -90
+     ],
+     "style": "backpack",
+     "scale": 1.1,
+     "walk": [
+      [
+       0,
+       -1.6,
+       0.5
+      ]
+     ],
+     "speed": 5,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.6
+    ],
+    [
+     "pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "not_shown": {
+    "ate": "the backpack chomps the ball"
+   }
+  },
+  {
+   "text": "I hid behind the slide.",
+   "set": "playground",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy",
+      "prop:slide"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      3.5,
+      0.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I could hear it sniffing for me.",
+   "set": "playground",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      -5,
+      0.5,
+      -90
+     ],
+     "style": "backpack",
+     "scale": 1.1,
+     "walk": [
+      [
+       0,
+       2,
+       0.5
+      ]
+     ],
+     "speed": 3,
+     "pecks": [
+      "w2",
+      "w4",
+      "w6"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then I had an idea.",
+   "set": "playground",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      8
+     ]
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "I grabbed a marker and wrote as fast as I could.",
+   "set": "playground",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "andy",
+     "do": "loop",
+     "at": "w4",
+     "kind": "scrub"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Two plus two is four.",
+   "set": "classroom",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "andy",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      -6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Done!",
+   "set": "playground",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day",
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "I fed the homework to my backpack.",
+   "set": "playground",
+   "place": {
+    "andy": [
+     -2.6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      2.8,
+      0.5,
+      30
+     ],
+     "style": "backpack",
+     "scale": 1.1,
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.6
+    ],
+    [
+     "pop",
+     "w5",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "It burped and fell asleep.",
+   "set": "playground",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "e",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "backpack",
+     "scale": 1.1,
+     "pecks": [
+      0.1
+     ],
+     "hide": "w2"
+    },
+    {
+     "id": "z",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "backpack:sleep",
+     "scale": 1.1,
+     "show": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "fall",
+     0.1,
+     0.5
+    ],
+    [
+     "sad",
+     "w3",
+     0.3
+    ]
+   ],
+   "not_shown": {
+    "asleep": "the backpack's eyes close",
+    "fell": "falls asleep, no fall"
+   }
+  },
+  {
+   "text": "Ben's backpack looked jealous.",
+   "set": "playground",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "b1",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "backpack:#16a34a",
+     "scale": 1.1,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So I did Ben's homework too.",
+   "set": "playground",
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "andy",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Burp!",
+   "set": "playground",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "b1",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "backpack:#16a34a",
+     "scale": 1.1,
+     "pecks": [
+      0.05
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "fall",
+     0.05,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Out popped Ben.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -1.4,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pop",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "b1",
+     "at": [
+      2.6,
+      0.5,
+      20
+     ],
+     "style": "backpack:sleep:#16a34a",
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     0,
+     0.6
+    ],
+    [
+     "sparkle",
+     0.1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "\"Thanks, Andy,\" he said.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -2.6,
+     0.5,
+     20
+    ],
+    "andy": [
+     2.6,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "His math was all wrong, but the backpack didn't care.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -2.4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "b1",
+     "at": [
+      2.6,
+      0.5,
+      20
+     ],
+     "style": "backpack:sleep:#16a34a",
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "text": "But then we heard more growling.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -2.6,
+     0.5,
+     0
+    ],
+    "andy": [
+     2.6,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "andy",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "turn",
+     "at": "w4",
+     "yaw": 60
+    },
+    {
+     "who": "andy",
+     "do": "turn",
+     "at": "w4",
+     "yaw": -60
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "andy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "look": "day",
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.5
+    ],
+    [
+     "thud",
+     "w4",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Every backpack in school was staring at the teacher.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     -6.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "k0",
+     "at": [
+      -4.4,
+      0.5,
+      0
+     ],
+     "style": "backpack",
+     "scale": 0.6
+    },
+    {
+     "id": "k1",
+     "at": [
+      -2.2,
+      0.5,
+      0
+     ],
+     "style": "backpack:#16a34a",
+     "scale": 0.6
+    },
+    {
+     "id": "k2",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "backpack:#dc2626",
+     "scale": 0.6
+    },
+    {
+     "id": "k3",
+     "at": [
+      2.2,
+      0.5,
+      0
+     ],
+     "style": "backpack:#9333ea",
+     "scale": 0.6
+    },
+    {
+     "id": "k4",
+     "at": [
+      4.4,
+      0.5,
+      0
+     ],
+     "style": "backpack",
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "She forgot to grade our homework.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w3",
+     "pose": "facepalm",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She tried to run.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     -6,
+     0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "run",
+     "at": 0,
+     "to": [
+      10,
+      0
+     ]
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "c1",
+     "at": [
+      -12,
+      -1.5,
+      -90
+     ],
+     "style": "backpack",
+     "scale": 1.0,
+     "walk": [
+      [
+       0,
+       4,
+       -1.5
+      ]
+     ],
+     "speed": 8
+    },
+    {
+     "id": "c2",
+     "at": [
+      -15,
+      -3.5,
+      -90
+     ],
+     "style": "backpack:#16a34a",
+     "scale": 1.0,
+     "walk": [
+      [
+       0,
+       1,
+       -3.5
+      ]
+     ],
+     "speed": 8
+    }
+   ]
+  },
+  {
+   "text": "Chomp.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     -1.6,
+     0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "teacher",
+     "do": "shrink",
+     "at": 0.2,
+     "to": 0.03,
+     "dur": 0.25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "c1",
+     "at": [
+      2.6,
+      0,
+      50
+     ],
+     "style": "backpack",
+     "scale": 1.5,
+     "pecks": [
+      0.15
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.2,
+     0.6
+    ],
+    [
+     "pop",
+     0.2,
+     0.5
+    ]
+   ]
+  }
+ ]
+}

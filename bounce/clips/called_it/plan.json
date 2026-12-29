@@ -1,0 +1,3157 @@
+{
+ "holes": false,
+ "belly": false,
+ "cast": {
+  "andy": "red_phones",
+  "free": "red",
+  "jack": "jax",
+  "baby": "jax_baby",
+  "mia": "mia",
+  "ben": "ben",
+  "milo": "milo",
+  "theo": "theo",
+  "dad": "dad",
+  "coach": "pizza_guy",
+  "teacher": "teacher",
+  "grandma": "grandma",
+  "mom": "mom"
+ },
+ "beats": [
+  {
+   "text": "In my town, whatever someone calls you,",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "teacher": [
+     2.2,
+     0.6,
+     14
+    ],
+    "milo": [
+     -1.8,
+     1.4,
+     -10
+    ]
+   },
+   "props": [
+    {
+     "prop": "kid_cookie_shock",
+     "name": "snack one",
+     "pos": [
+      -1.8,
+      1.4,
+      0
+     ],
+     "show": 0.25,
+     "scale": 1.12,
+     "path": [
+      [
+       0.25,
+       -1.8,
+       1.4,
+       0,
+       0.6,
+       0,
+       0.6
+      ],
+      [
+       0.34,
+       -1.8,
+       1.4,
+       0,
+       2.9,
+       0,
+       1.25
+      ],
+      [
+       0.44,
+       -1.8,
+       1.4,
+       0,
+       3.4,
+       0,
+       1.12
+      ],
+      [
+       0.62,
+       -1.8,
+       1.4,
+       0,
+       0,
+       0,
+       1.12
+      ],
+      [
+       0.7,
+       -1.8,
+       1.4,
+       0,
+       0.35,
+       0,
+       1.12
+      ],
+      [
+       0.78,
+       -1.8,
+       1.4,
+       0,
+       0,
+       0,
+       1.12
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "hide",
+     "at": 0.25
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.25,
+     0.7
+    ],
+    [
+     "boing",
+     0.25,
+     0.5
+    ],
+    [
+     "thud",
+     0.62,
+     0.9
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.25,
+     [
+      0.09999999999999987,
+      2.4,
+      3.8
+     ],
+     3
+    ],
+    [
+     "sparkle",
+     0.25,
+     [
+      -3.7,
+      2.4,
+      3.8
+     ],
+     3
+    ]
+   ],
+   "signs": [
+    {
+     "text": "\"SMART COOKIE!\"",
+     "color": "#facc15",
+     "show": 0,
+     "z": 8.6,
+     "hide": "w4",
+     "pos": [
+      0.2,
+      0.2,
+      6.9
+     ],
+     "size": 0.5
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0.1,
+      1,
+      0.0
+     ],
+     "size": [
+      9.2,
+      1.6,
+      6.8
+     ]
+    },
+    {
+     "name": "zz",
+     "pos": [
+      -1.8,
+      1.4,
+      0.0
+     ],
+     "size": [
+      4.6,
+      1.6,
+      4.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    },
+    {
+     "at": "w4",
+     "on": "prop:zz",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ],
+   "not_shown": {
+    "town": "the rule comes first: a kid turns into what he is called"
+   }
+  },
+  {
+   "text": "you turn into it.",
+   "set": "living_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     2.2,
+     1.6,
+     14
+    ],
+    "theo": [
+     -1.7,
+     2.4,
+     -10
+    ]
+   },
+   "props": [
+    {
+     "prop": "kid_potato_shock",
+     "name": "spud",
+     "pos": [
+      -1.7,
+      2.4,
+      0.0
+     ],
+     "show": 0.1,
+     "scale": 1.15,
+     "yaw": 0,
+     "path": [
+      [
+       0.1,
+       -1.7,
+       2.4,
+       0,
+       0.0,
+       0,
+       0.6325
+      ],
+      [
+       0.19,
+       -1.7,
+       2.4,
+       0,
+       0.0,
+       0,
+       1.3224999999999998
+      ],
+      [
+       0.28,
+       -1.7,
+       2.4,
+       0,
+       0.0,
+       0,
+       1.15
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "hide",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.7
+    ],
+    [
+     "boing",
+     0.1,
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     [
+      0.19999999999999996,
+      3.4,
+      3.8
+     ],
+     3
+    ],
+    [
+     "sparkle",
+     0.1,
+     [
+      -3.5999999999999996,
+      3.4,
+      3.8
+     ],
+     3
+    ]
+   ],
+   "signs": [
+    {
+     "text": "\"COUCH POTATO!\"",
+     "color": "#f97316",
+     "show": 0,
+     "z": 8.6,
+     "pos": [
+      0.2,
+      1.2,
+      6.9
+     ],
+     "size": 0.5
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0.1,
+      2,
+      0.0
+     ],
+     "size": [
+      9.2,
+      1.6,
+      6.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ]
+  },
+  {
+   "text": "Mia's dad called her pumpkin.",
+   "set": "driveway",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "dad": [
+     2.3,
+     2.0,
+     14
+    ],
+    "mia": [
+     -1.8,
+     2.8,
+     -10
+    ]
+   },
+   "props": [
+    {
+     "prop": "kid_pumpkin_shock",
+     "name": "gourd",
+     "pos": [
+      -1.8,
+      2.8,
+      0.0
+     ],
+     "show": "w4",
+     "scale": 1.0,
+     "yaw": 0,
+     "path": [
+      [
+       "w4+0.00",
+       -1.8,
+       2.8,
+       0,
+       0.0,
+       0,
+       0.55
+      ],
+      [
+       "w4+0.09",
+       -1.8,
+       2.8,
+       0,
+       0.0,
+       0,
+       1.15
+      ],
+      [
+       "w4+0.18",
+       -1.8,
+       2.8,
+       0,
+       0.0,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "wave",
+     "at": 0.05,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "hide",
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.7
+    ],
+    [
+     "boing",
+     "w4",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w4",
+     [
+      0.09999999999999987,
+      3.8,
+      3.8
+     ],
+     3
+    ],
+    [
+     "sparkle",
+     "w4",
+     [
+      -3.7,
+      3.8,
+      3.8
+     ],
+     3
+    ]
+   ],
+   "signs": [
+    {
+     "text": "\"BYE, PUMPKIN!\"",
+     "color": "#f97316",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      0.2,
+      1.6,
+      6.9
+     ],
+     "size": 0.5
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0.1,
+      2.4,
+      0.0
+     ],
+     "size": [
+      9.6,
+      1.6,
+      6.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ]
+  },
+  {
+   "text": "She rolls to school now.",
+   "set": "school_front",
+   "life": [
+    2,
+    1
+   ],
+   "place": {},
+   "props": [
+    {
+     "prop": "kid_wheel_joy",
+     "name": "gourd",
+     "pos": [
+      -8.5,
+      1.6,
+      1.55
+     ],
+     "yaw": 90,
+     "path": [
+      [
+       0.0,
+       -6.2,
+       1.6,
+       90,
+       1.55,
+       0.0
+      ],
+      [
+       0.1,
+       -5.2681818181818185,
+       1.6,
+       90,
+       1.55,
+       34.447214076246325
+      ],
+      [
+       0.2,
+       -4.336363636363637,
+       1.6,
+       90,
+       1.55,
+       68.89442815249265
+      ],
+      [
+       0.3,
+       -3.4045454545454548,
+       1.6,
+       90,
+       1.55,
+       103.34164222873899
+      ],
+      [
+       0.4,
+       -2.472727272727273,
+       1.6,
+       90,
+       1.55,
+       137.7888563049853
+      ],
+      [
+       0.5,
+       -1.5409090909090901,
+       1.6,
+       90,
+       1.55,
+       172.23607038123166
+      ],
+      [
+       0.6,
+       -0.6090909090909093,
+       1.6,
+       90,
+       1.55,
+       206.68328445747798
+      ],
+      [
+       0.7,
+       0.3227272727272714,
+       1.6,
+       90,
+       1.55,
+       241.1304985337243
+      ],
+      [
+       0.8,
+       1.254545454545454,
+       1.6,
+       90,
+       1.55,
+       275.5777126099706
+      ],
+      [
+       0.9,
+       2.1863636363636365,
+       1.6,
+       90,
+       1.55,
+       310.02492668621693
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "boing",
+     "w3",
+     0.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      -2.0,
+      1.6,
+      0.0
+     ],
+     "size": [
+      9.0,
+      1.6,
+      5.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3,
+     "move": "hold"
+    }
+   ]
+  },
+  {
+   "text": "Coach called Ben a chicken.",
+   "set": "park",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "coach": [
+     2.2,
+     0.6,
+     14
+    ],
+    "ben": [
+     -1.8,
+     1.4,
+     -10
+    ]
+   },
+   "props": [
+    {
+     "prop": "kid_chicken_shock",
+     "name": "clucker",
+     "pos": [
+      -1.8,
+      1.4,
+      0.0
+     ],
+     "show": "w4",
+     "scale": 1.1,
+     "yaw": 0,
+     "path": [
+      [
+       "w4+0.00",
+       -1.8,
+       1.4,
+       0,
+       0.0,
+       0,
+       0.6050000000000001
+      ],
+      [
+       "w4+0.09",
+       -1.8,
+       1.4,
+       0,
+       0.0,
+       0,
+       1.265
+      ],
+      [
+       "w4+0.18",
+       -1.8,
+       1.4,
+       0,
+       0.0,
+       0,
+       1.1
+      ]
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      0.4,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "coach",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "sad"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "hide",
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.7
+    ],
+    [
+     "boing",
+     "w4",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w4",
+     [
+      0.09999999999999987,
+      2.4,
+      3.8
+     ],
+     3
+    ],
+    [
+     "sparkle",
+     "w4",
+     [
+      -3.7,
+      2.4,
+      3.8
+     ],
+     3
+    ]
+   ],
+   "signs": [
+    {
+     "text": "\"DON'T BE A CHICKEN!\"",
+     "color": "#ef4444",
+     "show": "w1",
+     "z": 8.6,
+     "pos": [
+      0.2,
+      0.2,
+      6.9
+     ],
+     "size": 0.36
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0.1,
+      1,
+      0.0
+     ],
+     "size": [
+      9.2,
+      1.6,
+      6.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ]
+  },
+  {
+   "text": "He laid an egg in math.",
+   "set": "classroom",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "teacher": [
+     2.9,
+     -0.6,
+     14
+    ]
+   },
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "table",
+     "pos": [
+      -1.0,
+      1.0,
+      0
+     ],
+     "scale": 1.25
+    },
+    {
+     "prop": "kid_chicken_shock",
+     "name": "clucker",
+     "pos": [
+      -0.6,
+      0.9,
+      2.9
+     ],
+     "scale": 0.85,
+     "path": [
+      [
+       0,
+       -0.6,
+       0.9,
+       0,
+       2.95,
+       0
+      ],
+      [
+       "w3-0.1",
+       -0.6,
+       0.9,
+       0,
+       2.85,
+       0
+      ],
+      [
+       "w3+0.06",
+       -0.6,
+       0.9,
+       0,
+       4.1,
+       0
+      ],
+      [
+       "w3+0.22",
+       -0.6,
+       0.9,
+       0,
+       3.75,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "egg_big",
+     "name": "shell",
+     "pos": [
+      -0.6,
+      1.2,
+      2.95
+     ],
+     "show": "w3",
+     "scale": 1.05
+    }
+   ],
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "teacher",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w3",
+     1.0
+    ],
+    [
+     "boing",
+     "w3",
+     0.6
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w3",
+     [
+      -2.6,
+      1.8,
+      3.6
+     ],
+     3
+    ]
+   ],
+   "signs": [
+    {
+     "text": "MATH TEST",
+     "color": "#22c55e",
+     "show": 0,
+     "z": 8.6,
+     "hide": "w3",
+     "pos": [
+      0.6,
+      -1,
+      8.0
+     ],
+     "size": 0.45
+    },
+    {
+     "text": "1 EGG",
+     "color": "#facc15",
+     "show": "w3",
+     "z": 8.6,
+     "pos": [
+      0.6,
+      -1,
+      8.0
+     ],
+     "size": 0.55
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0.6,
+      0.6,
+      0.0
+     ],
+     "size": [
+      9.4,
+      1.6,
+      7.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3,
+     "punch": "w3"
+    }
+   ]
+  },
+  {
+   "text": "So I wear headphones",
+   "set": "school_hall",
+   "life": [
+    2,
+    1
+   ],
+   "place": {
+    "andy": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "andy",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CAN'T HEAR YOU!",
+     "color": "#0ea5e9",
+     "show": "w2",
+     "z": 7.4,
+     "over": "andy",
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "everywhere.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     0.5,
+     0
+    ],
+    "dad": [
+     3.0,
+     -0.6,
+     20
+    ],
+    "mom": [
+     -3.0,
+     -0.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "STILL CAN'T HEAR!",
+     "color": "#0ea5e9",
+     "show": 0,
+     "z": 8.6,
+     "pos": [
+      0,
+      0,
+      7.2
+     ],
+     "size": 0.4
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0,
+      0.4,
+      0.0
+     ],
+     "size": [
+      7.6,
+      1.6,
+      6.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ],
+   "not_shown": {
+    "everywhere": "in the hall, and even at dinner, headphones still on"
+   }
+  },
+  {
+   "text": "Then Jack, the school bully,",
+   "set": "school_hall",
+   "life": [
+    2,
+    1
+   ],
+   "place": {
+    "jack": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jack",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "jack",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SCHOOL BULLY",
+     "color": "#ef4444",
+     "show": "w3",
+     "z": 7.4,
+     "over": "jack",
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jack",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "grabbed them.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     1.95,
+     1.2,
+     10
+    ],
+    "free": [
+     1.95,
+     1.2,
+     10
+    ],
+    "jack": [
+     -1.95,
+     0.9,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "free",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "hide",
+     "at": 0.14
+    },
+    {
+     "who": "free",
+     "do": "show",
+     "at": 0.14
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0.14,
+     "face": "terror"
+    },
+    {
+     "who": "jack",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "jack",
+     "do": "hold",
+     "at": 0.14,
+     "item": "headphones"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.9
+    ],
+    [
+     "pop",
+     0.14,
+     0.8
+    ]
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0,
+      1.1,
+      0.0
+     ],
+     "size": [
+      8.4,
+      1.6,
+      6.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3,
+     "punch": 0.14
+    }
+   ],
+   "not_shown": {
+    "grabbed": "the headphones jump off his head into Jack's fist"
+   }
+  },
+  {
+   "text": "\"Hey, shrimp!\"",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "free": [
+     1.95,
+     0.6,
+     10
+    ],
+    "jack": [
+     -1.95,
+     0.9,
+     -14
+    ]
+   },
+   "props": [
+    {
+     "prop": "kid_shrimp_shock",
+     "name": "seafood",
+     "pos": [
+      1.95,
+      0.6,
+      2.2
+     ],
+     "show": "w1+0.05",
+     "scale": 0.95,
+     "yaw": 0,
+     "path": [
+      [
+       "w1+0.05+0.00",
+       1.95,
+       0.6,
+       0,
+       2.2,
+       0,
+       0.5225
+      ],
+      [
+       "w1+0.05+0.09",
+       1.95,
+       0.6,
+       0,
+       2.2,
+       0,
+       1.0924999999999998
+      ],
+      [
+       "w1+0.05+0.18",
+       1.95,
+       0.6,
+       0,
+       2.2,
+       0,
+       0.95
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "free",
+     "do": "hide",
+     "at": "w1+0.05"
+    },
+    {
+     "who": "jack",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      2.0,
+      0.6
+     ],
+     "face": "grin",
+     "hold": 2.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1+0.05",
+     0.7
+    ],
+    [
+     "boing",
+     "w1+0.05",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w1+0.05",
+     [
+      3.9,
+      1.6,
+      3.8
+     ],
+     3
+    ],
+    [
+     "sparkle",
+     "w1+0.05",
+     [
+      0.10000000000000009,
+      1.6,
+      3.8
+     ],
+     3
+    ]
+   ],
+   "signs": [
+    {
+     "text": "\"HEY, SHRIMP!\"",
+     "color": "#fb7185",
+     "show": 0,
+     "z": 8.6,
+     "pos": [
+      0,
+      0.4,
+      7.2
+     ],
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0,
+      1,
+      0.0
+     ],
+     "size": [
+      9.0,
+      1.6,
+      6.8
+     ]
+    }
+   ],
+   "not_shown": {
+    "shrimp": "Andy pops into a shrimp (prop)"
+   }
+  },
+  {
+   "text": "Splash.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {},
+   "props": [
+    {
+     "prop": "side_table",
+     "name": "stand",
+     "pos": [
+      2.0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "prop": "fishbowl",
+     "name": "glass tank",
+     "pos": [
+      2.0,
+      1.2,
+      2.3
+     ],
+     "scale": 0.95
+    },
+    {
+     "prop": "kid_shrimp_shock",
+     "name": "seafood",
+     "pos": [
+      2,
+      1.2,
+      9
+     ],
+     "scale": 0.72,
+     "path": [
+      [
+       0,
+       2,
+       1.2,
+       0,
+       6.6,
+       0
+      ],
+      [
+       0.2,
+       2,
+       1.2,
+       0,
+       3.4,
+       0
+      ],
+      [
+       0.30000000000000004,
+       2,
+       1.2,
+       0,
+       2.6,
+       0
+      ],
+      [
+       0.5,
+       2,
+       1.2,
+       0,
+       3.35,
+       0
+      ],
+      [
+       0.7,
+       2,
+       1.2,
+       0,
+       3.15,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "splash_drops",
+     "name": "water",
+     "pos": [
+      2,
+      1.2,
+      4.4
+     ],
+     "show": 0.2,
+     "hide": 0.62,
+     "path": [
+      [
+       0.2,
+       2,
+       1.2,
+       0,
+       3.9,
+       0,
+       0.4
+      ],
+      [
+       0.34,
+       2,
+       1.2,
+       0,
+       4.4,
+       0,
+       1.0
+      ],
+      [
+       0.62,
+       2,
+       1.2,
+       0,
+       3.6,
+       0,
+       1.25
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "pop",
+     0.2,
+     0.9
+    ],
+    [
+     "thud",
+     0.2,
+     0.7
+    ]
+   ],
+   "signs": [
+    {
+     "text": "SPLASH!",
+     "color": "#38bdf8",
+     "show": 0.2,
+     "z": 8.6,
+     "pos": [
+      2.0,
+      0,
+      7.8
+     ],
+     "size": 0.6
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      2,
+      1.2,
+      1.4
+     ],
+     "size": [
+      5.2,
+      1.6,
+      6.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3,
+     "punch": 0.2
+    }
+   ]
+  },
+  {
+   "text": "So I yelled back,",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jack": [
+     -1.95,
+     0.9,
+     -14
+    ]
+   },
+   "props": [
+    {
+     "prop": "side_table",
+     "name": "stand",
+     "pos": [
+      2.0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "prop": "fishbowl",
+     "name": "glass tank",
+     "pos": [
+      2.0,
+      1.2,
+      2.3
+     ],
+     "scale": 0.95
+    },
+    {
+     "prop": "kid_shrimp_scream",
+     "name": "seafood",
+     "pos": [
+      2,
+      1.2,
+      3.95
+     ],
+     "scale": 0.72,
+     "path": [
+      [
+       0.0,
+       2,
+       1.2,
+       0,
+       3.79,
+       0
+      ],
+      [
+       0.16,
+       2,
+       1.2,
+       0,
+       4.11,
+       0
+      ],
+      [
+       0.32,
+       2,
+       1.2,
+       0,
+       3.79,
+       0
+      ],
+      [
+       0.48,
+       2,
+       1.2,
+       0,
+       4.11,
+       0
+      ],
+      [
+       0.64,
+       2,
+       1.2,
+       0,
+       3.79,
+       0
+      ],
+      [
+       0.8,
+       2,
+       1.2,
+       0,
+       4.11,
+       0
+      ],
+      [
+       0.96,
+       2,
+       1.2,
+       0,
+       3.79,
+       0
+      ],
+      [
+       1.12,
+       2,
+       1.2,
+       0,
+       4.11,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jack",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "laughcry",
+     "keep": true
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     0,
+     0.5
+    ]
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0,
+      1.1,
+      0.0
+     ],
+     "size": [
+      8.6,
+      1.6,
+      7.0
+     ]
+    },
+    {
+     "name": "zz",
+     "pos": [
+      2,
+      1.2,
+      2.6
+     ],
+     "size": [
+      3.6,
+      1.6,
+      3.9
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    },
+    {
+     "at": "w2",
+     "on": "prop:zz",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ]
+  },
+  {
+   "text": "\"You big baby!\"",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "jack": [
+     -2.3,
+     0.0,
+     -8
+    ],
+    "baby": [
+     -2.3,
+     0.0,
+     -8
+    ]
+   },
+   "props": [
+    {
+     "prop": "side_table",
+     "name": "stand",
+     "pos": [
+      2.0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "prop": "fishbowl",
+     "name": "glass tank",
+     "pos": [
+      2.0,
+      1.2,
+      2.3
+     ],
+     "scale": 0.95
+    },
+    {
+     "prop": "kid_shrimp_scream",
+     "name": "seafood",
+     "pos": [
+      2,
+      1.2,
+      3.95
+     ],
+     "scale": 0.72,
+     "path": [
+      [
+       0.0,
+       2,
+       1.2,
+       0,
+       3.79,
+       0
+      ],
+      [
+       0.16,
+       2,
+       1.2,
+       0,
+       4.11,
+       0
+      ],
+      [
+       0.32,
+       2,
+       1.2,
+       0,
+       3.79,
+       0
+      ],
+      [
+       0.48,
+       2,
+       1.2,
+       0,
+       4.11,
+       0
+      ],
+      [
+       0.64,
+       2,
+       1.2,
+       0,
+       3.79,
+       0
+      ],
+      [
+       0.8,
+       2,
+       1.2,
+       0,
+       4.11,
+       0
+      ],
+      [
+       0.96,
+       2,
+       1.2,
+       0,
+       3.79,
+       0
+      ],
+      [
+       1.12,
+       2,
+       1.2,
+       0,
+       4.11,
+       0
+      ],
+      [
+       1.28,
+       2,
+       1.2,
+       0,
+       3.79,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "baby",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "jack",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jack",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "jack",
+     "do": "hide",
+     "at": "w2"
+    },
+    {
+     "who": "baby",
+     "do": "show",
+     "at": "w2"
+    },
+    {
+     "who": "baby",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "baby",
+     "do": "grow",
+     "at": "w2",
+     "to": 1.55,
+     "dur": 0.25
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ],
+    [
+     "boing",
+     "w2",
+     0.5
+    ],
+    [
+     "thud",
+     "w2+0.25",
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w2",
+     [
+      -0.3999999999999999,
+      1.0,
+      5.0
+     ],
+     3
+    ],
+    [
+     "sparkle",
+     "w2",
+     [
+      -4.199999999999999,
+      1.0,
+      5.0
+     ],
+     3
+    ]
+   ],
+   "signs": [
+    {
+     "text": "\"YOU BIG BABY!\"",
+     "color": "#facc15",
+     "show": 0,
+     "z": 8.6,
+     "hide": "w2",
+     "pos": [
+      0,
+      0.4,
+      7.4
+     ],
+     "size": 0.5
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      -0.6,
+      0.6,
+      0.0
+     ],
+     "size": [
+      11.0,
+      1.6,
+      9.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ]
+  },
+  {
+   "text": "Waaah!",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "baby": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "baby",
+     "do": "grow",
+     "at": 0,
+     "to": 1.55,
+     "dur": 0.001
+    },
+    {
+     "who": "baby",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "both_arms_up",
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "baby",
+     "do": "pose",
+     "at": 0.18,
+     "pose": {
+      "rarm.swing": 120,
+      "larm.swing": 120,
+      "rarm.raise": 40,
+      "larm.raise": 40
+     },
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "baby",
+     "do": "pose",
+     "at": 0.36,
+     "pose": "both_arms_up",
+     "face": "sob",
+     "keep": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "WAAAH!",
+     "color": "#38bdf8",
+     "show": 0,
+     "z": 8.6,
+     "pos": [
+      0,
+      -0.4,
+      10.2
+     ],
+     "size": 0.8
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "size": [
+      8.4,
+      1.6,
+      7.0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ]
+  },
+  {
+   "text": "I won.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "baby": [
+     -2.3,
+     0.0,
+     -8
+    ]
+   },
+   "props": [
+    {
+     "prop": "side_table",
+     "name": "stand",
+     "pos": [
+      2.0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "prop": "fishbowl",
+     "name": "glass tank",
+     "pos": [
+      2.0,
+      1.2,
+      2.3
+     ],
+     "scale": 0.95
+    },
+    {
+     "prop": "kid_shrimp_grin",
+     "name": "seafood",
+     "pos": [
+      2,
+      1.2,
+      4.05
+     ],
+     "scale": 0.72,
+     "path": [
+      [
+       0.0,
+       2,
+       1.2,
+       0,
+       3.8299999999999996,
+       0
+      ],
+      [
+       0.15,
+       2,
+       1.2,
+       0,
+       4.27,
+       0
+      ],
+      [
+       0.3,
+       2,
+       1.2,
+       0,
+       3.8299999999999996,
+       0
+      ],
+      [
+       0.45,
+       2,
+       1.2,
+       0,
+       4.27,
+       0
+      ],
+      [
+       0.6,
+       2,
+       1.2,
+       0,
+       3.8299999999999996,
+       0
+      ],
+      [
+       0.75,
+       2,
+       1.2,
+       0,
+       4.27,
+       0
+      ],
+      [
+       0.9,
+       2,
+       1.2,
+       0,
+       3.8299999999999996,
+       0
+      ],
+      [
+       1.05,
+       2,
+       1.2,
+       0,
+       4.27,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "baby",
+     "do": "grow",
+     "at": 0,
+     "to": 1.55,
+     "dur": 0.001
+    },
+    {
+     "who": "baby",
+     "do": "pose",
+     "at": 0.0,
+     "pose": "both_arms_up",
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "baby",
+     "do": "pose",
+     "at": 0.18,
+     "pose": {
+      "rarm.swing": 120,
+      "larm.swing": 120,
+      "rarm.raise": 40,
+      "larm.raise": 40
+     },
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "baby",
+     "do": "pose",
+     "at": 0.36,
+     "pose": "both_arms_up",
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "baby",
+     "do": "pose",
+     "at": 0.54,
+     "pose": {
+      "rarm.swing": 120,
+      "larm.swing": 120,
+      "rarm.raise": 40,
+      "larm.raise": 40
+     },
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "baby",
+     "do": "pose",
+     "at": 0.72,
+     "pose": "both_arms_up",
+     "face": "sob",
+     "keep": true
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.7
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w1",
+     [
+      4.0,
+      1.8,
+      5.6
+     ],
+     4
+    ]
+   ],
+   "signs": [
+    {
+     "text": "SHRIMP 1 - BABY 0",
+     "color": "#22c55e",
+     "show": "w1",
+     "z": 8.6,
+     "pos": [
+      -0.4,
+      -0.4,
+      10.4
+     ],
+     "size": 0.46
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      -0.6,
+      0.6,
+      0.0
+     ],
+     "size": [
+      11.0,
+      1.6,
+      9.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ]
+  },
+  {
+   "text": "Then Mom ran over and hugged me.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -5.6,
+     0.7,
+     90
+    ]
+   },
+   "props": [
+    {
+     "prop": "side_table",
+     "name": "stand",
+     "pos": [
+      2.0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "prop": "fishbowl",
+     "name": "glass tank",
+     "pos": [
+      2.0,
+      1.2,
+      2.3
+     ],
+     "scale": 0.95
+    },
+    {
+     "prop": "kid_shrimp_shock",
+     "name": "seafood",
+     "pos": [
+      2,
+      1.2,
+      3.95
+     ],
+     "scale": 0.72,
+     "path": [
+      [
+       0.0,
+       2,
+       1.2,
+       0,
+       3.83,
+       0
+      ],
+      [
+       0.22,
+       2,
+       1.2,
+       0,
+       4.07,
+       0
+      ],
+      [
+       0.44,
+       2,
+       1.2,
+       0,
+       3.83,
+       0
+      ],
+      [
+       0.66,
+       2,
+       1.2,
+       0,
+       4.07,
+       0
+      ],
+      [
+       0.88,
+       2,
+       1.2,
+       0,
+       3.83,
+       0
+      ],
+      [
+       1.1,
+       2,
+       1.2,
+       0,
+       4.07,
+       0
+      ],
+      [
+       1.32,
+       2,
+       1.2,
+       0,
+       3.83,
+       0
+      ],
+      [
+       1.54,
+       2,
+       1.2,
+       0,
+       4.07,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -0.75,
+      0.9
+     ],
+     "stop": true
+    },
+    {
+     "who": "mom",
+     "do": "turn",
+     "at": "w5-0.15",
+     "yaw": -62
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hold_forward",
+     "face": "love",
+     "keep": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0.5,
+      0.8,
+      0.0
+     ],
+     "size": [
+      8.4,
+      1.6,
+      6.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ],
+   "not_shown": {
+    "hugged": "she wraps her arms round the fishbowl"
+   }
+  },
+  {
+   "text": "\"Oh, Andy.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -2.1,
+     0.3,
+     -30
+    ],
+    "free": [
+     2.0,
+     1.2,
+     14
+    ]
+   },
+   "props": [
+    {
+     "prop": "side_table",
+     "name": "stand",
+     "pos": [
+      1.7,
+      1.0,
+      0
+     ],
+     "hide": "w1"
+    },
+    {
+     "prop": "fishbowl",
+     "name": "glass tank",
+     "pos": [
+      1.7,
+      1.0,
+      2.3
+     ],
+     "scale": 0.95,
+     "hide": "w1"
+    },
+    {
+     "prop": "kid_shrimp_shock",
+     "name": "seafood",
+     "pos": [
+      1.7,
+      1.0,
+      3.95
+     ],
+     "scale": 0.72,
+     "hide": "w1"
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "love",
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w1-0.12",
+     "pose": "neutral",
+     "face": "joy"
+    },
+    {
+     "who": "free",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "free",
+     "do": "show",
+     "at": "w1"
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "free",
+     "do": "pose",
+     "at": "w1+0.08",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.7
+    ],
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w1",
+     [
+      3.15,
+      2.0,
+      3.8
+     ],
+     3
+    ],
+    [
+     "sparkle",
+     "w1",
+     [
+      -0.6499999999999999,
+      2.0,
+      3.8
+     ],
+     3
+    ]
+   ],
+   "signs": [
+    {
+     "text": "ANDY AGAIN!",
+     "color": "#22c55e",
+     "show": "w1",
+     "z": 8.6,
+     "pos": [
+      0.2,
+      0.4,
+      7.2
+     ],
+     "size": 0.45
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0.2,
+      0.9,
+      0.0
+     ],
+     "size": [
+      8.2,
+      1.6,
+      6.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ]
+  },
+  {
+   "text": "You're my whole world.\"",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -1.95,
+     0.5,
+     -22
+    ],
+    "free": [
+     2.0,
+     1.2,
+     14
+    ]
+   },
+   "props": [
+    {
+     "prop": "kid_world_shock",
+     "name": "planet",
+     "pos": [
+      1.45,
+      0.9,
+      0.0
+     ],
+     "show": "w3",
+     "scale": 1.05,
+     "yaw": 0,
+     "path": [
+      [
+       "w3+0.00",
+       1.45,
+       0.9,
+       0,
+       0.0,
+       0,
+       0.5775000000000001
+      ],
+      [
+       "w3+0.09",
+       1.45,
+       0.9,
+       0,
+       0.0,
+       0,
+       1.2075
+      ],
+      [
+       "w3+0.18",
+       1.45,
+       0.9,
+       0,
+       0.0,
+       0,
+       1.05
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "love",
+     "keep": true
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "free",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "free",
+     "do": "hide",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3+0.1",
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ],
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w3",
+     [
+      3.5,
+      1.9,
+      3.8
+     ],
+     3
+    ],
+    [
+     "sparkle",
+     "w3",
+     [
+      -0.2999999999999998,
+      1.9,
+      3.8
+     ],
+     3
+    ]
+   ],
+   "signs": [
+    {
+     "text": "\"MY WHOLE WORLD!\"",
+     "color": "#ec4899",
+     "show": "w1",
+     "z": 8.6,
+     "pos": [
+      0.1,
+      0.4,
+      7.4
+     ],
+     "size": 0.42
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0,
+      0.9,
+      0.0
+     ],
+     "size": [
+      9.0,
+      1.6,
+      6.9
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ]
+  },
+  {
+   "text": "Uh-oh.",
+   "set": "school_hall",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     -3.9,
+     0.2,
+     -25
+    ]
+   },
+   "props": [
+    {
+     "prop": "kid_world_furious",
+     "name": "planet",
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "scale": 1.15,
+     "path": [
+      [
+       0,
+       0.9,
+       0,
+       0,
+       0,
+       0,
+       1.15
+      ],
+      [
+       0.18,
+       0.9,
+       0,
+       0,
+       0,
+       0,
+       1.45
+      ],
+      [
+       0.26,
+       0.9,
+       0,
+       0,
+       0,
+       0,
+       1.4
+      ],
+      [
+       0.42,
+       0.9,
+       0,
+       0,
+       0,
+       0,
+       1.9
+      ],
+      [
+       0.52,
+       0.9,
+       0,
+       0,
+       0,
+       0,
+       1.85
+      ],
+      [
+       0.6,
+       0.9,
+       0,
+       0,
+       0,
+       0,
+       2.1
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "lean",
+     "at": 0.1,
+     "roll": 8,
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.1,
+     0.8
+    ],
+    [
+     "boing",
+     0.36,
+     1.0
+    ]
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      -0.4,
+      0,
+      0.0
+     ],
+     "size": [
+      9.8,
+      1.6,
+      8.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3
+    }
+   ]
+  },
+  {
+   "text": "What do people call you?",
+   "set": "white_void",
+   "look": "space",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "mom": [
+     0,
+     0.4,
+     0,
+     -8.35
+    ]
+   },
+   "props": [
+    {
+     "prop": "star_field",
+     "name": "stars",
+     "pos": [
+      0,
+      -26,
+      2
+     ]
+    },
+    {
+     "prop": "kid_world_talk",
+     "name": "planet",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 2.0,
+     "path": [
+      [
+       0,
+       0,
+       0,
+       -6,
+       0,
+       0
+      ],
+      [
+       1.0,
+       0,
+       0,
+       6,
+       0.25,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "grow",
+     "at": 0,
+     "to": 0.5,
+     "dur": 0.001
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": 0.1,
+     "face": "joy"
+    }
+   ],
+   "frames": [
+    {
+     "name": "ff",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.0,
+      1.6,
+      10.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 3,
+     "move": "hold"
+    }
+   ],
+   "signs": [],
+   "not_shown": {
+    "call": "the question to the viewer: he looks right at us",
+    "people": "the question to the viewer"
+   }
+  }
+ ]
+}

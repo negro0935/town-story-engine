@@ -1,0 +1,1796 @@
+{
+ "cast": {
+  "andy": "red",
+  "andy2": "red_lunch",
+  "lunch": "lunchlady_net",
+  "bare": "lunchlady_bare",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "text": "In my town, the lunch lady gives you exactly what you ask for.",
+   "set": "cafeteria",
+   "life": [
+    2,
+    2
+   ],
+   "place": {
+    "lunch": [
+     2.6,
+     -1.4,
+     -12
+    ],
+    "mia": [
+     -1.9,
+     -0.6,
+     8
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_giant",
+     "name": "big snack",
+     "pos": [
+      -1.6,
+      -3.6,
+      0
+     ],
+     "scale": 0.95,
+     "path": [
+      [
+       0,
+       -1.6,
+       -3.6,
+       0,
+       17,
+       0
+      ],
+      [
+       "w5",
+       -1.6,
+       -3.6,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w6+0.1",
+     "face": "shock"
+    },
+    {
+     "who": "lunch",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "smug"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w11",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "thud",
+     "w5",
+     1.0
+    ]
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w5",
+     [
+      -1.6,
+      -2.6,
+      1.0
+     ],
+     7
+    ]
+   ],
+   "signs": [
+    {
+     "text": "\"A COOKIE AS BIG AS ME!\"",
+     "color": "#facc15",
+     "show": 0,
+     "z": 8.6,
+     "pos": [
+      0.2,
+      -2.4,
+      7.9
+     ],
+     "size": 0.36
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lunch",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Word for word.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lunch": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WORD FOR WORD",
+     "color": "#ef4444",
+     "show": 0,
+     "z": 7.4,
+     "over": "lunch",
+     "size": 0.42
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunch",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Yesterday, I asked for pizza that never runs out.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lunch": [
+     2.1,
+     -3.0,
+     -12
+    ],
+    "andy": [
+     -2.1,
+     -2.4,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w7",
+     "face": "sus"
+    },
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "YESTERDAY",
+     "color": "#3b82f6",
+     "show": 0,
+     "z": 8.6,
+     "hide": "w4",
+     "pos": [
+      0,
+      -2.4,
+      7.6
+     ],
+     "size": 0.42
+    },
+    {
+     "text": "NEVER RUNS OUT!",
+     "color": "#22c55e",
+     "show": "w4",
+     "z": 7.4,
+     "over": "andy",
+     "size": 0.36
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lunch",
+      "andy"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm still chewing.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "andy",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "STILL CHEWING",
+     "color": "#a855f7",
+     "show": 0,
+     "z": 7.4,
+     "over": "andy",
+     "size": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So today, I wrote my order down.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "marker",
+     "until": "w5"
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": "w5",
+     "item": "order_pages"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MY ORDER",
+     "color": "#3b82f6",
+     "show": "w5",
+     "z": 7.4,
+     "over": "andy",
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Three pages.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "order_three",
+     "name": "pages",
+     "pos": [
+      0,
+      -2.0,
+      2.4
+     ],
+     "scale": 0.56,
+     "path": [
+      [
+       0,
+       0,
+       -2.0,
+       0,
+       7,
+       0
+      ],
+      [
+       0.18,
+       0,
+       -2.0,
+       0,
+       2.4,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "pf",
+     "pos": [
+      0,
+      -2.0,
+      1.9
+     ],
+     "size": [
+      4.8,
+      0.6,
+      2.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ]
+  },
+  {
+   "text": "No loopholes.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO LOOPHOLES",
+     "color": "#22c55e",
+     "show": 0,
+     "z": 7.4,
+     "over": "andy",
+     "size": 0.42
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"One normal apple.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lunch": [
+     2.1,
+     -3.0,
+     -12
+    ],
+    "andy": [
+     -2.1,
+     -2.4,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "order_pages"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 NORMAL APPLE",
+     "color": "#facc15",
+     "show": "w1",
+     "z": 7.4,
+     "over": "andy",
+     "size": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "apple": "he is ordering it (sign); it arrives when she hands it over"
+   }
+  },
+  {
+   "text": "Normal size.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     -2.0,
+     0.2,
+     8
+    ]
+   },
+   "props": [
+    {
+     "prop": "apple",
+     "name": "huge fruit",
+     "pos": [
+      1.0,
+      -2.2,
+      0
+     ],
+     "scale": 3.5,
+     "path": [
+      [
+       0,
+       1.0,
+       -2.2,
+       0,
+       11,
+       0
+      ],
+      [
+       0.22,
+       1.0,
+       -2.2,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.22,
+     0.9
+    ]
+   ],
+   "signs": [
+    {
+     "text": "NOT THIS SIZE!",
+     "color": "#ef4444",
+     "show": 0.12,
+     "z": 8.6,
+     "pos": [
+      0,
+      -2.2,
+      7.9
+     ],
+     "size": 0.42
+    }
+   ],
+   "frames": [
+    {
+     "name": "sf",
+     "pos": [
+      0,
+      -1,
+      1.2
+     ],
+     "size": [
+      8.2,
+      2.0,
+      5.0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:sf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ]
+  },
+  {
+   "text": "Not alive.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "apple_alive",
+     "name": "silly fruit",
+     "pos": [
+      0,
+      -1.0,
+      0
+     ],
+     "scale": 1.5,
+     "path": [
+      [
+       0,
+       0,
+       -1,
+       0,
+       0.1,
+       0
+      ],
+      [
+       0.13,
+       0,
+       -1,
+       -12,
+       1.1,
+       0
+      ],
+      [
+       0.26,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ],
+      [
+       0.39,
+       0,
+       -1,
+       12,
+       1.1,
+       0
+      ],
+      [
+       0.52,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ],
+      [
+       0.65,
+       0,
+       -1,
+       -8,
+       0.7,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.02,
+     0.7
+    ],
+    [
+     "boing",
+     0.28,
+     0.6
+    ]
+   ],
+   "signs": [
+    {
+     "text": "NOT ALIVE!",
+     "color": "#ef4444",
+     "show": 0.12,
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.4,
+      5.8
+     ],
+     "size": 0.42
+    }
+   ],
+   "frames": [
+    {
+     "name": "af",
+     "pos": [
+      0,
+      -1,
+      0.4
+     ],
+     "size": [
+      5.0,
+      2.0,
+      3.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:af",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ],
+   "not_shown": {
+    "alive": "a jumping apple with a face"
+   }
+  },
+  {
+   "text": "Not cursed.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "apple_cursed",
+     "name": "spooky fruit",
+     "pos": [
+      0,
+      -1.0,
+      1.0
+     ],
+     "scale": 1.4,
+     "path": [
+      [
+       0,
+       0,
+       -1,
+       -10,
+       0.8,
+       0
+      ],
+      [
+       0.4,
+       0,
+       -1,
+       8,
+       1.3,
+       0
+      ],
+      [
+       0.85,
+       0,
+       -1,
+       -8,
+       0.9,
+       0
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "NOT CURSED!",
+     "color": "#a855f7",
+     "show": 0.12,
+     "z": 8.6,
+     "pos": [
+      0,
+      -1.4,
+      5.8
+     ],
+     "size": 0.42
+    }
+   ],
+   "frames": [
+    {
+     "name": "cf",
+     "pos": [
+      0,
+      -1,
+      0.8
+     ],
+     "size": [
+      5.0,
+      2.0,
+      3.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:cf",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "el": 0
+    }
+   ]
+  },
+  {
+   "text": "And I can stop eating whenever I want.\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lunch": [
+     2.1,
+     -3.0,
+     -12
+    ],
+    "andy": [
+     -2.1,
+     -2.4,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "order_pages"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    },
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "I CAN STOP EATING",
+     "color": "#22c55e",
+     "show": "w3",
+     "z": 7.4,
+     "hide": "w5",
+     "over": "andy",
+     "size": 0.36
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "lunch",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "eating": "he reads his rule out loud (sign)"
+   }
+  },
+  {
+   "text": "She read every word.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lunch": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "hold",
+     "at": 0,
+     "item": "order_pages"
+    },
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "lunch",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunch",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "word": "she reads his handwritten pages"
+   }
+  },
+  {
+   "text": "Twice.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lunch": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "hold",
+     "at": 0,
+     "item": "order_pages"
+    },
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "x2",
+     "color": "#facc15",
+     "show": 0,
+     "z": 7.2,
+     "over": "lunch",
+     "size": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunch",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then she smiled and handed me one normal apple.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lunch": [
+     2.1,
+     -3.0,
+     -12
+    ],
+    "andy": [
+     -2.1,
+     -2.4,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "lunch",
+     "do": "hold",
+     "at": "w3",
+     "item": "apple",
+     "until": "w6"
+    },
+    {
+     "who": "lunch",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hold_forward",
+     "face": "grin"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": "w6",
+     "item": "apple"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w7",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunch",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": [
+      "lunch",
+      "andy"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "handed": "she holds the apple out and it passes to him (both face the camera)"
+   }
+  },
+  {
+   "text": "I took a bite.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "apple",
+     "until": "w3"
+    },
+    {
+     "who": "andy",
+     "do": "eat",
+     "at": 0.02,
+     "until": 0.6
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": "w3",
+     "item": "apple_bitten"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I stopped.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "apple_bitten"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "STOPPED!",
+     "color": "#22c55e",
+     "show": "w1",
+     "z": 7.2,
+     "over": "andy",
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Nothing happened.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": 0,
+     "item": "apple_bitten"
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": 0,
+     "turn": 25
+    },
+    {
+     "who": "andy",
+     "do": "look",
+     "at": 0.3,
+     "turn": -25
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "...NOTHING?",
+     "color": "#94a3b8",
+     "show": 0,
+     "z": 7.4,
+     "over": "andy",
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I did it!",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.1,
+     [
+      0,
+      -0.5,
+      5.5
+     ],
+     7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I finally beat her!",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lunch": [
+     2.1,
+     -3.0,
+     -12
+    ],
+    "andy": [
+     -2.1,
+     -2.4,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "smug"
+    },
+    {
+     "who": "lunch",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "I BEAT HER!",
+     "color": "#22c55e",
+     "show": "w2",
+     "z": 8.6,
+     "pos": [
+      0,
+      -2.4,
+      7.5
+     ],
+     "size": 0.42
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lunch",
+      "andy"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then she leaned in and whispered, \"You never asked what it costs.\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "lunch": [
+     1.5,
+     -2.6,
+     -10
+    ],
+    "andy": [
+     -1.7,
+     -1.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "lunch",
+     "do": "lean",
+     "at": "w2",
+     "roll": 14,
+     "pitch": 10
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w9",
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "PRICE: ???",
+     "color": "#ef4444",
+     "show": "w9",
+     "z": 7.2,
+     "over": "andy",
+     "size": 0.45
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lunch",
+      "andy"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "lunch",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "andy",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "costs": "a PRICE: ??? sign over his scared face",
+    "whispered": "she tips toward him, then a close shot"
+   }
+  },
+  {
+   "text": "She handed me her hairnet.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "bare": [
+     2.1,
+     -3.0,
+     -12
+    ],
+    "andy": [
+     -2.1,
+     -2.4,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "bare",
+     "do": "hold",
+     "at": 0,
+     "item": "hairnet",
+     "until": "w3"
+    },
+    {
+     "who": "bare",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward",
+     "face": "grin"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "andy",
+     "do": "hold",
+     "at": "w3",
+     "item": "hairnet"
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "bare",
+      "andy"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4-0.1",
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "handed": "she holds the hairnet out and it passes to him (both face the camera)"
+   }
+  },
+  {
+   "text": "Now I'm the lunch lady.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy": [
+     0,
+     -1.0,
+     0
+    ],
+    "andy2": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "andy2",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "andy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "andy",
+     "do": "hide",
+     "at": "w2"
+    },
+    {
+     "who": "andy2",
+     "do": "show",
+     "at": "w2"
+    },
+    {
+     "who": "andy2",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "andy2",
+     "do": "face",
+     "at": "w4",
+     "face": "sad"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w2",
+     [
+      0,
+      0.4,
+      1.4
+     ],
+     7
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.7
+    ],
+    [
+     "boing",
+     "w2",
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "NEW LUNCH LADY",
+     "color": "#ec4899",
+     "show": "w3",
+     "z": 7.4,
+     "over": "andy2",
+     "size": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So\u2026 what can I get you?",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "andy2": [
+     2.0,
+     -7.7,
+     0,
+     -1.9
+    ]
+   },
+   "do": [
+    {
+     "who": "andy2",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "andy2",
+     "do": "pose",
+     "at": "w1",
+     "pose": "point",
+     "face": "grin"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NEXT!",
+     "color": "#facc15",
+     "show": "w1",
+     "z": 9.6,
+     "over": "andy2",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Be careful how you say it",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "place": {
+    "andy2": [
+     2.0,
+     -7.7,
+     0,
+     -1.9
+    ]
+   },
+   "do": [
+    {
+     "who": "andy2",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "andy2",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "andy2",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "andy2",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  }
+ ],
+ "holes": false
+}

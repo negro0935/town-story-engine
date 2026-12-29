@@ -438,3 +438,12 @@ settings.json, e.g. edge `es-MX-JorgeNeural`; dubs also need `pip install faster
 
 Captions come from `captions.json` (the spoken language); `timings.json` keeps the source words so every `wN` still
 lands in its beat. Spanish runs ~15 % longer than English: expect the 1.25x speed cap.
+
+### Shrink, lift, cake and balloons (2026-12-05)
+
+- **Shrink / grow a person:** `{"do": "shrink", "to": 0.2, "dur": 0.4}` / `{"do": "grow", "to": 1.0}` scales the
+  whole body around the feet (feet stay on the floor; the camera frames the new size). Start a beat at a size with
+  `"scale": {"ben": 0.2}`.
+- **Lift:** `"lift": {"milo": 3.5}` stands someone on something that high (no bob), e.g. a tiny Milo in a cereal
+  bowl on the dining table.
+- **New props:** `cake` (birthday cake with candles, held flat), `balloons` (a placed bunch on strings).
